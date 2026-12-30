@@ -1,0 +1,11 @@
+title: "Dental Assistant, Dental Hygienist and Dentist Jobs by State, 2027"
+description: "Dental Assistant, Hygienist and Dentist Jobs in every US state, with the pay each posting states. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Dental-Assistant-Hygienist-and-Dentist-Jobs-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py
