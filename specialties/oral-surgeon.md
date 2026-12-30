@@ -13,6 +13,7 @@ description: "70 open jobs whose title says oral surgeon, with the place and the
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mosaic Dental Collective | [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 15 |
 | Wave Dental Professionals | [Oral Surgeon - Part-Time](https://carejobs.now/jobs/wave-dental-professionals/oral-surgeon-part-time?utm_source=github&utm_medium=dental-jobs-list) | Goodlettsville, TN |  | Dec 29 |
 | Specialty Dental Brands | [Lead Surgical Assistant at Arizona Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/lead-surgical-assistant-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ | $25 - $29/hour | Dec 28 |
 | Specialty Dental Brands | [Patient Coordinator at Arizona Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/patient-coordinator-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | Oro Valley and Tucson, AZ | $18.50 - $20.50/hour | Dec 28 |
@@ -25,7 +26,6 @@ description: "70 open jobs whose title says oral surgeon, with the place and the
 | Specialty Dental Brands | [Surgical Assistant at Arizona Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/surgical-assistant-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ | $19 - $23/hour | Dec 16 |
 | Western Dental | [Oral Surgeon Assistant](https://carejobs.now/jobs/western-dental/oral-surgeon-assistant?utm_source=github&utm_medium=dental-jobs-list) | Long Beach, Stockton and 1 more, CA |  | Dec 16 |
 | Henry Ford Health | [Oral Surgeon](https://carejobs.now/jobs/henry-ford-health/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Detroit, MI |  | Dec 15 |
-| Mosaic Dental Collective | [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 15 |
 | Western Dental | [Oral Surgeon](https://carejobs.now/jobs/western-dental/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Colorado Springs, CO |  | Dec 15 |
 | Huntsville Hospital Health System | [CLN Clinic Assistant Oral Maxillofacial Surgeon - PRN - First Shift](https://carejobs.now/jobs/hh-health-system/cln-clinic-assistant-oral-maxillofacial-surgeon-prn-first-shift?utm_source=github&utm_medium=dental-jobs-list) | Huntsville, AL |  | Dec 12 |
 | Sage Dental | [Oral Surgeon](https://carejobs.now/jobs/sage-dental/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Ormond Beach, FL |  | Dec 11 |

@@ -5,7 +5,7 @@ description: "99 open dental assistant, dental hygienist and dentist jobs in Ind
 
 # Dental Assistant, Hygienist and Dentist Jobs in Indiana (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,11 +21,11 @@ Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dent
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Highland, IN | $19-$26/hr | Dec 24 |
 | Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bloomington, Michigan City and 5 more, IN | $15-$43/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Highland, Vincennes and 1 more, IN | $13-$25/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant - Expanded Functions](https://carejobs.now/jobs/aspen-dental/dental-assistant-expanded-functions?utm_source=github&utm_medium=dental-jobs-list) | Avon, Warsaw and 6 more, IN | $16-$40/hr | Dec 29 |
 | Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Indianapolis, IN | $22-$30/hr | Dec 28 |
-| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Highland, IN | $19-$26/hr | Dec 24 |
 | Orthodontic Experts | [Orthodontic Assistant (Lawrence)](https://carejobs.now/jobs/orthodontic-experts/orthodontic-assistant-lawrence?utm_source=github&utm_medium=dental-jobs-list) | Indianapolis, IN | $20-$25/hr | Dec 22 |
 | United Dental Partners | [Pediatric Dental Assistant](https://carejobs.now/jobs/united-dental-partners/pediatric-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Merrillville, IN | $20-$26/hr | Dec 22 |
 | Mid America Health | [Dental Assistant](https://carejobs.now/jobs/mid-america-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | South Bend, IN | $19-$27/hr | Dec 22 |

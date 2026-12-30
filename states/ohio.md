@@ -5,7 +5,7 @@ description: "158 open dental assistant, dental hygienist and dentist jobs in Oh
 
 # Dental Assistant, Hygienist and Dentist Jobs in Ohio (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,6 +21,7 @@ Jump to: [Dental assistants](#dental-assistants) (69), [Dental hygienists](#dent
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Oberlin, OH | $19-$26/hr | Dec 24 |
 | Elite Dental Partners | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/elite-dental-partners/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH | $25-$34/hr | Dec 29 |
 | Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hamilton, OH | $13-$25/hr | Dec 29 |
 | Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Kettering, Toledo and 1 more, OH | $19-$32/hr | Dec 29 |
@@ -31,7 +32,6 @@ Jump to: [Dental assistants](#dental-assistants) (69), [Dental hygienists](#dent
 | OrthoSynetics | [Orthodontic Assistant](https://carejobs.now/jobs/orthosynetics/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Niles and Highland Heights, OH |  | Dec 28 |
 | Seva Dental Team | [Dental Assistant](https://carejobs.now/jobs/seva-dental-team/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Middletown, Toledo and 1 more, OH |  | Dec 28 |
 | Dental365 | [Expanded Function Dental Assistant (EFDA)](https://carejobs.now/jobs/dental365/expanded-function-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Toledo, OH | $33/HR - $40/HR | Dec 24 |
-| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Oberlin, OH | $19-$26/hr | Dec 24 |
 | Great Expressions Dental Centers | [General Practice Sr. Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/general-practice-sr-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Tallmadge, OH |  | Dec 24 |
 | Lone Peak Dental Group | [TEMP Dental Assistant III FT (EDDA/EFDA)](https://carejobs.now/jobs/lone-peak-dental-group/temp-dental-assistant-iii-ft-edda-efda?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH |  | Dec 23 |
 | DiMichaelangelo Family Dentistry | [Dental Assistant - Springfield, OH](https://carejobs.now/jobs/dimichaelangelo-family-dentistry/dental-assistant-springfield-oh?utm_source=github&utm_medium=dental-jobs-list) | Springfield, OH | $18-$25/hr | Dec 23 |

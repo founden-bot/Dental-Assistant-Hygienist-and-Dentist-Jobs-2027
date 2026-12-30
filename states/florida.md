@@ -5,7 +5,7 @@ description: "230 open dental assistant, dental hygienist and dentist jobs in Fl
 
 # Dental Assistant, Hygienist and Dentist Jobs in Florida (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,8 +21,8 @@ Jump to: [Dental assistants](#dental-assistants) (130), [Dental hygienists](#den
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Pensacola, FL |  | Dec 30 |
 | Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Crestview, FL |  | Dec 29 |
+| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Pensacola, FL |  | Dec 30 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Tampa, Clearwater and 1 more, FL |  | Dec 29 |
 | Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Jacksonville, Riverview and 7 more, FL |  | Dec 29 |
 | Great Expressions Dental Centers | [General Practice Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/general-practice-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Jacksonville, Coconut Creek and 1 more, FL |  | Dec 29 |

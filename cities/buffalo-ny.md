@@ -13,9 +13,9 @@ description: "6 open dental assistant, dental hygienist and dentist jobs in Buff
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Concierge Dental Group | [Dental Hygienist](https://carejobs.now/jobs/concierge-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | $40-$48/hr | Nov 19 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 17 |
 | Jericho Road Community Health Center | [Dental Hygienist](https://carejobs.now/jobs/jericho-road-community-health-center/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | $34-$38/hr | Dec 16 |
 | Jericho Road Community Health Center | [Full-Time General Dentist](https://carejobs.now/jobs/jericho-road-community-health-center/full-time-general-dentist?utm_source=github&utm_medium=dental-jobs-list) | $140000-$150000/yr | Dec 16 |
 | Jericho Road Community Health Center | [Part-Time General Dentist](https://carejobs.now/jobs/jericho-road-community-health-center/part-time-general-dentist?utm_source=github&utm_medium=dental-jobs-list) | $68-$74/hr | Dec 16 |
 | North American Dental Group | [Dental Hygienist](https://carejobs.now/jobs/north-american-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 16 |
-| Concierge Dental Group | [Dental Hygienist](https://carejobs.now/jobs/concierge-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | $40-$48/hr | Nov 19 |

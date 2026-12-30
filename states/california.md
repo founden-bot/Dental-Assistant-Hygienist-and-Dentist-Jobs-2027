@@ -5,7 +5,7 @@ description: "327 open dental assistant, dental hygienist and dentist jobs in Ca
 
 # Dental Assistant, Hygienist and Dentist Jobs in California (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -113,6 +113,7 @@ Jump to: [Dental assistants](#dental-assistants) (183), [Dental hygienists](#den
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mosaic Dental Collective | [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 15 |
 | Comprehensive Mobile Care | [Part-Time Dentist (DDS/DMD) – Victorville, CA / High Desert / $900/Visit](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-dds-dmd-victorville-ca-high-desert-900-visit?utm_source=github&utm_medium=dental-jobs-list) | Los Angeles, CA |  | Dec 29 |
 | West Coast Dental | [General Dentist- Focused on Pediatrics](https://carejobs.now/jobs/west-coast-dental/general-dentist-focused-on-pediatrics?utm_source=github&utm_medium=dental-jobs-list) | Rialto, Riverside and 7 more, CA | $200000-$400000/yr | Dec 29 |
 | West Coast Dental | [Associate Dentist](https://carejobs.now/jobs/west-coast-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Hawthorne, Pico Rivera and 6 more, CA | $150,000-$400,000/yr | Dec 29 |
@@ -131,7 +132,6 @@ Jump to: [Dental assistants](#dental-assistants) (183), [Dental hygienists](#den
 | Gold Coast Dental | [Associate Dentist Sundays](https://carejobs.now/jobs/gold-coast-dental/associate-dentist-sundays?utm_source=github&utm_medium=dental-jobs-list) | Glendale, CA | $800/day | Dec 16 |
 | Western Dental | [Associate Dentist](https://carejobs.now/jobs/western-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Bellflower, CA |  | Dec 15 |
 | Mosaic Dental Collective | [Associate Dentist - Dr. Ronny Rasi](https://carejobs.now/jobs/mosaic-dental-collective/associate-dentist-dr-ronny-rasi?utm_source=github&utm_medium=dental-jobs-list) | Roseville, CA |  | Dec 15 |
-| Mosaic Dental Collective | [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 15 |
 | Dental Views | [Associate Dentist](https://carejobs.now/jobs/dental-views/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Murrieta, Temecula and 2 more, CA |  | Dec 12 |
 | Smile Brands | [Oral Surgeon](https://carejobs.now/jobs/smile-brands/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Fresno and Alameda, CA |  | Dec 11 |
 | Dental Dreams | [Dentist](https://carejobs.now/jobs/dental-dreams/dentist?utm_source=github&utm_medium=dental-jobs-list) | Santa Ana, Compton and 1 more, CA | $175,000-$350,000/yr | Dec 9 |

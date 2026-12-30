@@ -7,7 +7,7 @@ description: "870 open jobs for dentists, by state, with the pay each posting st
 
 **870 open in 47 states. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $39.38 and $121.39, with $89.77 in the middle. [All of them, with filters](https://carejobs.now/occupations/dentist?utm_source=github&utm_medium=dental-jobs-list).
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -73,6 +73,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mosaic Dental Collective | [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 15 |
 | AZ Cosmetic & Family Dentistry | [Associate Dentist](https://carejobs.now/jobs/az-cosmetic-and-family-dentistry/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Peoria, AZ | $250,000 - $400,000/year | Dec 29 |
 | Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, Dothan and 2 more, AL |  | Dec 29 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Auburn and Birmingham, AL |  | Dec 29 |
@@ -172,7 +173,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Great Expressions Dental Centers | [Locum Dentist](https://carejobs.now/jobs/great-expressions-dental-centers/locum-dentist?utm_source=github&utm_medium=dental-jobs-list) | Saginaw, TX | $150000-$200000/yr | Dec 15 |
 | Henry Ford Health | [Oral Surgeon](https://carejobs.now/jobs/henry-ford-health/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Detroit, MI |  | Dec 15 |
 | Mosaic Dental Collective | [Associate Dentist - Dr. Ronny Rasi](https://carejobs.now/jobs/mosaic-dental-collective/associate-dentist-dr-ronny-rasi?utm_source=github&utm_medium=dental-jobs-list) | Roseville, CA |  | Dec 15 |
-| Mosaic Dental Collective | [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 15 |
 | Open Sky Community Services | [DDS Asleep Overnight Counselor - Creek Street](https://carejobs.now/jobs/open-sky-community-services/dds-asleep-overnight-counselor-creek-street?utm_source=github&utm_medium=dental-jobs-list) | Wrentham, MA | $17.00 - $17.00/hour | Dec 15 |
 | SGA Dental Partners | [Dentist - Lady's Island Dental](https://carejobs.now/jobs/sga-dental-partners/dentist-lady-s-island-dental?utm_source=github&utm_medium=dental-jobs-list) | Beaufort, SC | $800/day | Dec 15 |
 | SGA Dental Partners | [General Dentist - Gilbert, AZ](https://carejobs.now/jobs/sga-dental-partners/general-dentist-gilbert-az?utm_source=github&utm_medium=dental-jobs-list) | Gilbert, AZ | $1000/day | Dec 15 |

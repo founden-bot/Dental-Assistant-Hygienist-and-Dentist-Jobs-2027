@@ -5,32 +5,33 @@ description: "45 open dental assistant, dental hygienist and dentist jobs in Ark
 
 # Dental Assistant, Hygienist and Dentist Jobs in Arkansas (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Little Rock](../cities/little-rock-ar.md) (10), [Springdale](../cities/springdale-ar.md) (7)
+By city: [Little Rock](../cities/little-rock-ar.md) (11), [Springdale](../cities/springdale-ar.md) (7)
 
 Jump to: [Dental assistants](#dental-assistants) (19), [Dental hygienists](#dental-hygienists) (11), [Dentists](#dentists) (15)
 
 ## Dental assistants
 
-**19 open in Arkansas. Updated Dec 30, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/arkansas?utm_source=github&utm_medium=dental-jobs-list).
+**19 open in Arkansas. Updated Dec 30, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/arkansas?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Rock Dental Brands | [Dental Assistant - Leap Kids Dental](https://carejobs.now/jobs/rock-dental-brands/dental-assistant-leap-kids-dental?utm_source=github&utm_medium=dental-jobs-list) | Jonesboro, Cabot and 1 more, AR |  | Dec 16 |
+| Rock Dental Brands | [Registered Dental Assistant - Leap Kids Dental](https://carejobs.now/jobs/rock-dental-brands/registered-dental-assistant-leap-kids-dental?utm_source=github&utm_medium=dental-jobs-list) | Pine Bluff, AR |  | Dec 9 |
+| Rock Dental Brands | [Dental Assistant - Impact Oral Surgery](https://carejobs.now/jobs/rock-dental-brands/dental-assistant-impact-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | Bryant, Little Rock and 2 more, AR |  | Dec 1 |
 | Rock Dental Brands | [Orthodontic Assistant - Westrock Orthodontics](https://carejobs.now/jobs/rock-dental-brands/orthodontic-assistant-westrock-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Bryant, West Memphis and 1 more, AR |  | Dec 30 |
 | Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Cabot and Russellville, AR | $15-$43/hr | Dec 29 |
 | Lumio Dental | [River Dental - Dental Assistant](https://carejobs.now/jobs/lumio-dental/river-dental-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Farmington and Bella Vista, AR |  | Dec 28 |
 | MB2 Dental | [Registered Dental Assistant](https://carejobs.now/jobs/mb2-dental/registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Fort Smith and Greenbrier, AR |  | Dec 17 |
 | Smile Brands | [Dental Assistant (with RDA)](https://carejobs.now/jobs/smile-brands/dental-assistant-with-rda?utm_source=github&utm_medium=dental-jobs-list) | Conway, AR |  | Dec 16 |
-| Rock Dental Brands | [Dental Assistant - Leap Kids Dental](https://carejobs.now/jobs/rock-dental-brands/dental-assistant-leap-kids-dental?utm_source=github&utm_medium=dental-jobs-list) | Jonesboro, Cabot and 1 more, AR |  | Dec 16 |
 | Arkansas Family Dental | [Registered Dental Assistant](https://carejobs.now/jobs/arkansas-family-dental/registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Little Rock, AR | $17-$25/hr | Dec 15 |
 | 360care | [Mobile Dental Assistant](https://carejobs.now/jobs/360care/mobile-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Little Rock, AR |  | Dec 15 |
 | Lumio Dental | [Lumio Dental - Lead Dental Assistant](https://carejobs.now/jobs/lumio-dental/lumio-dental-lead-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bentonville, AR |  | Dec 11 |
-| Rock Dental Brands | [Registered Dental Assistant - Leap Kids Dental](https://carejobs.now/jobs/rock-dental-brands/registered-dental-assistant-leap-kids-dental?utm_source=github&utm_medium=dental-jobs-list) | Pine Bluff, AR |  | Dec 9 |
 | Affordable Dentures & Implants | [Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Springdale, Hot Springs and 5 more, AR |  | Dec 8 |
 | Wellpath | [Dental Assistant](https://carejobs.now/jobs/wellpath/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Malvern, AR |  | Nov 11 |
 | Little Rock Family Dental Care | [Copy of Dental Assistant- West Little Rock](https://carejobs.now/jobs/little-rock-family-dental-care/copy-of-dental-assistant-west-little-rock?utm_source=github&utm_medium=dental-jobs-list) | Little Rock, AR |  | Nov 2 |

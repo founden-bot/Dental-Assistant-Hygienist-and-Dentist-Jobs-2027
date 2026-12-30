@@ -13,6 +13,7 @@ description: "16 open dental assistant, dental hygienist and dentist jobs in Nas
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Rock Dental Brands | [Dental Assistant - Dr. Edward Perdue Pediatric Dentistry](https://carejobs.now/jobs/rock-dental-brands/dental-assistant-dr-edward-perdue-pediatric-dentistry?utm_source=github&utm_medium=dental-jobs-list) |  | Nov 9 |
 | Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | $13-$25/hr | Dec 29 |
 | Vanderbilt University Medical Center | [Pediatric Orthodontic Assistant (Orthodontic Experience) (Part-Time)](https://carejobs.now/jobs/vanderbilt-university-medical-center/pediatric-orthodontic-assistant-orthodontic-experience-part-time?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 26 |
 | Vanderbilt University Medical Center | [Pediatric Orthodontic Assistant (Orthodontic Experience)](https://carejobs.now/jobs/vanderbilt-university-medical-center/pediatric-orthodontic-assistant-orthodontic-experience?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 21 |
@@ -26,6 +27,5 @@ description: "16 open dental assistant, dental hygienist and dentist jobs in Nas
 | Vanderbilt University Medical Center | [Dental Assistant](https://carejobs.now/jobs/vanderbilt-university-medical-center/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 11 |
 | Specialty Dental Brands | [Oral Surgeon](https://carejobs.now/jobs/specialty-dental-brands/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) |  | Nov 23 |
 | Tend | [Hygienist](https://carejobs.now/jobs/tend/hygienist?utm_source=github&utm_medium=dental-jobs-list) | $72-$92/hr | Nov 16 |
-| Rock Dental Brands | [Dental Assistant - Dr. Edward Perdue Pediatric Dentistry](https://carejobs.now/jobs/rock-dental-brands/dental-assistant-dr-edward-perdue-pediatric-dentistry?utm_source=github&utm_medium=dental-jobs-list) |  | Nov 9 |
 | Smile Brands | [Dental Assistant - Ortho](https://carejobs.now/jobs/smile-brands/dental-assistant-ortho?utm_source=github&utm_medium=dental-jobs-list) | $20-$23/hr | Oct 31 |
 | Mindy Thompson, DDS | [Registered Dental Assistant (RDA)](https://carejobs.now/jobs/mindy-thompson-dds/registered-dental-assistant-rda?utm_source=github&utm_medium=dental-jobs-list) | $60500-$70000/yr | Oct 29 |

@@ -13,8 +13,8 @@ description: "17 open dental assistant, dental hygienist and dentist jobs in Mon
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 30 |
 | Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 29 |
+| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 30 |
 | Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 29 |
 | Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 28 |
 | Lumio Dental | [General Dentist](https://carejobs.now/jobs/lumio-dental/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | $250000-$350000/yr | Dec 28 |

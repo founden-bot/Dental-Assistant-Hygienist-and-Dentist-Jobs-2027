@@ -13,9 +13,9 @@ description: "9 open dental assistant, dental hygienist and dentist jobs in Sacr
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Mosaic Dental Collective | [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 15 |
 | SGA Dental Partners | [Dental Assistant - East Sac Dental](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-east-sac-dental?utm_source=github&utm_medium=dental-jobs-list) | $30 - 33 / hr | Dec 23 |
 | Kentuckiana Smile Partners | [Full-time Registered Dental Hygienist - Sacramento, CA](https://carejobs.now/jobs/kentuckiana-smile-partners/full-time-registered-dental-hygienist-sacramento-ca?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 21 |
-| Mosaic Dental Collective | [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 15 |
 | Western Dental | [Dental Hygienist](https://carejobs.now/jobs/western-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 15 |
 | SGA Dental Partners | [Dental Assistant - RDAEF2 - East Sac Dental](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-rdaef2-east-sac-dental?utm_source=github&utm_medium=dental-jobs-list) | $36 - 39 / hr | Dec 14 |
 | Elica Health Centers | [Registered Dental Hygienist](https://carejobs.now/jobs/elica-health-centers/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | $55-$65/hr | Nov 30 |

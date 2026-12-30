@@ -13,6 +13,7 @@ description: "10 open dental assistant, dental hygienist and dentist jobs in Med
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Advantage Dental+ | [Dental Assistant - 4 days/week!](https://carejobs.now/jobs/advantage-dental/dental-assistant-4-days-week?utm_source=github&utm_medium=dental-jobs-list) |  | Oct 12 |
 | Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$43/hr | Dec 29 |
 | Willamette Dental Group | [Dental Assistant](https://carejobs.now/jobs/willamette-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $22-$41/hr | Dec 18 |
 | Willamette Dental Group | [General Dentist](https://carejobs.now/jobs/willamette-dental-group/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | $175,000-$215,000/yr | Nov 10 |
@@ -20,6 +21,5 @@ description: "10 open dental assistant, dental hygienist and dentist jobs in Med
 | Rogue Community Health | [Dental Assistant EFDA - On Call](https://carejobs.now/jobs/rogue-community-health/dental-assistant-efda-on-call?utm_source=github&utm_medium=dental-jobs-list) | $24.50/hour | Nov 5 |
 | Rogue Community Health | [Dental Hygienist](https://carejobs.now/jobs/rogue-community-health/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | $44.00/hour | Nov 5 |
 | Rogue Community Health | [Dental Hygienist - Part Time](https://carejobs.now/jobs/rogue-community-health/dental-hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | $44.00/hour | Nov 5 |
-| Advantage Dental+ | [Dental Assistant - 4 days/week!](https://carejobs.now/jobs/advantage-dental/dental-assistant-4-days-week?utm_source=github&utm_medium=dental-jobs-list) |  | Oct 12 |
 | DOCS Health | [Dental Assistants! Serve Those Who Serve: Join Our Mission in Military Health Readiness.](https://carejobs.now/jobs/docs-health/dental-assistants-serve-those-who-serve-join-our-mission-in-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) |  | Apr 28 |
 | DOCS Health | [RHRP - Dentist](https://carejobs.now/jobs/docs-health/rhrp-dentist?utm_source=github&utm_medium=dental-jobs-list) |  | Apr 24 |

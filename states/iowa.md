@@ -5,7 +5,7 @@ description: "41 open dental assistant, dental hygienist and dentist jobs in Iow
 
 # Dental Assistant, Hygienist and Dentist Jobs in Iowa (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,6 +21,7 @@ Jump to: [Dental assistants](#dental-assistants) (13), [Dental hygienists](#dent
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aria Care Partners | [Travel Dental Assistant](https://carejobs.now/jobs/aria-care-partners/travel-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA |  | Oct 19 |
 | Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, West Des Moines and 3 more, IA | $15-$43/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Coralville, IA | $13-$25/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Cedar Rapids, IA | $18-$38/hr | Dec 28 |
@@ -31,7 +32,6 @@ Jump to: [Dental assistants](#dental-assistants) (13), [Dental hygienists](#dent
 | Primary Health Care | [Dental Assistant - Marshalltown Clinic](https://carejobs.now/jobs/primary-health-care/dental-assistant-marshalltown-clinic?utm_source=github&utm_medium=dental-jobs-list) | Marshalltown, IA | $18.65-$27.98/hr | Oct 30 |
 | Aria Care Partners | [Part-Time Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/part-time-traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Sioux City, IA |  | Oct 20 |
 | Aria Care Partners | [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA |  | Oct 20 |
-| Aria Care Partners | [Travel Dental Assistant](https://carejobs.now/jobs/aria-care-partners/travel-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA |  | Oct 19 |
 | Affordable Dentures & Implants | [Part-time Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/part-time-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hinton, Moville and 6 more, IA |  | Oct 19 |
 | Iowa Primary Care Association | [Dental Assistant Sign On Bonus Available](https://carejobs.now/jobs/iowa-primary-care-association/dental-assistant-sign-on-bonus-available?utm_source=github&utm_medium=dental-jobs-list) | Marshalltown, IA | $19-$27.98/hr | Sep 24 |
 

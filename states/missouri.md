@@ -5,7 +5,7 @@ description: "102 open dental assistant, dental hygienist and dentist jobs in Mi
 
 # Dental Assistant, Hygienist and Dentist Jobs in Missouri (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,8 +21,8 @@ Jump to: [Dental assistants](#dental-assistants) (46), [Dental hygienists](#dent
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Rock Dental Brands | [Orthodontic Assistant - Westrock Orthodontics](https://carejobs.now/jobs/rock-dental-brands/orthodontic-assistant-westrock-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Raymore, Arnold and 3 more, MO |  | Dec 30 |
 | Elite Dental Partners | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/elite-dental-partners/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | St. Louis, MO | $25-$34/hr | Dec 29 |
+| Rock Dental Brands | [Orthodontic Assistant - Westrock Orthodontics](https://carejobs.now/jobs/rock-dental-brands/orthodontic-assistant-westrock-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Raymore, Arnold and 3 more, MO |  | Dec 30 |
 | Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Springfield, MO | $13-$25/hr | Dec 29 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | St. Peters, MO |  | Dec 29 |
 | Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Kansas City, Festus and 1 more, MO | $15-$43/hr | Dec 29 |

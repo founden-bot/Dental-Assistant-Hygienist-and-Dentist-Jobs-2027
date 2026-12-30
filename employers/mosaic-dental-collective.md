@@ -13,9 +13,9 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Mosaic
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 15 |
 | [Registered Dental Assistant - Redmond Art of Dentistry](https://carejobs.now/jobs/mosaic-dental-collective/registered-dental-assistant-redmond-art-of-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Redmond, WA | $28.15-$32.38 hr | Dec 18 |
 | [Associate Dentist - Dr. Ronny Rasi](https://carejobs.now/jobs/mosaic-dental-collective/associate-dentist-dr-ronny-rasi?utm_source=github&utm_medium=dental-jobs-list) | Roseville, CA |  | Dec 15 |
-| [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 15 |
 | [Registered Dental Assistant - Bellevue Dental Care](https://carejobs.now/jobs/mosaic-dental-collective/registered-dental-assistant-bellevue-dental-care?utm_source=github&utm_medium=dental-jobs-list) | Bellevue, WA | $28.15-$32.38 hr | Dec 14 |
 | [Traveling Dentist - Sacramento, Walnut Creek & Napa, CA](https://carejobs.now/jobs/mosaic-dental-collective/traveling-dentist-sacramento-walnut-creek-napa-ca?utm_source=github&utm_medium=dental-jobs-list) | Walnut Creek, CA |  | Dec 3 |
 | [Dental Hygienist - Leavenworth Dental](https://carejobs.now/jobs/mosaic-dental-collective/dental-hygienist-leavenworth-dental?utm_source=github&utm_medium=dental-jobs-list) | Leavenworth, WA | $51-$62 hr | Nov 30 |

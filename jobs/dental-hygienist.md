@@ -7,7 +7,7 @@ description: "681 open jobs for dental hygienists, by state, with the pay each p
 
 **681 open in 43 states. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $46.00 and $60.00, with $52.10 in the middle. [All of them, with filters](https://carejobs.now/occupations/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list).
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -69,6 +69,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Concierge Dental Group | [Dental Hygienist](https://carejobs.now/jobs/concierge-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Williamsville and Buffalo, NY | $40-$48/hr | Nov 19 |
 | 42 North Dental | [Dental Hygienist](https://carejobs.now/jobs/42-north-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | East Hartford, Ansonia and 8 more, CT |  | Dec 29 |
 | Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Foley, AL |  | Dec 29 |
 | Aspen Dental | [Dental Hygienist (RDH) - $15,000 Sign On Bonus](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-15-000-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | St. Louis, MO | $ 52-$58 /hr | Dec 29 |
@@ -268,4 +269,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | SWLA Center for Health Services | [Dental Hygienist](https://carejobs.now/jobs/swla-center-for-health-services/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Crowley and Lafayette, LA |  | Nov 26 |
 | HealthDrive | [Dental Hygienist](https://carejobs.now/jobs/healthdrive/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Framingham, MA |  | Nov 25 |
 | HealthDrive | [Dental Hygienist (RDH)](https://carejobs.now/jobs/healthdrive/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Newton, MA |  | Nov 25 |
-| Mosaic Dental Collective | [Dental Hygienist - Spektor Dental](https://carejobs.now/jobs/mosaic-dental-collective/dental-hygienist-spektor-dental?utm_source=github&utm_medium=dental-jobs-list) | Bellevue, WA | $72-$77+/hr | Nov 25 |

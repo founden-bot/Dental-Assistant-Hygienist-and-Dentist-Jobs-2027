@@ -2,7 +2,7 @@
 
 Open jobs for dental assistants (RDA, CDA), dental hygienists (RDH) and dentists (DDS, DMD) at US dental practices, community health centers, hospitals and DSOs, by state, with the pay each posting states.
 
-**2,890 open dental assistant, dental hygienist and dentist jobs in 48 states and Washington, DC. Updated Dec 30, 2026.** This list holds 1,883 of them, 910 with the pay in the posting: open your state for its jobs.
+**2,890 open dental assistant, dental hygienist and dentist jobs in 48 states and Washington, DC. Updated Dec 30, 2026.** This list holds 1,884 of them, 910 with the pay in the posting: open your state for its jobs.
 
 [CareJobs.Now](https://carejobs.now/?utm_source=github&utm_medium=dental-jobs-list) reads the job sites of hospitals, clinics, care companies and staffing agencies every night, and this list follows twice a day. A job leaves it when its employer takes it down.
 
@@ -80,7 +80,7 @@ Open jobs in each state. Its page has the jobs, and the pay for each kind.
 
 ## By city
 
-[Chicago, IL](cities/chicago-il.md) (28), [Denver, CO](cities/denver-co.md) (26), [Baltimore, MD](cities/baltimore-md.md) (25), [Las Vegas, NV](cities/las-vegas-nv.md) (22), [Boston, MA](cities/boston-ma.md) (21), [Indianapolis, IN](cities/indianapolis-in.md) (20), [Tucson, AZ](cities/tucson-az.md) (20), [Albuquerque, NM](cities/albuquerque-nm.md) (19), [Columbus, OH](cities/columbus-oh.md) (19), [Greenville, SC](cities/greenville-sc.md) (18), [Philadelphia, PA](cities/philadelphia-pa.md) (18), [Phoenix, AZ](cities/phoenix-az.md) (18), [St. Louis, MO](cities/st-louis-mo.md) (18), [Atlanta, GA](cities/atlanta-ga.md) (17), [Madison, WI](cities/madison-wi.md) (17), [Montgomery, AL](cities/montgomery-al.md) (17), [Houston, TX](cities/houston-tx.md) (16), [Nashville, TN](cities/nashville-tn.md) (16), [Omaha, NE](cities/omaha-ne.md) (15), [Seattle, WA](cities/seattle-wa.md) (15), [Asheville, NC](cities/asheville-nc.md) (14), [San Antonio, TX](cities/san-antonio-tx.md) (14), [Los Angeles, CA](cities/los-angeles-ca.md) (13), [Wichita, KS](cities/wichita-ks.md) (13), [Wilmington, DE](cities/wilmington-de.md) (13), [Dallas, TX](cities/dallas-tx.md) (12), [Des Moines, IA](cities/des-moines-ia.md) (12), [Jackson, MS](cities/jackson-ms.md) (12), [Lexington, KY](cities/lexington-ky.md) (12), [Milwaukee, WI](cities/milwaukee-wi.md) (12), [South Bend, IN](cities/south-bend-in.md) (12), [Worcester, MA](cities/worcester-ma.md) (12), [Aurora, CO](cities/aurora-co.md) (11), [Austin, TX](cities/austin-tx.md) (11), [Colorado Springs, CO](cities/colorado-springs-co.md) (11), [Columbia, SC](cities/columbia-sc.md) (11), [Portland, OR](cities/portland-or.md) (11), [Richmond, VA](cities/richmond-va.md) (11), [Rochester, MN](cities/rochester-mn.md) (11), [Topeka, KS](cities/topeka-ks.md) (11), [Washington, DC](cities/washington-dc.md) (11), [Detroit, MI](cities/detroit-mi.md) (10), [Greeley, CO](cities/greeley-co.md) (10), [Kalamazoo, MI](cities/kalamazoo-mi.md) (10), [Little Rock, AR](cities/little-rock-ar.md) (10), [Medford, OR](cities/medford-or.md) (10), [Santa Fe, NM](cities/santa-fe-nm.md) (10), [Springfield, MO](cities/springfield-mo.md) (10), [St. Paul, MN](cities/st-paul-mn.md) (10), [Jacksonville, FL](cities/jacksonville-fl.md) (9), [Kansas City, KS](cities/kansas-city-ks.md) (9), [Louisville, KY](cities/louisville-ky.md) (9), [Marietta, GA](cities/marietta-ga.md) (9), [Mesa, AZ](cities/mesa-az.md) (9), [Raleigh, NC](cities/raleigh-nc.md) (9), [Sacramento, CA](cities/sacramento-ca.md) (9), [Yakima, WA](cities/yakima-wa.md) (9), [Bellevue, WA](cities/bellevue-wa.md) (8), [Brooklyn, NY](cities/brooklyn-ny.md) (8), [Cleveland, OH](cities/cleveland-oh.md) (8)
+[Chicago, IL](cities/chicago-il.md) (28), [Denver, CO](cities/denver-co.md) (26), [Baltimore, MD](cities/baltimore-md.md) (25), [Las Vegas, NV](cities/las-vegas-nv.md) (22), [Boston, MA](cities/boston-ma.md) (21), [Indianapolis, IN](cities/indianapolis-in.md) (20), [Tucson, AZ](cities/tucson-az.md) (20), [Albuquerque, NM](cities/albuquerque-nm.md) (19), [Columbus, OH](cities/columbus-oh.md) (19), [Greenville, SC](cities/greenville-sc.md) (18), [Philadelphia, PA](cities/philadelphia-pa.md) (18), [Phoenix, AZ](cities/phoenix-az.md) (18), [St. Louis, MO](cities/st-louis-mo.md) (18), [Atlanta, GA](cities/atlanta-ga.md) (17), [Madison, WI](cities/madison-wi.md) (17), [Montgomery, AL](cities/montgomery-al.md) (17), [Houston, TX](cities/houston-tx.md) (16), [Nashville, TN](cities/nashville-tn.md) (16), [Omaha, NE](cities/omaha-ne.md) (15), [Seattle, WA](cities/seattle-wa.md) (15), [Asheville, NC](cities/asheville-nc.md) (14), [San Antonio, TX](cities/san-antonio-tx.md) (14), [Los Angeles, CA](cities/los-angeles-ca.md) (13), [Wichita, KS](cities/wichita-ks.md) (13), [Wilmington, DE](cities/wilmington-de.md) (13), [Dallas, TX](cities/dallas-tx.md) (12), [Des Moines, IA](cities/des-moines-ia.md) (12), [Jackson, MS](cities/jackson-ms.md) (12), [Lexington, KY](cities/lexington-ky.md) (12), [Milwaukee, WI](cities/milwaukee-wi.md) (12), [South Bend, IN](cities/south-bend-in.md) (12), [Worcester, MA](cities/worcester-ma.md) (12), [Aurora, CO](cities/aurora-co.md) (11), [Austin, TX](cities/austin-tx.md) (11), [Colorado Springs, CO](cities/colorado-springs-co.md) (11), [Columbia, SC](cities/columbia-sc.md) (11), [Little Rock, AR](cities/little-rock-ar.md) (11), [Portland, OR](cities/portland-or.md) (11), [Richmond, VA](cities/richmond-va.md) (11), [Rochester, MN](cities/rochester-mn.md) (11), [Topeka, KS](cities/topeka-ks.md) (11), [Washington, DC](cities/washington-dc.md) (11), [Detroit, MI](cities/detroit-mi.md) (10), [Greeley, CO](cities/greeley-co.md) (10), [Kalamazoo, MI](cities/kalamazoo-mi.md) (10), [Medford, OR](cities/medford-or.md) (10), [Santa Fe, NM](cities/santa-fe-nm.md) (10), [Springfield, MO](cities/springfield-mo.md) (10), [St. Paul, MN](cities/st-paul-mn.md) (10), [Jacksonville, FL](cities/jacksonville-fl.md) (9), [Kansas City, KS](cities/kansas-city-ks.md) (9), [Louisville, KY](cities/louisville-ky.md) (9), [Marietta, GA](cities/marietta-ga.md) (9), [Mesa, AZ](cities/mesa-az.md) (9), [Peoria, IL](cities/peoria-il.md) (9), [Raleigh, NC](cities/raleigh-nc.md) (9), [Sacramento, CA](cities/sacramento-ca.md) (9), [Yakima, WA](cities/yakima-wa.md) (9), [Bellevue, WA](cities/bellevue-wa.md) (8), [Brooklyn, NY](cities/brooklyn-ny.md) (8)
 
 107 more cities have a page: each state's page names its own.
 
@@ -92,7 +92,7 @@ The counts are of the jobs on this list whose title names the work.
 
 ## By employer
 
-[SGA Dental Partners](employers/sga-dental-partners.md) (96), [Specialty Dental Brands](employers/specialty-dental-brands.md) (42), [Aspen Dental](employers/aspen-dental.md) (37), [DOCS Health](employers/docs-health.md) (33), [Comprehensive Mobile Care](employers/comprehensive-mobile-care.md) (32), [Dental Care Alliance](employers/dental-care-alliance.md) (31), [American Dental Companies](employers/american-dental-companies.md) (30), [Lumio Dental](employers/lumio-dental.md) (30), [Aligned Dental Partners](employers/aligned-dental-partners.md) (29), [Dental Dreams](employers/dental-dreams.md) (22), [Guardian Dentistry Partners](employers/guardian-dentistry-partners.md) (22), [North American Dental Group](employers/north-american-dental-group.md) (22), [Smile Brands](employers/smile-brands.md) (21), [Benevis](employers/benevis.md) (20), [Great Expressions Dental Centers](employers/great-expressions-dental-centers.md) (20), [Chord Specialty Dental Partners](employers/chord-specialty-dental-partners.md) (19), [Coast Dental](employers/coast-dental.md) (18), [Lone Peak Dental Group](employers/lone-peak-dental-group.md) (18), [Affordable Dentures & Implants](employers/affordable-dentures-and-implants.md) (17), [Affinity Dental Management](employers/affinity-dental-management.md) (16), [MB2 Dental](employers/mb2-dental.md) (16), [Mosaic Dental Collective](employers/mosaic-dental-collective.md) (16), [Hero Practice Services](employers/hero-practice-services.md) (15), [Rock Dental Brands](employers/rock-dental-brands.md) (14), [Star Dental Partners](employers/star-dental-partners.md) (14), [Western Dental](employers/western-dental.md) (13), [Advantage Dental+](employers/advantage-dental.md) (12), [Dental365](employers/dental365.md) (12), [Dentserv Dental Services](employers/dentserv-dental-services.md) (12), [Willamette Dental Group](employers/willamette-dental-group.md) (12), [42 North Dental](employers/42-north-dental.md) (11), [Familia Dental & Vivid Smiles](employers/familia-dental-and-vivid-smiles.md) (11), [Independence Dental Services](employers/independence-dental-services.md) (11), [Oral Surgery Partners](employers/oral-surgery-partners.md) (11), [Wellpath](employers/wellpath.md) (11), [Aria Care Partners](employers/aria-care-partners.md) (10), [Choice Healthcare Services](employers/choice-healthcare-services.md) (10), [Orthodontic Experts](employers/orthodontic-experts.md) (10), [Park Dental](employers/park-dental.md) (10), [ProSmile](employers/prosmile.md) (10), [Accelerate Dental](employers/accelerate-dental.md) (9), [Apple Tree Dental](employers/apple-tree-dental.md) (9), [Archway Dental Partners](employers/archway-dental-partners.md) (9), [Riccobene Associates Family Dentistry](employers/riccobene-associates-family-dentistry.md) (9), [Southern Orthodontic Partners](employers/southern-orthodontic-partners.md) (9), [Ascendent Health Partners](employers/ascendent-health-partners.md) (8), [Denver Health](employers/denver-health.md) (8), [El Rio Health](employers/el-rio-health.md) (8), [PepperPointe Partnerships](employers/pepperpointe-partnerships.md) (8), [Perfect Dental Management](employers/perfect-dental-management.md) (8), [Sage Dental](employers/sage-dental.md) (8), [Smile Programs](employers/smile-programs.md) (8), [The Smilist](employers/the-smilist.md) (8), [Wave Dental Professionals](employers/wave-dental-professionals.md) (8), [Absolute Dental](employers/absolute-dental.md) (7), [Dental Health Associates of Madison](employers/dental-health-associates-of-madison.md) (7), [El Centro Family Health](employers/el-centro-family-health.md) (7), [Elite Dental Partners](employers/elite-dental-partners.md) (7), [Family Dental Health](employers/family-dental-health.md) (7), [Freedom Dental Health](employers/freedom-dental-health.md) (7), [Jefferson Dental & Orthodontics](employers/jefferson-dental-and-orthodontics.md) (7), [Kentuckiana Smile Partners](employers/kentuckiana-smile-partners.md) (7), [Laurel Dental Office](employers/laurel-dental-office.md) (7), [NaphCare](employers/naphcare.md) (7), [Nationwide Children's Hospital](employers/nationwide-childrens-hospital.md) (7), [Peak Dental Services](employers/peak-dental-services.md) (7), [Premier Care Dental Management](employers/premier-care-dental-management.md) (7), [ProGrin Dental](employers/progrin-dental.md) (7), [Sea Mar Community Health Centers](employers/sea-mar-community-health-centers.md) (7), [Smilebuilderz](employers/smilebuilderz.md) (7), [West Coast Dental](employers/west-coast-dental.md) (7), [Bluetree Practice Services](employers/bluetree-practice-services.md) (6), [Carolina's Dentist](employers/carolinas-dentist.md) (6), [Community Dental Partners](employers/community-dental-partners.md) (6), [Harbor Health Services](employers/harbor-health-services.md) (6), [HealthDrive](employers/healthdrive.md) (6), [HealthPartners](employers/healthpartners.md) (6), [Heritage Health](employers/heritage-health.md) (6), [Kaiser Permanente](employers/kaiser-permanente.md) (6), [Kids Dental Brands](employers/kids-dental-brands.md) (6)
+[SGA Dental Partners](employers/sga-dental-partners.md) (96), [Specialty Dental Brands](employers/specialty-dental-brands.md) (42), [Aspen Dental](employers/aspen-dental.md) (37), [DOCS Health](employers/docs-health.md) (33), [Comprehensive Mobile Care](employers/comprehensive-mobile-care.md) (32), [Dental Care Alliance](employers/dental-care-alliance.md) (31), [American Dental Companies](employers/american-dental-companies.md) (30), [Lumio Dental](employers/lumio-dental.md) (30), [Aligned Dental Partners](employers/aligned-dental-partners.md) (29), [Dental Dreams](employers/dental-dreams.md) (22), [Guardian Dentistry Partners](employers/guardian-dentistry-partners.md) (22), [North American Dental Group](employers/north-american-dental-group.md) (22), [Smile Brands](employers/smile-brands.md) (21), [Benevis](employers/benevis.md) (20), [Great Expressions Dental Centers](employers/great-expressions-dental-centers.md) (20), [Chord Specialty Dental Partners](employers/chord-specialty-dental-partners.md) (19), [Coast Dental](employers/coast-dental.md) (18), [Lone Peak Dental Group](employers/lone-peak-dental-group.md) (18), [Affordable Dentures & Implants](employers/affordable-dentures-and-implants.md) (17), [Affinity Dental Management](employers/affinity-dental-management.md) (16), [MB2 Dental](employers/mb2-dental.md) (16), [Mosaic Dental Collective](employers/mosaic-dental-collective.md) (16), [Hero Practice Services](employers/hero-practice-services.md) (15), [Rock Dental Brands](employers/rock-dental-brands.md) (15), [Star Dental Partners](employers/star-dental-partners.md) (14), [Western Dental](employers/western-dental.md) (13), [Advantage Dental+](employers/advantage-dental.md) (12), [Dental365](employers/dental365.md) (12), [Dentserv Dental Services](employers/dentserv-dental-services.md) (12), [Willamette Dental Group](employers/willamette-dental-group.md) (12), [42 North Dental](employers/42-north-dental.md) (11), [Familia Dental & Vivid Smiles](employers/familia-dental-and-vivid-smiles.md) (11), [Independence Dental Services](employers/independence-dental-services.md) (11), [Oral Surgery Partners](employers/oral-surgery-partners.md) (11), [Wellpath](employers/wellpath.md) (11), [Aria Care Partners](employers/aria-care-partners.md) (10), [Choice Healthcare Services](employers/choice-healthcare-services.md) (10), [Orthodontic Experts](employers/orthodontic-experts.md) (10), [Park Dental](employers/park-dental.md) (10), [ProSmile](employers/prosmile.md) (10), [Accelerate Dental](employers/accelerate-dental.md) (9), [Apple Tree Dental](employers/apple-tree-dental.md) (9), [Archway Dental Partners](employers/archway-dental-partners.md) (9), [Riccobene Associates Family Dentistry](employers/riccobene-associates-family-dentistry.md) (9), [Southern Orthodontic Partners](employers/southern-orthodontic-partners.md) (9), [Ascendent Health Partners](employers/ascendent-health-partners.md) (8), [Denver Health](employers/denver-health.md) (8), [El Rio Health](employers/el-rio-health.md) (8), [PepperPointe Partnerships](employers/pepperpointe-partnerships.md) (8), [Perfect Dental Management](employers/perfect-dental-management.md) (8), [Sage Dental](employers/sage-dental.md) (8), [Smile Programs](employers/smile-programs.md) (8), [The Smilist](employers/the-smilist.md) (8), [Wave Dental Professionals](employers/wave-dental-professionals.md) (8), [Absolute Dental](employers/absolute-dental.md) (7), [Dental Health Associates of Madison](employers/dental-health-associates-of-madison.md) (7), [El Centro Family Health](employers/el-centro-family-health.md) (7), [Elite Dental Partners](employers/elite-dental-partners.md) (7), [Family Dental Health](employers/family-dental-health.md) (7), [Freedom Dental Health](employers/freedom-dental-health.md) (7), [Jefferson Dental & Orthodontics](employers/jefferson-dental-and-orthodontics.md) (7), [Kentuckiana Smile Partners](employers/kentuckiana-smile-partners.md) (7), [Laurel Dental Office](employers/laurel-dental-office.md) (7), [NaphCare](employers/naphcare.md) (7), [Nationwide Children's Hospital](employers/nationwide-childrens-hospital.md) (7), [Peak Dental Services](employers/peak-dental-services.md) (7), [Premier Care Dental Management](employers/premier-care-dental-management.md) (7), [ProGrin Dental](employers/progrin-dental.md) (7), [Sea Mar Community Health Centers](employers/sea-mar-community-health-centers.md) (7), [Smilebuilderz](employers/smilebuilderz.md) (7), [West Coast Dental](employers/west-coast-dental.md) (7), [Bluetree Practice Services](employers/bluetree-practice-services.md) (6), [Carolina's Dentist](employers/carolinas-dentist.md) (6), [Community Dental Partners](employers/community-dental-partners.md) (6), [Harbor Health Services](employers/harbor-health-services.md) (6), [HealthDrive](employers/healthdrive.md) (6), [HealthPartners](employers/healthpartners.md) (6), [Heritage Health](employers/heritage-health.md) (6), [Kaiser Permanente](employers/kaiser-permanente.md) (6), [Kids Dental Brands](employers/kids-dental-brands.md) (6)
 
 ## Before you apply
 
@@ -126,18 +126,18 @@ The same list as data: [data/jobs.json](data/jobs.json), free to reuse with cred
 
 ## Jobs
 
-A few from every state: one of each employer, each kind of job in turn. [Each state's page](#by-state) has more.
+A few from every state: one of each employer, each kind of job in turn, first the jobs whose page sends you on to that same job. [Each state's page](#by-state) has more.
 
 ### Alabama
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, Dothan and 2 more, AL |  | Dec 29 |
-| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 30 |
 | Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 29 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, Dothan and 2 more, AL |  | Dec 29 |
+| Aria Care Partners | [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Huntsville, AL |  | Oct 20 |
 | Guardian Dentistry Partners | [Dental Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Birmingham and Montgomery, AL |  | Dec 22 |
+| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 30 |
 | Lumio Dental | [General Dentist](https://carejobs.now/jobs/lumio-dental/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL | $250000-$350000/yr | Dec 28 |
-| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Midfield, AL |  | Dec 29 |
 
 ### Alaska
 
@@ -165,23 +165,23 @@ A few from every state: one of each employer, each kind of job in turn. [Each st
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Rock Dental Brands | [Orthodontic Assistant - Westrock Orthodontics](https://carejobs.now/jobs/rock-dental-brands/orthodontic-assistant-westrock-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Bryant, West Memphis and 1 more, AR |  | Dec 30 |
+| Rock Dental Brands | [Dental Assistant - Leap Kids Dental](https://carejobs.now/jobs/rock-dental-brands/dental-assistant-leap-kids-dental?utm_source=github&utm_medium=dental-jobs-list) | Jonesboro, Cabot and 1 more, AR |  | Dec 16 |
 | Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Little Rock, Cabot and 1 more, AR |  | Dec 29 |
 | Lumio Dental | [Post-Grad Mentorship Opportunity for Dentists](https://carejobs.now/jobs/lumio-dental/post-grad-mentorship-opportunity-for-dentists?utm_source=github&utm_medium=dental-jobs-list) | Springdale, AR | $250000-$350000/yr | Dec 28 |
 | 360care | [Dentist](https://carejobs.now/jobs/360care/dentist?utm_source=github&utm_medium=dental-jobs-list) | Wynne, Texarkana and 3 more, AR |  | Dec 12 |
-| MB2 Dental | [Registered Dental Assistant](https://carejobs.now/jobs/mb2-dental/registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Fort Smith and Greenbrier, AR |  | Dec 17 |
 | Smile Brands | [Locum General Dentist](https://carejobs.now/jobs/smile-brands/locum-general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Little Rock and Fayetteville, AR |  | Dec 10 |
+| Community Clinic (Northwest Arkansas) | [General Dentist (PRN)](https://carejobs.now/jobs/community-clinic-northwest-arkansas/general-dentist-prn?utm_source=github&utm_medium=dental-jobs-list) | Springdale, AR |  | Dec 6 |
 
 ### California
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mosaic Dental Collective | [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 15 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Rancho Mirage, San Francisco and 1 more, CA |  | Dec 29 |
-| Comprehensive Mobile Care | [Part-Time Dentist (DDS/DMD) – Victorville, CA / High Desert / $900/Visit](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-dds-dmd-victorville-ca-high-desert-900-visit?utm_source=github&utm_medium=dental-jobs-list) | Los Angeles, CA |  | Dec 29 |
 | Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Visalia, CA |  | Dec 29 |
+| Comprehensive Mobile Care | [Part-Time Dentist (DDS/DMD) – Victorville, CA / High Desert / $900/Visit](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-dds-dmd-victorville-ca-high-desert-900-visit?utm_source=github&utm_medium=dental-jobs-list) | Los Angeles, CA |  | Dec 29 |
 | Dental Dreams | [Dental Assistant (Fontana)](https://carejobs.now/jobs/dental-dreams/dental-assistant-fontana?utm_source=github&utm_medium=dental-jobs-list) | Fontana, CA | $18-$22/hr | Dec 29 |
-| West Coast Dental | [General Dentist- Focused on Pediatrics](https://carejobs.now/jobs/west-coast-dental/general-dentist-focused-on-pediatrics?utm_source=github&utm_medium=dental-jobs-list) | Rialto, Riverside and 7 more, CA | $200000-$400000/yr | Dec 29 |
-| Kentuckiana Smile Partners | [Full-time Registered Dental Hygienist - Sacramento, CA](https://carejobs.now/jobs/kentuckiana-smile-partners/full-time-registered-dental-hygienist-sacramento-ca?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 21 |
+| West Coast Dental | [RDH - Hygienist](https://carejobs.now/jobs/west-coast-dental/rdh-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Los Angeles, Hawthorne and 8 more, CA | $50-$85/hr | Dec 28 |
 
 ### Colorado
 
@@ -231,9 +231,9 @@ A few from every state: one of each employer, each kind of job in turn. [Each st
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Pensacola, FL |  | Dec 30 |
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Gainesville, Yulee and 3 more, FL |  | Dec 29 |
 | Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Crestview, FL |  | Dec 29 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Gainesville, Yulee and 3 more, FL |  | Dec 29 |
+| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Pensacola, FL |  | Dec 30 |
 | Guardian Dentistry Partners | [Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/hygienist?utm_source=github&utm_medium=dental-jobs-list) | St. Petersburg and Tamarac, FL |  | Dec 29 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Tampa, Clearwater and 1 more, FL |  | Dec 29 |
 | SGA Dental Partners | [Dentist - Dale D. Batten DMD, PA](https://carejobs.now/jobs/sga-dental-partners/dentist-dale-d-batten-dmd-pa?utm_source=github&utm_medium=dental-jobs-list) | DeLand, FL | $1000/day | Dec 29 |
@@ -242,12 +242,12 @@ A few from every state: one of each employer, each kind of job in turn. [Each st
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Martinez, Valdosta and 3 more, GA |  | Dec 30 |
+| Aria Care Partners | [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Marietta and Valdosta, GA |  | Oct 20 |
 | Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Blue Ridge, Kingsland and 1 more, GA |  | Dec 29 |
-| Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Marietta, GA |  | Dec 29 |
+| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Martinez, Valdosta and 3 more, GA |  | Dec 30 |
 | Great Expressions Dental Centers | [Dental Hygienist](https://carejobs.now/jobs/great-expressions-dental-centers/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Fayetteville, Conyers and 2 more, GA |  | Dec 28 |
+| Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Marietta, GA |  | Dec 29 |
 | J.C. Lewis Primary Healthcare Center | [PRN - PART TIME Dentist - Savannah, GA](https://carejobs.now/jobs/jc-lewis-primary-healthcare-center/prn-part-time-dentist-savannah-ga?utm_source=github&utm_medium=dental-jobs-list) | Savannah, GA |  | Dec 28 |
-| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Cartersville, GA |  | Dec 29 |
 
 ### Idaho
 
@@ -264,34 +264,34 @@ A few from every state: one of each employer, each kind of job in turn. [Each st
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Aurora, Algonquin and 1 more, IL |  | Dec 30 |
+| Aria Care Partners | [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Peoria, IL |  | Oct 20 |
 | Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Bloomington, Chicago and 6 more, IL |  | Dec 29 |
 | Elite Dental Partners | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/elite-dental-partners/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Geneva and Wheaton, IL | $25-$34/hr | Dec 29 |
-| PrimeCare Health | [Dental Assistant (DA)](https://carejobs.now/jobs/primecare-health/dental-assistant-da?utm_source=github&utm_medium=dental-jobs-list) | Chicago, IL | $17.34-$23.5/hr | Dec 29 |
+| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Aurora, Algonquin and 1 more, IL |  | Dec 30 |
 | DOCS Health | [General Dentist](https://carejobs.now/jobs/docs-health/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Edwardsville, IL |  | Dec 28 |
-| Dental Dreams | [Dental Assistant (Waukegan)](https://carejobs.now/jobs/dental-dreams/dental-assistant-waukegan?utm_source=github&utm_medium=dental-jobs-list) | Waukegan, IL | $16-$17/hr | Dec 29 |
+| PrimeCare Health | [Dental Assistant (DA)](https://carejobs.now/jobs/primecare-health/dental-assistant-da?utm_source=github&utm_medium=dental-jobs-list) | Chicago, IL | $17.34-$23.5/hr | Dec 29 |
 
 ### Indiana
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bloomington, Michigan City and 5 more, IN | $15-$43/hr | Dec 29 |
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Highland, IN | $19-$26/hr | Dec 24 |
 | Comprehensive Mobile Care | [Part-Time Dentist / Outpatient Clinic Setting](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting?utm_source=github&utm_medium=dental-jobs-list) | Fort Wayne, IN |  | Dec 29 |
-| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Fishers and Carmel, IN | $38-$61/hr | Dec 22 |
-| Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Indianapolis, IN | $22-$30/hr | Dec 28 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Fort Wayne, Clarksville and 3 more, IN |  | Dec 29 |
 | Indiana Health Centers | [Dentist (Part Time) - Western Ave Clinic, South Bend](https://carejobs.now/jobs/indiana-health-centers/dentist-part-time-western-ave-clinic-south-bend?utm_source=github&utm_medium=dental-jobs-list) | South Bend, IN |  | Dec 23 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Columbus and Lafayette, IN |  | Dec 17 |
+| Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Indianapolis, IN | $22-$30/hr | Dec 28 |
 
 ### Iowa
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aria Care Partners | [Travel Dental Assistant](https://carejobs.now/jobs/aria-care-partners/travel-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA |  | Oct 19 |
 | Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Ottumwa, IA |  | Dec 29 |
 | Broadlawns Medical Center | [Dental Hygienist - Dental Clinic - Full Time - 0.8FTE](https://carejobs.now/jobs/broadlawns-medical-center/dental-hygienist-dental-clinic-full-time-0-8fte?utm_source=github&utm_medium=dental-jobs-list) | Iowa |  | Dec 22 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | Knoxville, IA |  | Dec 17 |
 | Aligned Dental Partners | [Full or Part Time Registered Dental Hygienist - Oskaloosa, IA](https://carejobs.now/jobs/aligned-dental-partners/full-or-part-time-registered-dental-hygienist-oskaloosa-ia?utm_source=github&utm_medium=dental-jobs-list) | Oskaloosa, IA |  | Dec 18 |
-| Smile Brands | [Dental Assistant](https://carejobs.now/jobs/smile-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Atlantic, IA |  | Dec 16 |
-| Shared Practices Group | [Lead Restorative Dentist (Smile Specialist): Full-Arch Implant Practice](https://carejobs.now/jobs/shared-practices-group/lead-restorative-dentist-smile-specialist-full-arch-implant-practice?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA | $200000-$500000/yr | Dec 16 |
+| Smile Brands | [Dental Hygienist](https://carejobs.now/jobs/smile-brands/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Atlantic and Dubuque, IA |  | Dec 16 |
 
 ### Kansas
 
@@ -363,12 +363,12 @@ A few from every state: one of each employer, each kind of job in turn. [Each st
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Monroe, Lathrup Village and 6 more, MI |  | Dec 29 |
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Southfield, MI | $19-$26/hr | Dec 24 |
 | Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Monroe, Grandville and 1 more, MI |  | Dec 29 |
 | Comprehensive Mobile Care | [Part-Time Dentist / Outpatient Clinic Setting](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting?utm_source=github&utm_medium=dental-jobs-list) | Kalamazoo and Grand Rapids, MI |  | Dec 29 |
-| btyDENTAL | [Dental Assistant](https://carejobs.now/jobs/btydental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | New Haven, MI | $19-$29/hr | Dec 29 |
+| Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Monroe, Lathrup Village and 6 more, MI |  | Dec 29 |
 | Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | Southfield, Southgate and 1 more, MI |  | Dec 28 |
-| Seva Dental Team | [Dental Assistant](https://carejobs.now/jobs/seva-dental-team/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Grandville and Livonia, MI |  | Dec 28 |
+| btyDENTAL | [Dental Assistant](https://carejobs.now/jobs/btydental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | New Haven, MI | $19-$29/hr | Dec 29 |
 
 ### Minnesota
 
@@ -396,9 +396,9 @@ A few from every state: one of each employer, each kind of job in turn. [Each st
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Rock Dental Brands | [Orthodontic Assistant - Westrock Orthodontics](https://carejobs.now/jobs/rock-dental-brands/orthodontic-assistant-westrock-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Raymore, Arnold and 3 more, MO |  | Dec 30 |
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Brentwood and Branson, MO |  | Dec 29 |
 | Elite Dental Partners | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/elite-dental-partners/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | St. Louis, MO | $25-$34/hr | Dec 29 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Brentwood and Branson, MO |  | Dec 29 |
+| Rock Dental Brands | [Orthodontic Assistant - Westrock Orthodontics](https://carejobs.now/jobs/rock-dental-brands/orthodontic-assistant-westrock-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Raymore, Arnold and 3 more, MO |  | Dec 30 |
 | Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Springfield, MO | $13-$25/hr | Dec 29 |
 | Lumio Dental | [General Dentist](https://carejobs.now/jobs/lumio-dental/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Joplin, MO | $250000-$350000/yr | Dec 28 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | St. Peters, MO |  | Dec 29 |
@@ -448,12 +448,12 @@ A few from every state: one of each employer, each kind of job in turn. [Each st
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Edison Township and Westfield, NJ | $19-$32/hr | Dec 29 |
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Marmora, NJ | $19-$26/hr | Dec 24 |
 | Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Mays Landing, NJ |  | Dec 29 |
+| Dental365 | [Dental Hygienist (Welcoming Bonus)](https://carejobs.now/jobs/dental365/dental-hygienist-welcoming-bonus?utm_source=github&utm_medium=dental-jobs-list) | Florham Park, Basking Ridge and 1 more, NJ | $44-$60/hr | Dec 29 |
 | Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bayonne and North Brunswick Township, NJ |  | Dec 29 |
 | Guardian Dentistry Partners | [Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/hygienist?utm_source=github&utm_medium=dental-jobs-list) | Medford Township and Westfield, NJ |  | Dec 29 |
 | ProSmile | [General Dentist](https://carejobs.now/jobs/prosmile/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Freehold, Phillipsburg and 10 more, NJ |  | Dec 28 |
-| The Smilist | [Dental Assistant](https://carejobs.now/jobs/the-smilist/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Trenton, Hoboken and 5 more, NJ | $20-$33/hr | Dec 28 |
 
 ### New Mexico
 
@@ -470,12 +470,12 @@ A few from every state: one of each employer, each kind of job in turn. [Each st
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Concierge Dental Group | [Dental Hygienist](https://carejobs.now/jobs/concierge-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Williamsville and Buffalo, NY | $40-$48/hr | Nov 19 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | New York, NY |  | Dec 29 |
-| 42 North Dental | [Dental Hygienist](https://carejobs.now/jobs/42-north-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Mount Kisco and White Plains, NY |  | Dec 29 |
 | Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Irondequoit, Schenectady and 12 more, NY |  | Dec 29 |
+| 42 North Dental | [Dental Hygienist](https://carejobs.now/jobs/42-north-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Mount Kisco and White Plains, NY |  | Dec 29 |
 | Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Medford, Garden City and 1 more, NY | $19-$32/hr | Dec 29 |
 | Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | New York, New Rochelle and 2 more, NY |  | Dec 28 |
-| Great Expressions Dental Centers | [Dentist](https://carejobs.now/jobs/great-expressions-dental-centers/dentist?utm_source=github&utm_medium=dental-jobs-list) | Selden, Liberty and 1 more, NY |  | Dec 24 |
 
 ### North Carolina
 
@@ -503,12 +503,12 @@ A few from every state: one of each employer, each kind of job in turn. [Each st
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Elite Dental Partners | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/elite-dental-partners/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH | $25-$34/hr | Dec 29 |
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Oberlin, OH | $19-$26/hr | Dec 24 |
 | Comprehensive Mobile Care | [Part-Time Dentist / Outpatient Clinic Setting](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting?utm_source=github&utm_medium=dental-jobs-list) | Cleveland, OH |  | Dec 29 |
 | Dental365 | [Dental Hygienist (Welcoming Bonus)](https://carejobs.now/jobs/dental365/dental-hygienist-welcoming-bonus?utm_source=github&utm_medium=dental-jobs-list) | Powell, Oregon and 2 more, OH | $44-$60/hr | Dec 29 |
-| Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hamilton, OH | $13-$25/hr | Dec 29 |
 | Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Chillicothe, Newark and 4 more, OH |  | Dec 29 |
-| Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Dublin and Akron, OH |  | Dec 29 |
+| Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hamilton, OH | $13-$25/hr | Dec 29 |
+| Great Expressions Dental Centers | [Dental Hygienist](https://carejobs.now/jobs/great-expressions-dental-centers/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Dublin and Bucyrus, OH |  | Dec 28 |
 
 ### Oklahoma
 
@@ -525,23 +525,23 @@ A few from every state: one of each employer, each kind of job in turn. [Each st
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Reedsport and Prineville, OR |  | Dec 29 |
+| Prairie Band, LLC & Subsidiaries | [Dental Assistant](https://carejobs.now/jobs/prairie-band-llc-and-subsidiaries/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Warm Springs, OR |  | Sep 29 |
 | Willamette Dental Group | [Dental Hygienist](https://carejobs.now/jobs/willamette-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Portland, Bend and 2 more, OR | $45-$75/hr | Dec 29 |
 | Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Albany, Eugene and 1 more, OR |  | Dec 29 |
+| Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Reedsport and Prineville, OR |  | Dec 29 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | Grants Pass and Tualatin, OR |  | Dec 17 |
-| Kaiser Permanente | [Dental Assistant, KP Dental at Johnson Creek Dental (Temp, 40hrs)](https://carejobs.now/jobs/kaiser-permanente/dental-assistant-kp-dental-at-johnson-creek-dental-temp-40hrs?utm_source=github&utm_medium=dental-jobs-list) | Happy Valley, OR | $27.96-$34.8/hr | Dec 23 |
 | Smile Brands | [Dental Hygienist](https://carejobs.now/jobs/smile-brands/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Gresham, OR |  | Dec 16 |
 
 ### Pennsylvania
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Elite Dental Partners | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/elite-dental-partners/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Green Tree, PA | $25-$34/hr | Dec 29 |
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Pleasant Hills, PA | $19-$26/hr | Dec 24 |
 | Comprehensive Mobile Care | [Part-Time Dentist / Outpatient Clinic Setting](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting?utm_source=github&utm_medium=dental-jobs-list) | Wilkes-Barre, PA |  | Dec 29 |
 | 42 North Dental | [Dental Hygienist](https://carejobs.now/jobs/42-north-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Montoursville, PA |  | Dec 29 |
-| Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Kingston, Philadelphia and 1 more, PA |  | Dec 29 |
 | Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Parkesburg, Lancaster and 2 more, PA |  | Dec 29 |
 | Dental365 | [Dental Hygienist (Welcoming Bonus)](https://carejobs.now/jobs/dental365/dental-hygienist-welcoming-bonus?utm_source=github&utm_medium=dental-jobs-list) | Philadelphia and Wyomissing, PA | $44-$60/hr | Dec 29 |
+| Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Kingston, Philadelphia and 1 more, PA |  | Dec 29 |
 
 ### Rhode Island
 
@@ -580,12 +580,12 @@ A few from every state: one of each employer, each kind of job in turn. [Each st
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Rock Dental Brands | [Orthodontic Assistant - Westrock Orthodontics](https://carejobs.now/jobs/rock-dental-brands/orthodontic-assistant-westrock-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Bartlett, TN |  | Dec 30 |
+| Rock Dental Brands | [Dental Assistant - Dr. Edward Perdue Pediatric Dentistry](https://carejobs.now/jobs/rock-dental-brands/dental-assistant-dr-edward-perdue-pediatric-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Nashville, TN |  | Nov 9 |
 | Wave Dental Professionals | [Oral Surgeon - Part-Time](https://carejobs.now/jobs/wave-dental-professionals/oral-surgeon-part-time?utm_source=github&utm_medium=dental-jobs-list) | Goodlettsville, TN |  | Dec 29 |
 | Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Knoxville, Kimball and 1 more, TN |  | Dec 29 |
 | Sage Dental | [Dental Hygienist](https://carejobs.now/jobs/sage-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Smyrna, Murfreesboro and 1 more, TN |  | Dec 17 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Bartlett and Memphis, TN |  | Dec 17 |
-| Vanderbilt University Medical Center | [Pediatric Orthodontic Assistant (Orthodontic Experience) (Part-Time)](https://carejobs.now/jobs/vanderbilt-university-medical-center/pediatric-orthodontic-assistant-orthodontic-experience-part-time?utm_source=github&utm_medium=dental-jobs-list) | Nashville, TN |  | Dec 26 |
+| SGA Dental Partners | [Dental Hygienist - Periodontal Associates of Memphis - Collierville](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-periodontal-associates-of-memphis-collierville?utm_source=github&utm_medium=dental-jobs-list) | Collierville, TN |  | Dec 17 |
 
 ### Texas
 
@@ -657,9 +657,9 @@ A few from every state: one of each employer, each kind of job in turn. [Each st
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Milwaukee and Mequon, WI |  | Dec 29 |
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Oconomowoc, WI | $19-$26/hr | Dec 24 |
 | Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Madison, Waukesha and 2 more, WI |  | Dec 29 |
+| Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Milwaukee and Mequon, WI |  | Dec 29 |
 | Ascendent Health Partners | [Dental Assistant - Burlington](https://carejobs.now/jobs/ascendent-health-partners/dental-assistant-burlington?utm_source=github&utm_medium=dental-jobs-list) | Burlington, WI | $22-$25/hr | Dec 29 |
-| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Oconomowoc, Kenosha and 1 more, WI | $38-$61/hr | Dec 22 |
 | Aligned Dental Partners | [Registered Dental Hygienist (RDH) - Appleton, WI](https://carejobs.now/jobs/aligned-dental-partners/registered-dental-hygienist-rdh-appleton-wi?utm_source=github&utm_medium=dental-jobs-list) | Appleton, WI |  | Dec 18 |
 | HealthDrive | [Dentist](https://carejobs.now/jobs/healthdrive/dentist?utm_source=github&utm_medium=dental-jobs-list) | Green Bay and Fond du Lac, WI |  | Dec 17 |

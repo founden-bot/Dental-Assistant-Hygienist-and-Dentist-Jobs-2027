@@ -5,7 +5,7 @@ description: "108 open dental assistant, dental hygienist and dentist jobs in Mi
 
 # Dental Assistant, Hygienist and Dentist Jobs in Michigan (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,12 +21,12 @@ Jump to: [Dental assistants](#dental-assistants) (41), [Dental hygienists](#dent
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Southfield, MI | $19-$26/hr | Dec 24 |
 | Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Monroe, Lathrup Village and 6 more, MI |  | Dec 29 |
 | Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lake Orion, Adrian and 4 more, MI | $15-$43/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Benton Harbor, Royal Oak and 4 more, MI | $13-$25/hr | Dec 29 |
 | btyDENTAL | [Dental Assistant](https://carejobs.now/jobs/btydental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | New Haven, MI | $19-$29/hr | Dec 29 |
 | Seva Dental Team | [Dental Assistant](https://carejobs.now/jobs/seva-dental-team/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Grandville and Livonia, MI |  | Dec 28 |
-| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Southfield, MI | $19-$26/hr | Dec 24 |
 | Wave Dental Professionals | [Dental Assistant](https://carejobs.now/jobs/wave-dental-professionals/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Dearborn Heights, MI |  | Dec 23 |
 | SGA Dental Partners | [Pediatric Dental Assistant - Smile North Muskegon](https://carejobs.now/jobs/sga-dental-partners/pediatric-dental-assistant-smile-north-muskegon?utm_source=github&utm_medium=dental-jobs-list) | Muskegon, MI | $20 - 22 / hr | Dec 23 |
 | Mid America Health | [Dental Assistant](https://carejobs.now/jobs/mid-america-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Detroit, MI | $19-$27/hr | Dec 22 |

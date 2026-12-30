@@ -5,7 +5,7 @@ description: "142 open dental assistant, dental hygienist and dentist jobs in Ge
 
 # Dental Assistant, Hygienist and Dentist Jobs in Georgia (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,6 +21,7 @@ Jump to: [Dental assistants](#dental-assistants) (57), [Dental hygienists](#dent
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aria Care Partners | [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Marietta and Valdosta, GA |  | Oct 20 |
 | Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Martinez, Valdosta and 3 more, GA |  | Dec 30 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Marietta, GA |  | Dec 29 |
 | Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Newnan, Decatur and 1 more, GA |  | Dec 29 |
@@ -59,7 +60,6 @@ Jump to: [Dental assistants](#dental-assistants) (57), [Dental hygienists](#dent
 | American Dental Companies | [Dental Assistant - Covington Family Dentistry - Covington, GA](https://carejobs.now/jobs/american-dental-companies/dental-assistant-covington-family-dentistry-covington-ga?utm_source=github&utm_medium=dental-jobs-list) | Covington, GA | $20-$28/hr | Nov 11 |
 | Powder Springs Dentistry for Kids | [Dental Assistant](https://carejobs.now/jobs/powder-springs-dentistry-for-kids/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Cobb County and Cobb Conty, GA |  | Oct 29 |
 | Powder Springs Dentistry for Kids | [Spanish Bi-Lingual Dental Assistant](https://carejobs.now/jobs/powder-springs-dentistry-for-kids/spanish-bi-lingual-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Cobb County, GA |  | Oct 29 |
-| Aria Care Partners | [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Marietta and Valdosta, GA |  | Oct 20 |
 | A Smile 4 U | [Dental Assistant Full -Time - Decatur, GA](https://carejobs.now/jobs/a-smile-4-u/dental-assistant-full-time-decatur-ga?utm_source=github&utm_medium=dental-jobs-list) | Decatur, GA |  | Oct 20 |
 
 ## Dental hygienists

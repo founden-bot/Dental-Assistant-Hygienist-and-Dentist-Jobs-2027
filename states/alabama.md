@@ -5,7 +5,7 @@ description: "58 open dental assistant, dental hygienist and dentist jobs in Ala
 
 # Dental Assistant, Hygienist and Dentist Jobs in Alabama (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,8 +21,9 @@ Jump to: [Dental assistants](#dental-assistants) (22), [Dental hygienists](#dent
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 30 |
 | Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 29 |
+| Aria Care Partners | [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Huntsville, AL |  | Oct 20 |
+| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 30 |
 | Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Midfield, AL |  | Dec 29 |
 | Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Opelika, AL | $15-$43/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Phenix City, AL | $13-$25/hr | Dec 29 |
@@ -37,7 +38,6 @@ Jump to: [Dental assistants](#dental-assistants) (22), [Dental hygienists](#dent
 | NaphCare | [Dental Assistant (Part Time)](https://carejobs.now/jobs/naphcare/dental-assistant-part-time?utm_source=github&utm_medium=dental-jobs-list) | Brent, AL | $22-$25/hr | Nov 20 |
 | Affordable Dentures & Implants | [Surgical Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Huntsville, AL |  | Nov 10 |
 | Singing River Dental Partners | [Lead Dental Assistant](https://carejobs.now/jobs/singing-river-dental-partners/lead-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Madison, AL |  | Nov 4 |
-| Aria Care Partners | [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Huntsville, AL |  | Oct 20 |
 | Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Opelika, Foley and 1 more, AL |  | Oct 19 |
 | Singing River Dental Partners | [Dental Assistant](https://carejobs.now/jobs/singing-river-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Russellville, AL |  | May 14 |
 | DOCS Health | [Dental Assistants](https://carejobs.now/jobs/docs-health/dental-assistants?utm_source=github&utm_medium=dental-jobs-list) | Mobile, Anniston and 3 more, AL |  | Mar 26 |

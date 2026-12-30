@@ -7,7 +7,7 @@ description: "1,339 open jobs for dental assistants, by state, with the pay each
 
 **1,339 open in 48 states and Washington, DC. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $21.50 and $28.25, with $24.46 in the middle. [All of them, with filters](https://carejobs.now/occupations/dental-assistant?utm_source=github&utm_medium=dental-jobs-list).
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -75,10 +75,20 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 29 |
+| Elite Dental Partners | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/elite-dental-partners/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Geneva and Wheaton, IL | $25-$34/hr | Dec 29 |
+| Rock Dental Brands | [Dental Assistant - Leap Kids Dental](https://carejobs.now/jobs/rock-dental-brands/dental-assistant-leap-kids-dental?utm_source=github&utm_medium=dental-jobs-list) | Jonesboro, Cabot and 1 more, AR |  | Dec 16 |
+| Rock Dental Brands | [Registered Dental Assistant - Leap Kids Dental](https://carejobs.now/jobs/rock-dental-brands/registered-dental-assistant-leap-kids-dental?utm_source=github&utm_medium=dental-jobs-list) | Pine Bluff, AR |  | Dec 9 |
+| Rock Dental Brands | [Dental Assistant - Impact Oral Surgery](https://carejobs.now/jobs/rock-dental-brands/dental-assistant-impact-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | Bryant, Little Rock and 2 more, AR |  | Dec 1 |
+| Rock Dental Brands | [Dental Assistant - Dr. Edward Perdue Pediatric Dentistry](https://carejobs.now/jobs/rock-dental-brands/dental-assistant-dr-edward-perdue-pediatric-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Nashville, TN |  | Nov 9 |
+| Advantage Dental+ | [Community Care Dental Assistant](https://carejobs.now/jobs/advantage-dental/community-care-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Coos Bay, OR |  | Nov 4 |
+| Aria Care Partners | [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Huntsville, AL |  | Oct 20 |
+| Aria Care Partners | [Travel Dental Assistant](https://carejobs.now/jobs/aria-care-partners/travel-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA |  | Oct 19 |
+| Advantage Dental+ | [Dental Assistant - 4 days/week!](https://carejobs.now/jobs/advantage-dental/dental-assistant-4-days-week?utm_source=github&utm_medium=dental-jobs-list) | Medford, OR |  | Oct 12 |
+| Prairie Band, LLC & Subsidiaries | [Dental Assistant](https://carejobs.now/jobs/prairie-band-llc-and-subsidiaries/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Warm Springs, OR |  | Sep 29 |
 | Rock Dental Brands | [Orthodontic Assistant - Westrock Orthodontics](https://carejobs.now/jobs/rock-dental-brands/orthodontic-assistant-westrock-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Bryant, West Memphis and 1 more, AR |  | Dec 30 |
 | Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 30 |
 | 42 North Dental | [Traveling Oral Surgery Dental Assistant](https://carejobs.now/jobs/42-north-dental/traveling-oral-surgery-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Newington, CT | $33 - $37/hour | Dec 29 |
-| Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 29 |
 | Ascendent Health Partners | [Dental Assistant - Burlington](https://carejobs.now/jobs/ascendent-health-partners/dental-assistant-burlington?utm_source=github&utm_medium=dental-jobs-list) | Burlington, WI | $22-$25/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Opelika, AL | $15-$43/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Phenix City, AL | $13-$25/hr | Dec 29 |
@@ -91,7 +101,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Stamford and Guilford, CT | $19-$32/hr | Dec 29 |
 | Dental365 | [Dental Assistant (Part-Time)](https://carejobs.now/jobs/dental365/dental-assistant-part-time?utm_source=github&utm_medium=dental-jobs-list) | Huntington, NY | $18/HR - $21/HR | Dec 29 |
 | Dental365 | [Dental Assistant (Welcoming Bonus)](https://carejobs.now/jobs/dental365/dental-assistant-welcoming-bonus?utm_source=github&utm_medium=dental-jobs-list) | Bellmore, NY | $20-$30/hr | Dec 29 |
-| Elite Dental Partners | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/elite-dental-partners/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Geneva and Wheaton, IL | $25-$34/hr | Dec 29 |
 | Flagship Specialty Partners | [Oral Surgery Assistant II](https://carejobs.now/jobs/flagship-specialty-partners/oral-surgery-assistant-ii?utm_source=github&utm_medium=dental-jobs-list) | Greenville, SC |  | Dec 29 |
 | Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Jacksonville, Riverview and 7 more, FL |  | Dec 29 |
 | Great Expressions Dental Centers | [General Practice Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/general-practice-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Jacksonville, Coconut Creek and 1 more, FL |  | Dec 29 |
@@ -266,12 +275,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | NYU Langone Health | [Dental Assistant - M-F 9a-5p - Temp 3 months - Flatbush Brooklyn](https://carejobs.now/jobs/nyu-langone-health/dental-assistant-m-f-9a-5p-temp-3-months-flatbush-brooklyn?utm_source=github&utm_medium=dental-jobs-list) | Brooklyn, NY | $58766.87/yr | Dec 17 |
 | NYU Langone Health | [Dental Assistant - School Based Health - Floating - M-F 8a-4p](https://carejobs.now/jobs/nyu-langone-health/dental-assistant-school-based-health-floating-m-f-8a-4p?utm_source=github&utm_medium=dental-jobs-list) | Brooklyn, NY | $52634.49-$56861.47/yr | Dec 17 |
 | NaphCare | [Dental Assistant](https://carejobs.now/jobs/naphcare/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Atmore, Wetumpka and 1 more, AL |  | Dec 17 |
-| North American Dental Group | [Dental Assistant](https://carejobs.now/jobs/north-american-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Ridgefield, Tolland and 2 more, CT |  | Dec 17 |
-| North American Dental Group | [EFDA I](https://carejobs.now/jobs/north-american-dental-group/efda-i?utm_source=github&utm_medium=dental-jobs-list) | Miami, Cantonment and 2 more, FL |  | Dec 17 |
-| OHSU | [Dental Assistant-Advanced](https://carejobs.now/jobs/ohsu/dental-assistant-advanced?utm_source=github&utm_medium=dental-jobs-list) | Portland, OR | $28.57-$38.64/hr | Dec 17 |
-| Peak Dental Services | [Registered Dental Assistant (RDA)](https://carejobs.now/jobs/peak-dental-services/registered-dental-assistant-rda?utm_source=github&utm_medium=dental-jobs-list) | San Antonio, New Braunfels and 1 more, TX | $20-$26/hr | Dec 17 |
-| Riccobene Associates Family Dentistry | [Orthodontic Dental Assistant](https://carejobs.now/jobs/riccobene-associates-family-dentistry/orthodontic-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Clayton, NC |  | Dec 17 |
-| SGA Dental Partners | [Dental Assistant - Dental Group of Magee](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-dental-group-of-magee?utm_source=github&utm_medium=dental-jobs-list) | Magee, MS |  | Dec 17 |
-| SGA Dental Partners | [Dental Assistant - Effingham Smiles Family Dentistry](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-effingham-smiles-family-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Rincon, GA |  | Dec 17 |
-| SGA Dental Partners | [Dental Assistant - Nelson & Tillmann Dentistry](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-nelson-tillmann-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Murray, UT | $18 - 20 / hr | Dec 17 |
-| SGA Dental Partners | [Dental Assistant - Outshine Family Dental - Hammond](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-outshine-family-dental-hammond?utm_source=github&utm_medium=dental-jobs-list) | Hammond, LA | $18 - 20 / hr | Dec 17 |

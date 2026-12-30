@@ -5,7 +5,7 @@ description: "188 open dental assistant, dental hygienist and dentist jobs in Pe
 
 # Dental Assistant, Hygienist and Dentist Jobs in Pennsylvania (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,6 +21,7 @@ Jump to: [Dental assistants](#dental-assistants) (91), [Dental hygienists](#dent
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Pleasant Hills, PA | $19-$26/hr | Dec 24 |
 | Elite Dental Partners | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/elite-dental-partners/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Green Tree, PA | $25-$34/hr | Dec 29 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Kingston, Philadelphia and 1 more, PA |  | Dec 29 |
 | Smilebuilderz | [Full-Time General Dentistry Dental Assistant](https://carejobs.now/jobs/smilebuilderz/full-time-general-dentistry-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lancaster and Ephrata, PA |  | Dec 29 |
@@ -32,7 +33,6 @@ Jump to: [Dental assistants](#dental-assistants) (91), [Dental hygienists](#dent
 | Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Chadds Ford Township, PA | $22-$30/hr | Dec 28 |
 | Guardian Dentistry Partners | [EFDA/ Expanded Functions Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/efda-expanded-functions-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Philadelphia, PA |  | Dec 28 |
 | The Smilist | [Dental Assistant](https://carejobs.now/jobs/the-smilist/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Glen Mills, Doylestown and 2 more, PA | $20-$33/hr | Dec 28 |
-| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Pleasant Hills, PA | $19-$26/hr | Dec 24 |
 | Dental365 | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/dental365/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Lebanon, Pittston and 3 more, PA | $25-$35/hr | Dec 24 |
 | ProSmile | [Dental Assistant w/ X-Ray](https://carejobs.now/jobs/prosmile/dental-assistant-w-x-ray?utm_source=github&utm_medium=dental-jobs-list) | Doylestown and Harrisburg, PA | $20-$28/hr | Dec 24 |
 | Dental Dreams | [Dental Assistant (Darby)](https://carejobs.now/jobs/dental-dreams/dental-assistant-darby?utm_source=github&utm_medium=dental-jobs-list) | Philadelphia, PA | $16-$24/hr | Dec 23 |

@@ -13,8 +13,8 @@ description: "5 open dental assistant, dental hygienist and dentist jobs in Sout
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 28 |
 | Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $19-$26/hr | Dec 24 |
+| Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 28 |
 | Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | $38-$61/hr | Dec 22 |
 | North American Dental Group | [Dental Hygienist](https://carejobs.now/jobs/north-american-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 16 |
 | Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Oct 19 |

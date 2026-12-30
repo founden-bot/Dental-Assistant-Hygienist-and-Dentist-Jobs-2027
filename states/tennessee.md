@@ -5,7 +5,7 @@ description: "83 open dental assistant, dental hygienist and dentist jobs in Ten
 
 # Dental Assistant, Hygienist and Dentist Jobs in Tennessee (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,6 +21,7 @@ Jump to: [Dental assistants](#dental-assistants) (44), [Dental hygienists](#dent
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Rock Dental Brands | [Dental Assistant - Dr. Edward Perdue Pediatric Dentistry](https://carejobs.now/jobs/rock-dental-brands/dental-assistant-dr-edward-perdue-pediatric-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Nashville, TN |  | Nov 9 |
 | Rock Dental Brands | [Orthodontic Assistant - Westrock Orthodontics](https://carejobs.now/jobs/rock-dental-brands/orthodontic-assistant-westrock-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Bartlett, TN |  | Dec 30 |
 | Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Chattanooga, McMinnville and 16 more, TN | $15-$43/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Nashville, TN | $13-$25/hr | Dec 29 |
@@ -45,7 +46,6 @@ Jump to: [Dental assistants](#dental-assistants) (44), [Dental hygienists](#dent
 | Chord Specialty Dental Partners | [Orthodontic Assistant / Part Time / Cumberland Pediatric Dentistry & Orthodontics / Columbia, TN](https://carejobs.now/jobs/chord-specialty-dental-partners/orthodontic-assistant-part-time-cumberland-pediatric-dentistry-orthodontics-columbia-tn?utm_source=github&utm_medium=dental-jobs-list) | Columbia, TN | $18-$20/hr | Dec 5 |
 | Oral Surgery Partners | [Registered Dental Assistant](https://carejobs.now/jobs/oral-surgery-partners/registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Johnson City, TN |  | Nov 18 |
 | Smile Brands | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/smile-brands/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Knoxville and Franklin, TN | $28-$30/hr | Nov 12 |
-| Rock Dental Brands | [Dental Assistant - Dr. Edward Perdue Pediatric Dentistry](https://carejobs.now/jobs/rock-dental-brands/dental-assistant-dr-edward-perdue-pediatric-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Nashville, TN |  | Nov 9 |
 | Christ Community Health Services | [Dual Role Registered Dental Assistant](https://carejobs.now/jobs/christ-community-health-services/dual-role-registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Memphis and Jackson, TN |  | Nov 5 |
 | Christ Community Health Services | [Bilingual Registered Dental Assistant](https://carejobs.now/jobs/christ-community-health-services/bilingual-registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Memphis, TN |  | Nov 5 |
 | Smile Brands | [Dental Assistant - Ortho](https://carejobs.now/jobs/smile-brands/dental-assistant-ortho?utm_source=github&utm_medium=dental-jobs-list) | Nashville, TN | $20-$23/hr | Oct 31 |

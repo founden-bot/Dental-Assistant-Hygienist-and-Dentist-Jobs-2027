@@ -5,7 +5,7 @@ description: "98 open dental assistant, dental hygienist and dentist jobs in Wis
 
 # Dental Assistant, Hygienist and Dentist Jobs in Wisconsin (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,12 +21,12 @@ Jump to: [Dental assistants](#dental-assistants) (36), [Dental hygienists](#dent
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Oconomowoc, WI | $19-$26/hr | Dec 24 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Milwaukee and Mequon, WI |  | Dec 29 |
 | Ascendent Health Partners | [Dental Assistant - Burlington](https://carejobs.now/jobs/ascendent-health-partners/dental-assistant-burlington?utm_source=github&utm_medium=dental-jobs-list) | Burlington, WI | $22-$25/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Racine, Madison and 1 more, WI | $15-$43/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Brookfield, Oak Creek and 6 more, WI | $13-$25/hr | Dec 29 |
 | Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Oshkosh, WI | $22-$30/hr | Dec 28 |
-| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Oconomowoc, WI | $19-$26/hr | Dec 24 |
 | Aspen Dental | [Dental Assistant - Oral Surgery](https://carejobs.now/jobs/aspen-dental/dental-assistant-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | Lake Geneva, Oshkosh and 1 more, WI | $16-$39/hr | Dec 23 |
 | Orthodontic Experts | [Lead Orthodontic Assistant (Hales Corners)](https://carejobs.now/jobs/orthodontic-experts/lead-orthodontic-assistant-hales-corners?utm_source=github&utm_medium=dental-jobs-list) | Hales Corners, WI | $20-$28/hr | Dec 22 |
 | Orthodontic Experts | [Orthodontic Assistant (Hales Corners)](https://carejobs.now/jobs/orthodontic-experts/orthodontic-assistant-hales-corners?utm_source=github&utm_medium=dental-jobs-list) | Hales Corners, WI | $20-$26/hr | Dec 22 |

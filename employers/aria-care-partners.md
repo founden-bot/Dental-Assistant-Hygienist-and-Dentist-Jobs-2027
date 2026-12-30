@@ -13,13 +13,13 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Aria C
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Huntsville, AL |  | Oct 20 |
+| [Travel Dental Assistant](https://carejobs.now/jobs/aria-care-partners/travel-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA |  | Oct 19 |
 | [Mobile Dentist - Upcoming Opportunity](https://carejobs.now/jobs/aria-care-partners/mobile-dentist-upcoming-opportunity?utm_source=github&utm_medium=dental-jobs-list) | Overland Park, KS |  | Dec 24 |
 | [Traveling Dentist – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dentist-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Birmingham and Huntsville, AL |  | Nov 19 |
 | [Dental Support Specialist (Dental Assistant - no clinic time)](https://carejobs.now/jobs/aria-care-partners/dental-support-specialist-dental-assistant-no-clinic-time?utm_source=github&utm_medium=dental-jobs-list) | Overland Park, KS |  | Oct 29 |
 | [Part-Time Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/part-time-traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Champaign, IL |  | Oct 20 |
 | [Travel Registered Dental Hygienist](https://carejobs.now/jobs/aria-care-partners/travel-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Indianapolis, IN |  | Oct 20 |
-| [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Huntsville, AL |  | Oct 20 |
 | [Traveling Registered Dental Hygienist – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-registered-dental-hygienist-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Tucson and Flagstaff, AZ |  | Oct 20 |
-| [Travel Dental Assistant](https://carejobs.now/jobs/aria-care-partners/travel-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA |  | Oct 19 |
 | [Equipment Coordinator - Dental (Dental Assistant - No Clinic Time)](https://carejobs.now/jobs/aria-care-partners/equipment-coordinator-dental-dental-assistant-no-clinic-time?utm_source=github&utm_medium=dental-jobs-list) | Overland Park, KS |  | Oct 16 |
 | [Travel Dentist: Southern IL and IN](https://carejobs.now/jobs/aria-care-partners/travel-dentist-southern-il-and-in?utm_source=github&utm_medium=dental-jobs-list) | Carbondale, IL |  | Sep 15 |

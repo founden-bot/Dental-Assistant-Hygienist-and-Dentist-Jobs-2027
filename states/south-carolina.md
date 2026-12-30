@@ -5,7 +5,7 @@ description: "121 open dental assistant, dental hygienist and dentist jobs in So
 
 # Dental Assistant, Hygienist and Dentist Jobs in South Carolina (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 

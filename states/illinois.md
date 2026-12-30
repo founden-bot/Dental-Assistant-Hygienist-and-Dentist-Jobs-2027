@@ -1,28 +1,29 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Illinois (2027)"
-description: "121 open dental assistant, dental hygienist and dentist jobs in Illinois, at Aspen Dental, Elite Dental Partners, DOCS Health and others, with the pay each posting states. Updated every day."
+description: "121 open dental assistant, dental hygienist and dentist jobs in Illinois, at Aspen Dental, Elite Dental Partners, Aria Care Partners and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Illinois (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chicago](../cities/chicago-il.md) (28), [Peoria](../cities/peoria-il.md) (8)
+By city: [Chicago](../cities/chicago-il.md) (28), [Peoria](../cities/peoria-il.md) (9)
 
 Jump to: [Dental assistants](#dental-assistants) (63), [Dental hygienists](#dental-hygienists) (20), [Dentists](#dentists) (38)
 
 ## Dental assistants
 
-**63 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.71 and $24.12, with $22.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/illinois?utm_source=github&utm_medium=dental-jobs-list).
+**63 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.71 and $24.12, with $22.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/illinois?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Aurora, Algonquin and 1 more, IL |  | Dec 30 |
+| Aria Care Partners | [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Peoria, IL |  | Oct 20 |
 | Elite Dental Partners | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/elite-dental-partners/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Geneva and Wheaton, IL | $25-$34/hr | Dec 29 |
+| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Aurora, Algonquin and 1 more, IL |  | Dec 30 |
 | PrimeCare Health | [Dental Assistant (DA)](https://carejobs.now/jobs/primecare-health/dental-assistant-da?utm_source=github&utm_medium=dental-jobs-list) | Chicago, IL | $17.34-$23.5/hr | Dec 29 |
 | Dental Dreams | [Dental Assistant (Waukegan)](https://carejobs.now/jobs/dental-dreams/dental-assistant-waukegan?utm_source=github&utm_medium=dental-jobs-list) | Waukegan, IL | $16-$17/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Antioch, Homewood and 1 more, IL | $15-$43/hr | Dec 29 |

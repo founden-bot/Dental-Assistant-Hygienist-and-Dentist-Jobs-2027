@@ -13,10 +13,10 @@ description: "7 open dental assistant, dental hygienist and dentist jobs in Hunt
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Aria Care Partners | [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) |  | Oct 20 |
 | MB2 Dental | [Registered Dental Hygienist](https://carejobs.now/jobs/mb2-dental/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 17 |
 | Huntsville Hospital Health System | [CLN Clinic Assistant Oral Maxillofacial Surgeon - PRN - First Shift](https://carejobs.now/jobs/hh-health-system/cln-clinic-assistant-oral-maxillofacial-surgeon-prn-first-shift?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 12 |
 | Huntsville Hospital Health System | [CLN Oral Surgery Dental Assistant](https://carejobs.now/jobs/hh-health-system/cln-oral-surgery-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Nov 26 |
 | Aria Care Partners | [Traveling Dentist – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dentist-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) |  | Nov 19 |
 | Affordable Dentures & Implants | [Surgical Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Nov 10 |
-| Aria Care Partners | [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) |  | Oct 20 |
 | DOCS Health | [Dentists – Supporting Military Health Readiness](https://carejobs.now/jobs/docs-health/dentists-supporting-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) |  | Apr 19 |

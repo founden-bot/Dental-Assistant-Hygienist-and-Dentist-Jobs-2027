@@ -5,7 +5,7 @@ description: "233 open dental assistant, dental hygienist and dentist jobs in Ne
 
 # Dental Assistant, Hygienist and Dentist Jobs in New York (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -68,6 +68,7 @@ Jump to: [Dental assistants](#dental-assistants) (92), [Dental hygienists](#dent
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Concierge Dental Group | [Dental Hygienist](https://carejobs.now/jobs/concierge-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Williamsville and Buffalo, NY | $40-$48/hr | Nov 19 |
 | 42 North Dental | [Dental Hygienist](https://carejobs.now/jobs/42-north-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Mount Kisco and White Plains, NY |  | Dec 29 |
 | Dental365 | [Dental Hygienist (Welcoming Bonus)](https://carejobs.now/jobs/dental365/dental-hygienist-welcoming-bonus?utm_source=github&utm_medium=dental-jobs-list) | Centereach and New City, NY | $44-$60/hr | Dec 29 |
 | Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Canandaigua, Rensselaer and 11 more, NY |  | Dec 29 |
@@ -100,7 +101,6 @@ Jump to: [Dental assistants](#dental-assistants) (92), [Dental hygienists](#dent
 | Center for Disability Services | [Registered Dental Hygienist](https://carejobs.now/jobs/center-for-disability-services/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Albany, NY | $50.32 - $52.38/hour | Dec 7 |
 | PDS Management Services | [Dental Hygienist ( Pediatric Experience Preferred ) - Bronx, NY](https://carejobs.now/jobs/pds-management-services/dental-hygienist-pediatric-experience-preferred-bronx-ny?utm_source=github&utm_medium=dental-jobs-list) | Bronx, NY | $58-$62/hr | Dec 2 |
 | The Valere Group | [Dental Hygienist](https://carejobs.now/jobs/the-valere-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | East Greenbush, NY |  | Dec 2 |
-| Concierge Dental Group | [Dental Hygienist](https://carejobs.now/jobs/concierge-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Williamsville and Buffalo, NY | $40-$48/hr | Nov 19 |
 | Tend | [Hygienist](https://carejobs.now/jobs/tend/hygienist?utm_source=github&utm_medium=dental-jobs-list) | Brooklyn, NY | $72-$92/hr | Nov 16 |
 | Dentserv Dental Services | [Dental Hygienist (RDH) – Long-Term Care Facilities](https://carejobs.now/jobs/dentserv-dental-services/dental-hygienist-rdh-long-term-care-facilities?utm_source=github&utm_medium=dental-jobs-list) | Syracuse and Watertown, NY |  | Nov 11 |
 | Cornerstone Family Healthcare | [Dental Hygienist](https://carejobs.now/jobs/cornerstone-family-healthcare/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | New City, NY | $55-$60/hr | Nov 9 |

@@ -5,7 +5,7 @@ description: "72 open dental assistant, dental hygienist and dentist jobs in Ore
 
 # Dental Assistant, Hygienist and Dentist Jobs in Oregon (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,7 +21,10 @@ Jump to: [Dental assistants](#dental-assistants) (35), [Dental hygienists](#dent
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Prairie Band, LLC & Subsidiaries | [Dental Assistant](https://carejobs.now/jobs/prairie-band-llc-and-subsidiaries/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Warm Springs, OR |  | Sep 29 |
 | Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Reedsport and Prineville, OR |  | Dec 29 |
+| Advantage Dental+ | [Community Care Dental Assistant](https://carejobs.now/jobs/advantage-dental/community-care-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Coos Bay, OR |  | Nov 4 |
+| Advantage Dental+ | [Dental Assistant - 4 days/week!](https://carejobs.now/jobs/advantage-dental/dental-assistant-4-days-week?utm_source=github&utm_medium=dental-jobs-list) | Medford, OR |  | Oct 12 |
 | Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Medford, OR | $15-$43/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Gresham, OR | $13-$25/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant - Expanded Functions](https://carejobs.now/jobs/aspen-dental/dental-assistant-expanded-functions?utm_source=github&utm_medium=dental-jobs-list) | Grants Pass and Keizer, OR | $16-$40/hr | Dec 29 |
@@ -42,10 +45,7 @@ Jump to: [Dental assistants](#dental-assistants) (35), [Dental hygienists](#dent
 | Smile Brands | [Dental Assistant - Ortho Travel](https://carejobs.now/jobs/smile-brands/dental-assistant-ortho-travel?utm_source=github&utm_medium=dental-jobs-list) | Portland, OR | $28 - $31/hour | Nov 17 |
 | Rogue Community Health | [Dental Assistant EFDA](https://carejobs.now/jobs/rogue-community-health/dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Medford and Eagle Point, OR | $24.50/hourly | Nov 5 |
 | Rogue Community Health | [Dental Assistant EFDA - On Call](https://carejobs.now/jobs/rogue-community-health/dental-assistant-efda-on-call?utm_source=github&utm_medium=dental-jobs-list) | Medford, OR | $24.50/hour | Nov 5 |
-| Advantage Dental+ | [Community Care Dental Assistant](https://carejobs.now/jobs/advantage-dental/community-care-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Coos Bay, OR |  | Nov 4 |
 | OHSU | [Dental Assistant](https://carejobs.now/jobs/ohsu/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Portland, OR |  | Oct 14 |
-| Advantage Dental+ | [Dental Assistant - 4 days/week!](https://carejobs.now/jobs/advantage-dental/dental-assistant-4-days-week?utm_source=github&utm_medium=dental-jobs-list) | Medford, OR |  | Oct 12 |
-| Prairie Band, LLC & Subsidiaries | [Dental Assistant](https://carejobs.now/jobs/prairie-band-llc-and-subsidiaries/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Warm Springs, OR |  | Sep 29 |
 | Virginia Garcia Memorial Health Center | [Dental Assistant II (EFDA)](https://carejobs.now/jobs/virginia-garcia-memorial-health-center/dental-assistant-ii-efda?utm_source=github&utm_medium=dental-jobs-list) | McMinnville and Newberg, OR |  | Aug 21 |
 | DOCS Health | [Dental Assistants! Serve Those Who Serve: Join Our Mission in Military Health Readiness.](https://carejobs.now/jobs/docs-health/dental-assistants-serve-those-who-serve-join-our-mission-in-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | Salem and Medford, OR |  | Apr 28 |
 | Virginia Garcia Memorial Health Center | [Dental Assistant II - On Call](https://carejobs.now/jobs/virginia-garcia-memorial-health-center/dental-assistant-ii-on-call?utm_source=github&utm_medium=dental-jobs-list) | Beaverton, OR |  | Apr 24, 2025 |

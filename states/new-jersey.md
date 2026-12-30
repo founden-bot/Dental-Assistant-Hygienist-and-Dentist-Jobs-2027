@@ -5,7 +5,7 @@ description: "94 open dental assistant, dental hygienist and dentist jobs in New
 
 # Dental Assistant, Hygienist and Dentist Jobs in New Jersey (2027)
 
-The newest come first.
+Jobs whose page sends you on to that same job come first, then the newest.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,13 +21,13 @@ Jump to: [Dental assistants](#dental-assistants) (47), [Dental hygienists](#dent
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Marmora, NJ | $19-$26/hr | Dec 24 |
 | Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Edison Township and Westfield, NJ | $19-$32/hr | Dec 29 |
 | Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bayonne and North Brunswick Township, NJ |  | Dec 29 |
 | Great Expressions Dental Centers | [Part Time Traveling Orthodontics Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/part-time-traveling-orthodontics-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Union Township, NJ |  | Dec 29 |
 | Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bridgewater Township, Stafford Township and 6 more, NJ | $15-$43/hr | Dec 29 |
 | Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Woodbridge Township and Bridgewater Township, NJ | $18-$38/hr | Dec 28 |
 | The Smilist | [Dental Assistant](https://carejobs.now/jobs/the-smilist/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Trenton, Hoboken and 5 more, NJ | $20-$33/hr | Dec 28 |
-| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Marmora, NJ | $19-$26/hr | Dec 24 |
 | ProSmile | [Dental Assistant w/ X-Ray](https://carejobs.now/jobs/prosmile/dental-assistant-w-x-ray?utm_source=github&utm_medium=dental-jobs-list) | West New York, Little Falls Township and 8 more, NJ | $20-$28/hr | Dec 24 |
 | Vitana Pediatric & Orthodontic Partners | [Orthodontic Dental Assistant](https://carejobs.now/jobs/vitana-pediatric-and-orthodontic-partners/orthodontic-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Mount Laurel Township, NJ |  | Dec 23 |
 | Vitana Pediatric & Orthodontic Partners | [Dental Assistant](https://carejobs.now/jobs/vitana-pediatric-and-orthodontic-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Mount Laurel Township, NJ |  | Dec 23 |
