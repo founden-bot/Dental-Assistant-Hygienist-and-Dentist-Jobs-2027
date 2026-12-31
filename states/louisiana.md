@@ -83,7 +83,7 @@ Jump to: [Dental assistants](#dental-assistants) (18), [Dental hygienists](#dent
 | DOCS Health | [General Dentists – Supporting Military Health Readiness](https://carejobs.now/jobs/docs-health/general-dentists-supporting-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | Lafayette, LA |  | Apr 19 |
 | Aspen Dental | [Part Time Oral Surgeon- DDS/DMD](https://carejobs.now/jobs/aspen-dental/part-time-oral-surgeon-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Kenner and Marrero, LA |  | Mar 26 |
 | CareSouth | [Dentist - Baton Rouge, LA](https://carejobs.now/jobs/caresouth/dentist-baton-rouge-la?utm_source=github&utm_medium=dental-jobs-list) | Baton Rouge, LA |  | Mar 19 |
-| Southeast Community Health Systems | [Staff Dentist](https://carejobs.now/jobs/southeast-community-health-systems/staff-dentist?utm_source=github&utm_medium=dental-jobs-list) | Independence and Zachary, LA | $55-$80/hr | Mar 5 |
+| Southeast Community Health Systems | [Staff Dentist](https://carejobs.now/jobs/southeast-community-health-systems/staff-dentist?utm_source=github&utm_medium=dental-jobs-list) | Independence and Zachary, LA | $55-$80/hr | Mar 5, 2026 |
 | SWLA Center for Health Services | [Dentist](https://carejobs.now/jobs/swla-center-for-health-services/dentist?utm_source=github&utm_medium=dental-jobs-list) | Oberlin and Lake Charles, LA |  | Sep 8, 2025 |
 | CHRISTUS Health | [Dentist-Specialty Dental-Full Time - Coushatta, LA](https://carejobs.now/jobs/christus-health/dentist-specialty-dental-full-time-coushatta-la?utm_source=github&utm_medium=dental-jobs-list) | Coushatta, LA |  | Mar 26, 2025 |
 
