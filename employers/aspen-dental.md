@@ -5,23 +5,22 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Aspen 
 
 # Aspen Dental: dental assistant, dental hygienist and dentist jobs (2027)
 
-**37 open dental assistant, dental hygienist and dentist jobs at Aspen Dental on this list. Updated Dec 30, 2026.** [Aspen Dental on CareJobs.Now](https://carejobs.now/employers/aspen-dental?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**36 open dental assistant, dental hygienist and dentist jobs at Aspen Dental on this list. Updated Dec 31, 2026.** [Aspen Dental on CareJobs.Now](https://carejobs.now/employers/aspen-dental?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, Dothan and 2 more, AL |  | Dec 29 |
-| [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Opelika, AL | $15-$43/hr | Dec 29 |
-| [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Phenix City, AL | $13-$25/hr | Dec 29 |
-| [Dental Assistant - Expanded Functions](https://carejobs.now/jobs/aspen-dental/dental-assistant-expanded-functions?utm_source=github&utm_medium=dental-jobs-list) | Foley, AL | $16-$40/hr | Dec 29 |
-| [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Foley, AL |  | Dec 29 |
+| [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, Dothan and 2 more, AL |  | Dec 30 |
+| [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Opelika, AL | $15-$43/hr | Dec 30 |
+| [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, AZ | $18-$38/hr | Dec 30 |
+| [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Phenix City, AL | $13-$25/hr | Dec 30 |
+| [Dental Assistant - Expanded Functions](https://carejobs.now/jobs/aspen-dental/dental-assistant-expanded-functions?utm_source=github&utm_medium=dental-jobs-list) | Foley, AL | $16-$40/hr | Dec 30 |
+| [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Foley, AL |  | Dec 30 |
+| [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Auburn and Birmingham, AL |  | Dec 30 |
 | [Dental Hygienist (RDH) - $15,000 Sign On Bonus](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-15-000-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | St. Louis, MO | $ 52-$58 /hr | Dec 29 |
-| [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Auburn and Birmingham, AL |  | Dec 29 |
-| [Entry Level Dental Assistant](https://carejobs.now/jobs/aspen-dental/entry-level-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Richardson, TX | $18-$25/hr | Dec 29 |
-| [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, AZ | $18-$38/hr | Dec 28 |
 | [Dental Hygienist Float](https://carejobs.now/jobs/aspen-dental/dental-hygienist-float?utm_source=github&utm_medium=dental-jobs-list) | Roseville, MN | $ 68-$73 /hr | Dec 28 |
 | [Dental Hygienist](https://carejobs.now/jobs/aspen-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Bloomingdale, IL |  | Dec 24 |
 | [Dental Assistant - Oral Surgery](https://carejobs.now/jobs/aspen-dental/dental-assistant-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | Loveland, Brighton and 2 more, CO | $16-$39/hr | Dec 23 |

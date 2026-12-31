@@ -1,23 +1,23 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Delaware (2027)"
-description: "20 open dental assistant, dental hygienist and dentist jobs in Delaware, at Freedom Dental Health, Westside Family Healthcare, DOCS Health and others, with the pay each posting states. Updated every day."
+description: "21 open dental assistant, dental hygienist and dentist jobs in Delaware, at Freedom Dental Health, Westside Family Healthcare, DOCS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Delaware (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wilmington](../cities/wilmington-de.md) (13), [Dover](../cities/dover-de.md) (6)
+By city: [Wilmington](../cities/wilmington-de.md) (13), [Dover](../cities/dover-de.md) (7), [Newark](../cities/newark-de.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (10), [Dental hygienists](#dental-hygienists) (5), [Dentists](#dentists) (5)
+Jump to: [Dental assistants](#dental-assistants) (10), [Dental hygienists](#dental-hygienists) (6), [Dentists](#dentists) (5)
 
 ## Dental assistants
 
-**10 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.01 and $24.17, with $21.53 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/delaware?utm_source=github&utm_medium=dental-jobs-list).
+**10 open in Delaware. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.01 and $24.17, with $21.53 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/delaware?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -34,10 +34,11 @@ Jump to: [Dental assistants](#dental-assistants) (10), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**5 open in Delaware. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/delaware?utm_source=github&utm_medium=dental-jobs-list).
+**6 open in Delaware. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/delaware?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Dental Hygienist](https://carejobs.now/jobs/amergis/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Dover and Newark, DE |  | Dec 30 |
 | Freedom Dental Health | [Periodontal Registered Dental Hygienist](https://carejobs.now/jobs/freedom-dental-health/periodontal-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Rehoboth and Dover, DE |  | Dec 23 |
 | Freedom Dental Health | [Registered Dental Hygienist](https://carejobs.now/jobs/freedom-dental-health/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Wilmington, Millsboro and 3 more, DE |  | Oct 29 |
 | Freedom Dental Health | [Registered Dental Hygienist New Castle County](https://carejobs.now/jobs/freedom-dental-health/registered-dental-hygienist-new-castle-county?utm_source=github&utm_medium=dental-jobs-list) | Wilmington, DE | $115000/yr | Sep 16 |
@@ -46,7 +47,7 @@ Jump to: [Dental assistants](#dental-assistants) (10), [Dental hygienists](#dent
 
 ## Dentists
 
-**5 open in Delaware. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/delaware?utm_source=github&utm_medium=dental-jobs-list).
+**5 open in Delaware. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/delaware?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

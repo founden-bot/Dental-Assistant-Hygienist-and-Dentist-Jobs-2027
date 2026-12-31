@@ -5,9 +5,9 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Smile 
 
 # Smile Brands: dental assistant, dental hygienist and dentist jobs (2027)
 
-**21 open dental assistant, dental hygienist and dentist jobs at Smile Brands on this list. Updated Dec 30, 2026.** [Smile Brands on CareJobs.Now](https://carejobs.now/employers/smile-brands?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**22 open dental assistant, dental hygienist and dentist jobs at Smile Brands on this list. Updated Dec 31, 2026.** [Smile Brands on CareJobs.Now](https://carejobs.now/employers/smile-brands?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -31,6 +31,7 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Smile 
 | [Dental Assistant (LDA)](https://carejobs.now/jobs/smile-brands/dental-assistant-lda?utm_source=github&utm_medium=dental-jobs-list) | Minneapolis, MN |  | Oct 21 |
 | [Dental Assistant - New Grads Welcome](https://carejobs.now/jobs/smile-brands/dental-assistant-new-grads-welcome?utm_source=github&utm_medium=dental-jobs-list) | Bellevue, WA | $22-$28/hr | Oct 21 |
 | [Orthodontist](https://carejobs.now/jobs/smile-brands/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Brandon, FL |  | Oct 12 |
+| [Registered Dental Assistant](https://carejobs.now/jobs/smile-brands/registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | White House Station, NJ |  | May 9 |
 | [Dental Hygienist - Lakewood, WA](https://carejobs.now/jobs/smile-brands/dental-hygienist-lakewood-wa?utm_source=github&utm_medium=dental-jobs-list) | Lakewood, WA | $68.00 - $70.00 per hour | May 1 |
 | [Dental Hygienist - Issaquah, WA](https://carejobs.now/jobs/smile-brands/dental-hygienist-issaquah-wa?utm_source=github&utm_medium=dental-jobs-list) | Issaquah, WA | $68.00 - $72.00 per hour | May 16, 2025 |
 | [Dental Hygienist - Waconia, MN](https://carejobs.now/jobs/smile-brands/dental-hygienist-waconia-mn?utm_source=github&utm_medium=dental-jobs-list) | Waconia, MN | $55-$60 per hour | May 16, 2025 |

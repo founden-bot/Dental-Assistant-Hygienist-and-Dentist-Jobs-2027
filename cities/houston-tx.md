@@ -5,15 +5,15 @@ description: "16 open dental assistant, dental hygienist and dentist jobs in Hou
 
 # Dental Assistant, Hygienist and Dentist Jobs in Houston, TX (2027)
 
-**16 open dental assistant, dental hygienist and dentist jobs in Houston, TX, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Texas: [dental assistants](https://carejobs.now/occupations/dental-assistant/texas?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/texas?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/texas?utm_source=github&utm_medium=dental-jobs-list).
+**16 open dental assistant, dental hygienist and dentist jobs in Houston, TX, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Texas: [dental assistants](https://carejobs.now/occupations/dental-assistant/texas?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/texas?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/texas?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Texas](../states/texas.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 29 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 30 |
 | Jefferson Dental & Orthodontics | [Registered Dental Hygienist](https://carejobs.now/jobs/jefferson-dental-and-orthodontics/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | $100000-$180000/yr | Dec 21 |
 | Memorial Hermann Health System | [Certified Industrial Hygienist](https://carejobs.now/jobs/memorial-hermann/certified-industrial-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 18 |
 | Aligned Dental Partners | [Registered Dental Hygienist - Houston, TX](https://carejobs.now/jobs/aligned-dental-partners/registered-dental-hygienist-houston-tx?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 17 |

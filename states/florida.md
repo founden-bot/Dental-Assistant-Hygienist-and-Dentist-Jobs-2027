@@ -1,39 +1,41 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Florida (2027)"
-description: "230 open dental assistant, dental hygienist and dentist jobs in Florida, at Coast Dental, Aspen Dental, Dental Care Alliance and others, with the pay each posting states. Updated every day."
+description: "233 open dental assistant, dental hygienist and dentist jobs in Florida, at Coast Dental, Aspen Dental, Dental Care Alliance and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Florida (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Jacksonville](../cities/jacksonville-fl.md) (9), [Tampa](../cities/tampa-fl.md) (7), [Pensacola](../cities/pensacola-fl.md) (6)
+By city: [Jacksonville](../cities/jacksonville-fl.md) (8), [Tampa](../cities/tampa-fl.md) (8), [Pensacola](../cities/pensacola-fl.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (130), [Dental hygienists](#dental-hygienists) (32), [Dentists](#dentists) (68)
+Jump to: [Dental assistants](#dental-assistants) (132), [Dental hygienists](#dental-hygienists) (32), [Dentists](#dentists) (69)
 
 ## Dental assistants
 
-**130 open in Florida. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.50 and $28.00, with $24.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/florida?utm_source=github&utm_medium=dental-jobs-list).
+**132 open in Florida. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.50 and $28.00, with $24.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/florida?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Crestview, FL |  | Dec 29 |
-| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Pensacola, FL |  | Dec 30 |
+| Family Health Centers of Southwest Florida | [Dental Assistant](https://carejobs.now/jobs/family-health-centers-of-southwest-florida/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Port Charlotte and Fort Myers, FL | $20-$21/hr | Dec 30 |
+| Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Jacksonville, Riverview and 7 more, FL |  | Dec 30 |
+| Great Expressions Dental Centers | [Periodontics Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/periodontics-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Melbourne, Wesley Chapel and 1 more, FL |  | Dec 30 |
+| Affiliated Dental Support | [Dental Assistant (DA) - Merritt Island, FL](https://carejobs.now/jobs/affiliated-dental-support/dental-assistant-da-merritt-island-fl?utm_source=github&utm_medium=dental-jobs-list) | Merritt Island, FL |  | Dec 30 |
+| Affiliated Dental Support | [Dental Assistant - Deltona, FL](https://carejobs.now/jobs/affiliated-dental-support/dental-assistant-deltona-fl?utm_source=github&utm_medium=dental-jobs-list) | Deltona, FL |  | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Cutler Bay, Orlando and 23 more, FL | $15-$43/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Tampa, Gainesville and 1 more, FL | $18-$38/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Niceville, Ocala and 5 more, FL | $13-$25/hr | Dec 30 |
+| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Coral Springs, Panama City and 6 more, FL |  | Dec 30 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Tampa, Clearwater and 1 more, FL |  | Dec 29 |
-| Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Jacksonville, Riverview and 7 more, FL |  | Dec 29 |
 | Great Expressions Dental Centers | [General Practice Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/general-practice-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Jacksonville, Coconut Creek and 1 more, FL |  | Dec 29 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Cutler Bay, Orlando and 23 more, FL | $15-$43/hr | Dec 29 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | St. Augustine, Niceville and 6 more, FL | $13-$25/hr | Dec 29 |
-| Aspen Dental | [Dental Assistant - Expanded Functions](https://carejobs.now/jobs/aspen-dental/dental-assistant-expanded-functions?utm_source=github&utm_medium=dental-jobs-list) | Lehigh Acres, St. Johns and 23 more, FL | $16-$40/hr | Dec 29 |
 | OrthoSynetics | [Orthodontic Assistant](https://carejobs.now/jobs/orthosynetics/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Pembroke Pines and West Melbourne, FL |  | Dec 28 |
-| Great Expressions Dental Centers | [Periodontics Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/periodontics-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Wesley Chapel, Jacksonville and 1 more, FL |  | Dec 28 |
 | Coast Dental | [Dental Assistant-Hudson](https://carejobs.now/jobs/coast-dental/dental-assistant-hudson?utm_source=github&utm_medium=dental-jobs-list) | Hudson, FL |  | Dec 24 |
 | Vitana Pediatric & Orthodontic Partners | [Orthodontic Dental Assistant](https://carejobs.now/jobs/vitana-pediatric-and-orthodontic-partners/orthodontic-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Windermere, FL |  | Dec 23 |
-| Family Health Centers of Southwest Florida | [Dental Assistant](https://carejobs.now/jobs/family-health-centers-of-southwest-florida/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Fort Myers and Port Charlotte, FL | $20-$21/hr | Dec 23 |
 | Broward Health | [Dental Assistant](https://carejobs.now/jobs/broward-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Fort Lauderdale, FL |  | Dec 23 |
 | Vitana Pediatric & Orthodontic Partners | [Pediatric Dental Assistant](https://carejobs.now/jobs/vitana-pediatric-and-orthodontic-partners/pediatric-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lake Nona, FL |  | Dec 22 |
 | North American Dental Group | [EFDA I](https://carejobs.now/jobs/north-american-dental-group/efda-i?utm_source=github&utm_medium=dental-jobs-list) | Miami, Cantonment and 2 more, FL |  | Dec 17 |
@@ -58,35 +60,34 @@ Jump to: [Dental assistants](#dental-assistants) (130), [Dental hygienists](#den
 | MB2 Dental | [Orthodontic Assistant](https://carejobs.now/jobs/mb2-dental/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Pompano Beach, FL |  | Dec 12 |
 | North American Dental Group | [Oral Surgery Assistant $1,000 Sign On Bonus!!](https://carejobs.now/jobs/north-american-dental-group/oral-surgery-assistant-1-000-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Palm Bay, FL |  | Dec 11 |
 | Borinquen Health Care Center | [Dental Assistant](https://carejobs.now/jobs/borinquen-health-care-center/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Miami, FL |  | Dec 10 |
-| SGA Dental Partners | [Dental Assistant - Dale D. Batten DMD, PA.](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-dale-d-batten-dmd-pa?utm_source=github&utm_medium=dental-jobs-list) | DeLand, FL |  | Dec 10 |
 | Smile Brands | [Dental Assistant- Oral Surgery](https://carejobs.now/jobs/smile-brands/dental-assistant-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | Tampa, FL | $25-$27/hr | Dec 8 |
-| Affordable Dentures & Implants | [Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Belle Isle, Alafaya and 3 more, FL |  | Dec 8 |
 
 ## Dental hygienists
 
-**32 open in Florida. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $45.63 and $47.50, with $47.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/florida?utm_source=github&utm_medium=dental-jobs-list).
+**32 open in Florida. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $44.50 and $47.50, with $47.50 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/florida?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Lakeland, Lake City and 8 more, FL |  | Dec 29 |
+| American Dental Companies | [Dental Hygienist - Polk City, FL](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-polk-city-fl?utm_source=github&utm_medium=dental-jobs-list) | Polk City, FL | $36-$45/hr | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Lake City, Okeechobee and 7 more, FL |  | Dec 30 |
+| Coast Dental | [Hygienist - FL Hyde Park Full Time](https://carejobs.now/jobs/coast-dental/hygienist-fl-hyde-park-full-time?utm_source=github&utm_medium=dental-jobs-list) | Tampa, FL |  | Dec 30 |
+| Coast Dental | [Hygienist - FL Inverness 2 to 3 days](https://carejobs.now/jobs/coast-dental/hygienist-fl-inverness-2-to-3-days?utm_source=github&utm_medium=dental-jobs-list) | Inverness, FL |  | Dec 30 |
+| Coast Dental | [Hygienist - FL Ocala Full Time](https://carejobs.now/jobs/coast-dental/hygienist-fl-ocala-full-time?utm_source=github&utm_medium=dental-jobs-list) | Ocala, FL |  | Dec 30 |
 | Guardian Dentistry Partners | [Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/hygienist?utm_source=github&utm_medium=dental-jobs-list) | St. Petersburg and Tamarac, FL |  | Dec 29 |
 | Great Expressions Dental Centers | [Dental Hygienist](https://carejobs.now/jobs/great-expressions-dental-centers/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Aventura, Stuart and 2 more, FL |  | Dec 28 |
 | Aspen Dental | [Dental Hygienist (RDH) - Float](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-float?utm_source=github&utm_medium=dental-jobs-list) | Tallahassee and Bartow, FL |  | Dec 23 |
 | Family Health Centers of Southwest Florida | [Dental Hygienist - Clinical](https://carejobs.now/jobs/family-health-centers-of-southwest-florida/dental-hygienist-clinical?utm_source=github&utm_medium=dental-jobs-list) | Port Charlotte and Fort Myers, FL |  | Dec 22 |
-| Coast Dental | [Hygienist - FL Ocala Full Time](https://carejobs.now/jobs/coast-dental/hygienist-fl-ocala-full-time?utm_source=github&utm_medium=dental-jobs-list) | Ocala, FL |  | Dec 22 |
-| Coast Dental | [Hygienist - FL Hyde Park Full Time](https://carejobs.now/jobs/coast-dental/hygienist-fl-hyde-park-full-time?utm_source=github&utm_medium=dental-jobs-list) | Tampa, FL |  | Dec 18 |
-| Coast Dental | [Hygienist - FL Inverness 2 to 3 days](https://carejobs.now/jobs/coast-dental/hygienist-fl-inverness-2-to-3-days?utm_source=github&utm_medium=dental-jobs-list) | Inverness, FL |  | Dec 18 |
 | SGA Dental Partners | [Dental Hygienist - Part Time - Ressler Dental](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-part-time-ressler-dental?utm_source=github&utm_medium=dental-jobs-list) | Delray Beach, FL | $42 - 43 / hr | Dec 18 |
 | Sage Dental | [Dental Hygienist](https://carejobs.now/jobs/sage-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Titusville, Winter Haven and 2 more, FL |  | Dec 17 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Santa Rosa Beach, Panama City Beach and 1 more, FL |  | Dec 17 |
 | Big Smiles | [Registered Dental Hygienist](https://carejobs.now/jobs/big-smiles/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Miami, FL |  | Dec 16 |
 | Dental Care Alliance | [Dental Hygienist](https://carejobs.now/jobs/dental-care-alliance/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Largo, Gainesville and 2 more, FL |  | Dec 12 |
 | Star Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/star-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Winter Park, St. Augustine and 3 more, FL |  | Dec 12 |
-| Guardian Dentistry Partners | [Dental Hygienist - $5,000 Sign On](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-5-000-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Panama City, FL | $33-$65/hr | Dec 11 |
 | American Dental Companies | [Registered Dental Hygienist (RDH) – Part-Time - Port Charlotte, FL](https://carejobs.now/jobs/american-dental-companies/registered-dental-hygienist-rdh-part-time-port-charlotte-fl?utm_source=github&utm_medium=dental-jobs-list) | Port Charlotte, FL | $42-$46/hr | Dec 8 |
 | Tampa Family Health Centers | [Registered Dental Hygienist (RDH)](https://carejobs.now/jobs/tampa-family-health-centers/registered-dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Tampa, FL |  | Nov 25 |
 | Western Dental | [Dental Hygienist (Bilingual)](https://carejobs.now/jobs/western-dental/dental-hygienist-bilingual?utm_source=github&utm_medium=dental-jobs-list) | Melbourne, FL | $45-$50/hr | Nov 25 |
 | Dental Care Alliance | [Dental Hygienist - PRN](https://carejobs.now/jobs/dental-care-alliance/dental-hygienist-prn?utm_source=github&utm_medium=dental-jobs-list) | Bradenton, Brandon and 2 more, FL |  | Nov 21 |
+| Guardian Dentistry Partners | [Dental Hygienist - $5,000 Sign On](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-5-000-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Panama City, FL | $33-$65/hr | Nov 6 |
 | North American Dental Group | [Hygienist - Full Time $2500 Sign On Bonus](https://carejobs.now/jobs/north-american-dental-group/hygienist-full-time-2500-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Melbourne, FL |  | Nov 4 |
 | North American Dental Group | [Hygienist - Part Time M-W](https://carejobs.now/jobs/north-american-dental-group/hygienist-part-time-m-w?utm_source=github&utm_medium=dental-jobs-list) | Indian Harbour Beach, FL |  | Oct 23 |
 | North American Dental Group | [Hygienist - PT Friday Only $2500 Sign On Bonus](https://carejobs.now/jobs/north-american-dental-group/hygienist-pt-friday-only-2500-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Fernandina Beach, FL |  | Oct 23 |
@@ -101,12 +102,12 @@ Jump to: [Dental assistants](#dental-assistants) (130), [Dental hygienists](#den
 
 ## Dentists
 
-**68 open in Florida. Updated Dec 30, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/florida?utm_source=github&utm_medium=dental-jobs-list).
+**69 open in Florida. Updated Dec 31, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/florida?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Gainesville, Yulee and 3 more, FL |  | Dec 29 |
-| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Leesburg, Plant City and 7 more, FL |  | Dec 29 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Gainesville, Yulee and 3 more, FL |  | Dec 30 |
+| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Arcadia, Leesburg and 8 more, FL |  | Dec 30 |
 | SGA Dental Partners | [Dentist - Dale D. Batten DMD, PA](https://carejobs.now/jobs/sga-dental-partners/dentist-dale-d-batten-dmd-pa?utm_source=github&utm_medium=dental-jobs-list) | DeLand, FL | $1000/day | Dec 29 |
 | Coast Dental | [General Dentist - Daytona](https://carejobs.now/jobs/coast-dental/general-dentist-daytona?utm_source=github&utm_medium=dental-jobs-list) | Daytona Beach, FL |  | Dec 28 |
 | Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | Palm Beach Gardens, FL |  | Dec 28 |
@@ -117,10 +118,10 @@ Jump to: [Dental assistants](#dental-assistants) (130), [Dental hygienists](#den
 | Affiliated Dental Support | [General Dentist Full Time - Deltona, FL](https://carejobs.now/jobs/affiliated-dental-support/general-dentist-full-time-deltona-fl?utm_source=github&utm_medium=dental-jobs-list) | Deltona, FL |  | Dec 17 |
 | Sage Dental | [General Dentist](https://carejobs.now/jobs/sage-dental/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Vero Beach, Davenport and 4 more, FL |  | Dec 16 |
 | Dental Care Alliance | [Dentist- Ft Myers](https://carejobs.now/jobs/dental-care-alliance/dentist-ft-myers?utm_source=github&utm_medium=dental-jobs-list) | Cape Coral, FL |  | Dec 16 |
+| Zeal Med | [Dentist - Orthodontist - Crestview, FL](https://carejobs.now/jobs/zeal-med/dentist-orthodontist-crestview-fl?utm_source=github&utm_medium=dental-jobs-list) | Crestview, FL |  | Dec 14 |
 | 360care | [Dentist](https://carejobs.now/jobs/360care/dentist?utm_source=github&utm_medium=dental-jobs-list) | Arcadia and Bartow, FL |  | Dec 12 |
 | Smile Brands | [Oral Surgeon](https://carejobs.now/jobs/smile-brands/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Orlando, FL |  | Dec 11 |
 | Sage Dental | [Oral Surgeon](https://carejobs.now/jobs/sage-dental/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Ormond Beach, FL |  | Dec 11 |
-| Affiliated Dental Support | [General Dentist Full Time - Merritt Island, FL](https://carejobs.now/jobs/affiliated-dental-support/general-dentist-full-time-merritt-island-fl?utm_source=github&utm_medium=dental-jobs-list) | Merritt Island, FL |  | Dec 10 |
 | Aspen Dental | [Oral Surgeon-DDS/DMD](https://carejobs.now/jobs/aspen-dental/oral-surgeon-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Fort Myers, Naples and 1 more, FL |  | Dec 9 |
 | Shared Practices Group | [General Dentist/Implantologist](https://carejobs.now/jobs/shared-practices-group/general-dentist-implantologist?utm_source=github&utm_medium=dental-jobs-list) | Pensacola, FL | $200000-$700000/yr | Dec 8 |
 | Dental Care Alliance | [Oral Surgeon](https://carejobs.now/jobs/dental-care-alliance/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Jacksonville, FL |  | Dec 4 |
@@ -130,6 +131,7 @@ Jump to: [Dental assistants](#dental-assistants) (130), [Dental hygienists](#den
 | Big Smiles | [Dentist](https://carejobs.now/jobs/big-smiles/dentist?utm_source=github&utm_medium=dental-jobs-list) | Jacksonville, FL |  | Nov 25 |
 | Smile Brands | [General Dentist](https://carejobs.now/jobs/smile-brands/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Spring Hill, Bradenton and 3 more, FL |  | Nov 21 |
 | Wellpath | [Dentist PRN](https://carejobs.now/jobs/wellpath/dentist-prn?utm_source=github&utm_medium=dental-jobs-list) | West Palm Beach, FL |  | Nov 19 |
+| Zeal Med | [Dentist - Pediatric - Orlando, FL](https://carejobs.now/jobs/zeal-med/dentist-pediatric-orlando-fl?utm_source=github&utm_medium=dental-jobs-list) | Orlando, FL | $1,200 - $1,600/day | Nov 17 |
 | Great Expressions Dental Centers | [Oral Surgeon](https://carejobs.now/jobs/great-expressions-dental-centers/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Tampa and Land O' Lakes, FL |  | Nov 16 |
 | Wellpath | [Dentist - 1 Day/Week / Fridays Preferred](https://carejobs.now/jobs/wellpath/dentist-1-day-week-fridays-preferred?utm_source=github&utm_medium=dental-jobs-list) | Milton, FL |  | Oct 29 |
 | Lindsay Dental | [Dentist](https://carejobs.now/jobs/lindsay-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | Pensacola, FL |  | Oct 29 |
@@ -144,5 +146,4 @@ Jump to: [Dental assistants](#dental-assistants) (130), [Dental hygienists](#den
 | Advantage Dental+ | [General Dentist - Part-time](https://carejobs.now/jobs/advantage-dental/general-dentist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Pensacola, FL |  | Aug 18 |
 | Independence Dental Services | [Associate Dentist](https://carejobs.now/jobs/independence-dental-services/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Stuart, FL | $200,000-$500,000/yr | Jun 22 |
 | SGA Dental Partners | [Part-Time Dentist - Jonesville Family Dentistry](https://carejobs.now/jobs/sga-dental-partners/part-time-dentist-jonesville-family-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Newberry, FL |  | Jun 4 |
-| Watts Dental Florida | [General Dentist](https://carejobs.now/jobs/watts-dental-florida/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Lithia, FL |  | Dec 9, 2025 |
 

@@ -5,9 +5,9 @@ description: "Open dental assistant, dental hygienist and dentist jobs at SGA De
 
 # SGA Dental Partners: dental assistant, dental hygienist and dentist jobs (2027)
 
-**96 open dental assistant, dental hygienist and dentist jobs at SGA Dental Partners on this list. Updated Dec 30, 2026.** [SGA Dental Partners on CareJobs.Now](https://carejobs.now/employers/sga-dental-partners?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**93 open dental assistant, dental hygienist and dentist jobs at SGA Dental Partners on this list. Updated Dec 31, 2026.** [SGA Dental Partners on CareJobs.Now](https://carejobs.now/employers/sga-dental-partners?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -34,14 +34,12 @@ description: "Open dental assistant, dental hygienist and dentist jobs at SGA De
 | [Dentist - Lawrence Dental Center](https://carejobs.now/jobs/sga-dental-partners/dentist-lawrence-dental-center?utm_source=github&utm_medium=dental-jobs-list) | Lawrence, KS |  | Dec 17 |
 | [Dentist - Lady's Island Dental](https://carejobs.now/jobs/sga-dental-partners/dentist-lady-s-island-dental?utm_source=github&utm_medium=dental-jobs-list) | Beaufort, SC | $800/day | Dec 15 |
 | [General Dentist - Gilbert, AZ](https://carejobs.now/jobs/sga-dental-partners/general-dentist-gilbert-az?utm_source=github&utm_medium=dental-jobs-list) | Gilbert, AZ | $1000/day | Dec 15 |
-| [Dental Assistant - RDAEF2 - East Sac Dental](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-rdaef2-east-sac-dental?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA | $36 - 39 / hr | Dec 14 |
 | [Dentist - Southern Oak Dental Greenville](https://carejobs.now/jobs/sga-dental-partners/dentist-southern-oak-dental-greenville?utm_source=github&utm_medium=dental-jobs-list) | Greenville, SC | $800/day | Dec 14 |
 | [Dentist - Statesboro Family Dental](https://carejobs.now/jobs/sga-dental-partners/dentist-statesboro-family-dental?utm_source=github&utm_medium=dental-jobs-list) | Statesboro, GA | $1000/day | Dec 14 |
 | [Dental Assistant - Dental Health Group Oakland](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-dental-health-group-oakland?utm_source=github&utm_medium=dental-jobs-list) | Oakland, MD |  | Dec 11 |
 | [Dental Hygienist - Dental Partners Vienna](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-dental-partners-vienna?utm_source=github&utm_medium=dental-jobs-list) | Vienna, GA |  | Dec 11 |
 | [Dental Assistant - Beachview Family Dental](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-beachview-family-dental?utm_source=github&utm_medium=dental-jobs-list) | Gulfport, MS |  | Dec 10 |
 | [Dental Assistant - Clay Center Family Dental](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-clay-center-family-dental?utm_source=github&utm_medium=dental-jobs-list) | Clay Center, KS | $18 - 22 / hr | Dec 10 |
-| [Dental Assistant - Dale D. Batten DMD, PA.](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-dale-d-batten-dmd-pa?utm_source=github&utm_medium=dental-jobs-list) | DeLand, FL |  | Dec 10 |
 | [Dental Assistant - Implant & Laser Periodontal Surgery Center - Las Cruces](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-implant-laser-periodontal-surgery-center-las-cruces?utm_source=github&utm_medium=dental-jobs-list) | Las Cruces, NM | $18.50 - 19.50 / hr | Dec 10 |
 | [Dental Assistant - Michael C. Toms Implant Dentistry & Periodontics](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-michael-c-toms-implant-dentistry-periodontics?utm_source=github&utm_medium=dental-jobs-list) | Cincinnati, OH | $21 - 24 / hr | Dec 10 |
 | [Dental Assistant - Periodontal Associates of Memphis - Collierville](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-periodontal-associates-of-memphis-collierville?utm_source=github&utm_medium=dental-jobs-list) | Collierville, TN | $23 - 25 / hr | Dec 10 |
@@ -76,7 +74,6 @@ description: "Open dental assistant, dental hygienist and dentist jobs at SGA De
 | [Dentist - Smile Cascade](https://carejobs.now/jobs/sga-dental-partners/dentist-smile-cascade?utm_source=github&utm_medium=dental-jobs-list) | Grand Rapids, MI | $1500/day | Nov 3 |
 | [Dentist - Westport Dental Family Dentistry](https://carejobs.now/jobs/sga-dental-partners/dentist-westport-dental-family-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Topeka, KS | $1350/day | Nov 3 |
 | [Dental Assistant - Bright Smiles Dental](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-bright-smiles-dental?utm_source=github&utm_medium=dental-jobs-list) | Chesterfield, VA |  | Oct 30 |
-| [Dental Assistant - North River Periodontics & Implants - Hixson](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-north-river-periodontics-implants-hixson?utm_source=github&utm_medium=dental-jobs-list) | Hixson, TN |  | Oct 30 |
 | [Dental Hygienist - Beaumont Family Dentistry - Leestown](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-beaumont-family-dentistry-leestown?utm_source=github&utm_medium=dental-jobs-list) | Lexington, KY | up to $45/ hr | Oct 29 |
 | [Dental Hygienist - Bright Smiles Dental](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-bright-smiles-dental?utm_source=github&utm_medium=dental-jobs-list) | Chesterfield, VA | $60 / hr | Oct 29 |
 | [Dental Hygienist - Main Street Family Dental of Lexington](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-main-street-family-dental-of-lexington?utm_source=github&utm_medium=dental-jobs-list) | Lexington, SC | $49 - 51 / hr | Oct 29 |

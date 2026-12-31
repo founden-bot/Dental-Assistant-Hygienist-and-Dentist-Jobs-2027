@@ -1,35 +1,36 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Massachusetts (2027)"
-description: "125 open dental assistant, dental hygienist and dentist jobs in Massachusetts, at 42 North Dental, Perfect Dental Management, Benevis and others, with the pay each posting states. Updated every day."
+description: "128 open dental assistant, dental hygienist and dentist jobs in Massachusetts, at 42 North Dental, Perfect Dental Management, Benevis and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Massachusetts (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boston](../cities/boston-ma.md) (21), [Worcester](../cities/worcester-ma.md) (12), [Springfield](../cities/springfield-ma.md) (6), [Brockton](../cities/brockton-ma.md) (5)
+By city: [Boston](../cities/boston-ma.md) (22), [Worcester](../cities/worcester-ma.md) (11), [Brockton](../cities/brockton-ma.md) (5), [Springfield](../cities/springfield-ma.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (51), [Dental hygienists](#dental-hygienists) (33), [Dentists](#dentists) (41)
+Jump to: [Dental assistants](#dental-assistants) (50), [Dental hygienists](#dental-hygienists) (33), [Dentists](#dentists) (45)
 
 ## Dental assistants
 
-**51 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.50 and $29.76, with $26.75 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/massachusetts?utm_source=github&utm_medium=dental-jobs-list).
+**50 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.50 and $30.00, with $27.00 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/massachusetts?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| 42 North Dental | [Dental Assistant](https://carejobs.now/jobs/42-north-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Medford, Worcester and 11 more, MA | $20-$35/hr | Dec 30 |
+| 42 North Dental | [Oral Surgery Dental Assistant](https://carejobs.now/jobs/42-north-dental/oral-surgery-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Quincy, MA | $20 - $30/hour | Dec 30 |
+| Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Southborough, Woburn and 2 more, MA | $19-$32/hr | Dec 30 |
+| Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | East Longmeadow, MA |  | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hadley, Plymouth and 7 more, MA | $15-$43/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | West Springfield and Auburn, MA | $18-$38/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Worcester and Springfield, MA | $13-$25/hr | Dec 30 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hingham, MA |  | Dec 29 |
-| Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Southborough, Woburn and 2 more, MA | $19-$32/hr | Dec 29 |
-| Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | East Longmeadow, MA |  | Dec 29 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hadley, Plymouth and 7 more, MA | $15-$43/hr | Dec 29 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Worcester and Springfield, MA | $13-$25/hr | Dec 29 |
-| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | West Springfield and Auburn, MA | $18-$38/hr | Dec 28 |
-| 42 North Dental | [Dental Assistant](https://carejobs.now/jobs/42-north-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Medford, Worcester and 11 more, MA | $20-$35/hr | Dec 22 |
-| Excel Dental | [Dental Assistant](https://carejobs.now/jobs/excel-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Haverhill, Everett and 2 more, MA |  | Dec 22 |
 | Dental365 | [Lead Dental Assistant](https://carejobs.now/jobs/dental365/lead-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Boston, MA | $35-38/HR | Dec 21 |
+| Excel Dental | [Dental Assistant](https://carejobs.now/jobs/excel-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Billerica, Lowell and 2 more, MA |  | Dec 17 |
 | Dental Care Alliance | [Dental Assistant](https://carejobs.now/jobs/dental-care-alliance/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Northampton, Greenfield and 8 more, MA |  | Dec 17 |
 | Smile Brands | [Dental Assistant](https://carejobs.now/jobs/smile-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | East Longmeadow, MA |  | Dec 16 |
 | Dental Dreams | [Licensed Dental Assistant (Brockton)](https://carejobs.now/jobs/dental-dreams/licensed-dental-assistant-brockton?utm_source=github&utm_medium=dental-jobs-list) | Brockton, MA | $25-$28/hr | Dec 16 |
@@ -39,20 +40,19 @@ Jump to: [Dental assistants](#dental-assistants) (51), [Dental hygienists](#dent
 | Dentserv Dental Services | [Dental Assistant - Part Time](https://carejobs.now/jobs/dentserv-dental-services/dental-assistant-part-time?utm_source=github&utm_medium=dental-jobs-list) | Bourne, MA |  | Dec 11 |
 | 42 North Dental | [Endodontic Dental Assistant](https://carejobs.now/jobs/42-north-dental/endodontic-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Mansfield, MA | $30 - $34/hour | Dec 4 |
 | Harbor Health Services | [Dental Assistant](https://carejobs.now/jobs/harbor-health-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | South Dennis, MA | $24.34-$36.52/hr | Dec 2 |
-| Dental Dreams | [Dental Assistant (Grafton)](https://carejobs.now/jobs/dental-dreams/dental-assistant-grafton?utm_source=github&utm_medium=dental-jobs-list) | Worcester, MA | $23-$27/hr | Nov 30 |
 | The Valere Group | [Dental Assistant](https://carejobs.now/jobs/the-valere-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | North Adams, MA |  | Nov 30 |
 | Hilltown Community Health Center | [Dental Assistant](https://carejobs.now/jobs/hilltown-community-health-center/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Worthington, Huntington and 1 more, MA | $18-$25.50/hr | Nov 25 |
 | Mass General Brigham | [Dental Assistant](https://carejobs.now/jobs/mass-general-brigham/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Boston, MA | $17.71-$26.58/hr | Nov 18 |
 | Dental Dreams | [Dental Assistant (Lawrence)](https://carejobs.now/jobs/dental-dreams/dental-assistant-lawrence?utm_source=github&utm_medium=dental-jobs-list) | Lawrence, MA | $22-$25/hr | Nov 17 |
 | DOCS Health | [Corrections - Dental Assistant](https://carejobs.now/jobs/docs-health/corrections-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Barnstable, MA | $21-$23/hr | Nov 17 |
 | NeighborHealth (East Boston) | [Dental Assistant](https://carejobs.now/jobs/neighborhealth-east-boston/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | East Boston, MA | $22/hr | Nov 13 |
-| 42 North Dental | [Traveling Orthodontic Dental Assistant](https://carejobs.now/jobs/42-north-dental/traveling-orthodontic-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Worcester, MA | $20-$34/hr | Nov 10 |
-| Perfect Dental Management | [Dental Assistant - TRAVELING / Coverage (Full time!)](https://carejobs.now/jobs/perfect-dental-management/dental-assistant-traveling-coverage-full-time?utm_source=github&utm_medium=dental-jobs-list) | Hyde Park, MA | $28-$32/hr | Oct 20 |
-| Perfect Dental Management | [Pediatric Dental Assistant](https://carejobs.now/jobs/perfect-dental-management/pediatric-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Roslindale, Quicy and 1 more, MA |  | Oct 20 |
+| Perfect Dental Management | [Dental Assistant - Orthodontic](https://carejobs.now/jobs/perfect-dental-management/dental-assistant-orthodontic?utm_source=github&utm_medium=dental-jobs-list) | Norwood, MA | $26-$34/hr | Oct 20 |
+| Perfect Dental Management | [Dental Assistant - Pediatric Dental Practice](https://carejobs.now/jobs/perfect-dental-management/dental-assistant-pediatric-dental-practice?utm_source=github&utm_medium=dental-jobs-list) | Norwood, MA | $22-$30/hr | Oct 20 |
+| Perfect Dental Management | [Pediatric Dental Assistant](https://carejobs.now/jobs/perfect-dental-management/pediatric-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Malden, Roslindale and 1 more, MA |  | Oct 20 |
 | HealthFirst Family Care Center | [Dental Assistant](https://carejobs.now/jobs/healthfirst-family-care-center/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Fall River, MA | $24.87-$29.83/hr | Oct 19 |
 | HealthFirst Family Care Center | [Paid Training Opportunity - Dental Assistant](https://carejobs.now/jobs/healthfirst-family-care-center/paid-training-opportunity-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Fall River, MA | $18/hr | Oct 19 |
-| Perfect Dental Management | [Dental Assistant – Multi-Specialty Team](https://carejobs.now/jobs/perfect-dental-management/dental-assistant-multi-specialty-team?utm_source=github&utm_medium=dental-jobs-list) | Mansfield, MA | $24-$29/hr | Oct 15 |
 | Mass General Brigham | [Dental Assistant - Per Diem](https://carejobs.now/jobs/mass-general-brigham/dental-assistant-per-diem?utm_source=github&utm_medium=dental-jobs-list) | Boston, MA | $18.58 - $26.58/Hourly | Oct 7 |
+| Dental Dreams | [Dental Assistant (New Bedford)](https://carejobs.now/jobs/dental-dreams/dental-assistant-new-bedford?utm_source=github&utm_medium=dental-jobs-list) | New Bedford, MA | $21-$26/hr | Sep 30 |
 | Forsyth Dental Infirmary for Children | [Research Dental Assistant](https://carejobs.now/jobs/forsyth-dental-infirmary-for-children/research-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Somerville, MA | $26-$30/hr | Sep 20 |
 | Tend | [Dental Assistant / Hygiene Assistant](https://carejobs.now/jobs/tend/dental-assistant-hygiene-assistant?utm_source=github&utm_medium=dental-jobs-list) | Boston, MA | $23-$29/hr | Sep 16 |
 | Boston Children's Hospital | [Oral Surgery Assistant](https://carejobs.now/jobs/boston-childrens-hospital/oral-surgery-assistant?utm_source=github&utm_medium=dental-jobs-list) | Boston, MA | $22.35-$35.76/hr | Sep 16 |
@@ -62,15 +62,15 @@ Jump to: [Dental assistants](#dental-assistants) (51), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**33 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $49.37 and $57.25, with $52.00 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/massachusetts?utm_source=github&utm_medium=dental-jobs-list).
+**33 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $49.68 and $57.13, with $51.92 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/massachusetts?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Dental365 | [Dental Hygienist](https://carejobs.now/jobs/dental365/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | West Bridgewater and Cohasset, MA | $40-$65/hr | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Brockton, Auburn and 3 more, MA |  | Dec 30 |
 | 42 North Dental | [Dental Hygienist](https://carejobs.now/jobs/42-north-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Worcester, Newton and 16 more, MA |  | Dec 29 |
 | Dental365 | [Dental Hygienist (Welcoming Bonus)](https://carejobs.now/jobs/dental365/dental-hygienist-welcoming-bonus?utm_source=github&utm_medium=dental-jobs-list) | Boston, MA | $44-$60/hr | Dec 29 |
 | Dental365 | [Dental Hygienist (Part-Time)](https://carejobs.now/jobs/dental365/dental-hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Woburn and Brookline, MA |  | Dec 29 |
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Brockton, Springfield and 3 more, MA |  | Dec 29 |
-| Dental365 | [Dental Hygienist](https://carejobs.now/jobs/dental365/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | West Bridgewater and Cohasset, MA | $40-$65/hr | Dec 28 |
 | Great Expressions Dental Centers | [Dental Hygienist](https://carejobs.now/jobs/great-expressions-dental-centers/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Longmeadow, MA |  | Dec 28 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Florence, MA |  | Dec 17 |
 | Benevis | [Traveling Dental Hygienist](https://carejobs.now/jobs/benevis/traveling-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Chelsea, MA | $40-$85/hr | Dec 16 |
@@ -87,7 +87,7 @@ Jump to: [Dental assistants](#dental-assistants) (51), [Dental hygienists](#dent
 | Affinity Dental Management | [Dental Hygienist - $2500 Sign-on Bonus](https://carejobs.now/jobs/affinity-dental-management/dental-hygienist-2500-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Newton, MA | $55-60+/hour | Nov 12 |
 | Affinity Dental Management | [Dental Hygienist - PT Part-Time - $2500 Sign-on Bonus](https://carejobs.now/jobs/affinity-dental-management/dental-hygienist-pt-part-time-2500-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Newton, MA | $60-65+/hour | Nov 12 |
 | South Boston Community Health Center | [Dental Hygienist - Limited License Accepted](https://carejobs.now/jobs/south-boston-community-health-center/dental-hygienist-limited-license-accepted?utm_source=github&utm_medium=dental-jobs-list) | South Boston, MA | $47.25-$56.42/hr | Oct 27 |
-| Archway Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/archway-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Dartmouth, MA |  | Oct 20 |
+| Archway Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/archway-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Dartmouth, MA | $45-$56/hr | Oct 20 |
 | Perfect Dental Management | [Dental Hygienist](https://carejobs.now/jobs/perfect-dental-management/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Wilmington and Taunton, MA | $47-$57/hr | Oct 20 |
 | Perfect Dental Management | [Registered Dental Hygienist (RDH)](https://carejobs.now/jobs/perfect-dental-management/registered-dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Methuen, MA | $52-$62/hr | Oct 20 |
 | Dental Care Alliance | [Pathway Dental Hygienist](https://carejobs.now/jobs/dental-care-alliance/pathway-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Springfield, MA | $48 - $52/hour | Oct 19 |
@@ -101,11 +101,11 @@ Jump to: [Dental assistants](#dental-assistants) (51), [Dental hygienists](#dent
 
 ## Dentists
 
-**41 open in Massachusetts. Updated Dec 30, 2026.** The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/massachusetts?utm_source=github&utm_medium=dental-jobs-list).
+**45 open in Massachusetts. Updated Dec 31, 2026.** The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/massachusetts?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Seekonk and Pittsfield, MA |  | Dec 29 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Seekonk and Pittsfield, MA |  | Dec 30 |
 | Excel Dental | [General Dentist - Experience Required](https://carejobs.now/jobs/excel-dental/general-dentist-experience-required?utm_source=github&utm_medium=dental-jobs-list) | Lowell, MA |  | Dec 21 |
 | Bedi Dental Group | [General Dentist - (Greater Boston, MA) - Natick, MA](https://carejobs.now/jobs/bedi-dental-group/general-dentist-greater-boston-ma-natick-ma?utm_source=github&utm_medium=dental-jobs-list) | Natick, MA |  | Dec 21 |
 | Excel Dental | [General Dentist - $900 / Day](https://carejobs.now/jobs/excel-dental/general-dentist-900-day?utm_source=github&utm_medium=dental-jobs-list) | Methuen, MA |  | Dec 20 |
@@ -120,8 +120,10 @@ Jump to: [Dental assistants](#dental-assistants) (51), [Dental hygienists](#dent
 | Premier Care Dental Management | [General Dentist](https://carejobs.now/jobs/premier-care-dental-management/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Westborough, MA | $150,000-$500,000/yr | Dec 10 |
 | Harbor Health Services | [Dentist LL - Prevention Focused](https://carejobs.now/jobs/harbor-health-services/dentist-ll-prevention-focused?utm_source=github&utm_medium=dental-jobs-list) | Boston and Plymouth, MA | $91225-$136838/yr | Dec 9 |
 | Dental Dreams | [Dentist](https://carejobs.now/jobs/dental-dreams/dentist?utm_source=github&utm_medium=dental-jobs-list) | Springfield, Worcester and 6 more, MA | $175,000-$350,000/yr | Dec 9 |
+| Zeal Med | [Dentist - General - Boston, MA](https://carejobs.now/jobs/zeal-med/dentist-general-boston-ma?utm_source=github&utm_medium=dental-jobs-list) | Boston, MA |  | Dec 9 |
 | Open Sky Community Services | [Awake Overnight- DDS ( 30 Hour) Pheasant Hollow](https://carejobs.now/jobs/open-sky-community-services/awake-overnight-dds-30-hour-pheasant-hollow?utm_source=github&utm_medium=dental-jobs-list) | Princeton, MA | $20.00 - $20.00/hour | Dec 4 |
 | 42 North Dental | [Associate Dentist](https://carejobs.now/jobs/42-north-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Northborough, Braintree and 7 more, MA |  | Dec 3 |
+| Zeal Med | [Dentist - General - Worcester, MA](https://carejobs.now/jobs/zeal-med/dentist-general-worcester-ma?utm_source=github&utm_medium=dental-jobs-list) | Worcester, MA |  | Dec 1 |
 | Specialty1 Partners | [Oral Surgeon Opening](https://carejobs.now/jobs/specialty1-partners/oral-surgeon-opening?utm_source=github&utm_medium=dental-jobs-list) | Norwood, MA |  | Nov 30 |
 | Affiliated Dental Support | [General Dentist Full Time - Methuen, MA](https://carejobs.now/jobs/affiliated-dental-support/general-dentist-full-time-methuen-ma?utm_source=github&utm_medium=dental-jobs-list) | Methuen, MA |  | Nov 30 |
 | Perfect Dental Management | [General Dentist at Perfect Dental - Attleboro](https://carejobs.now/jobs/perfect-dental-management/general-dentist-at-perfect-dental-attleboro?utm_source=github&utm_medium=dental-jobs-list) | Attleboro, MA | $170000-$450000/yr | Nov 26 |
@@ -130,6 +132,7 @@ Jump to: [Dental assistants](#dental-assistants) (51), [Dental hygienists](#dent
 | Benevis | [Dentist (Traveling)](https://carejobs.now/jobs/benevis/dentist-traveling?utm_source=github&utm_medium=dental-jobs-list) | Chelsea, MA | $171,911-$514,670/yr | Nov 18 |
 | Great Expressions Dental Centers | [Oral Surgeon](https://carejobs.now/jobs/great-expressions-dental-centers/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Auburn, MA |  | Nov 16 |
 | Bay Cove Human Services | [Family Support DDS Respite - Family Support Services](https://carejobs.now/jobs/bay-cove-human-services/family-support-dds-respite-family-support-services?utm_source=github&utm_medium=dental-jobs-list) | Boston, MA | $20.81/Hour | Nov 5 |
+| Zeal Med | [Dentist - General - Chelmsford, MA](https://carejobs.now/jobs/zeal-med/dentist-general-chelmsford-ma?utm_source=github&utm_medium=dental-jobs-list) | Chelmsford, MA |  | Nov 3 |
 | Dental Care Alliance | [General Dentist - Baystate Dental (Multiple MA locations)](https://carejobs.now/jobs/dental-care-alliance/general-dentist-baystate-dental-multiple-ma-locations?utm_source=github&utm_medium=dental-jobs-list) | Westfield, MA |  | Oct 19 |
 | Guardian Dentistry Partners | [Dentist - Signing Bonus Offered!](https://carejobs.now/jobs/guardian-dentistry-partners/dentist-signing-bonus-offered?utm_source=github&utm_medium=dental-jobs-list) | Greenfield, MA |  | Oct 16 |
 | Bay Cove Human Services | [Family Support DDS Respite - Per Diem](https://carejobs.now/jobs/bay-cove-human-services/family-support-dds-respite-per-diem?utm_source=github&utm_medium=dental-jobs-list) | Boston, MA | $20.81/Hour | Aug 31 |

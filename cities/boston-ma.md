@@ -1,13 +1,13 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Boston, MA (2027)"
-description: "21 open dental assistant, dental hygienist and dentist jobs in Boston, Massachusetts, with the pay each posting states. Updated every day."
+description: "22 open dental assistant, dental hygienist and dentist jobs in Boston, Massachusetts, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Boston, MA (2027)
 
-**21 open dental assistant, dental hygienist and dentist jobs in Boston, MA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Massachusetts: [dental assistants](https://carejobs.now/occupations/dental-assistant/massachusetts?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/massachusetts?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/massachusetts?utm_source=github&utm_medium=dental-jobs-list).
+**22 open dental assistant, dental hygienist and dentist jobs in Boston, MA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Massachusetts: [dental assistants](https://carejobs.now/occupations/dental-assistant/massachusetts?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/massachusetts?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/massachusetts?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Massachusetts](../states/massachusetts.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -19,6 +19,7 @@ description: "21 open dental assistant, dental hygienist and dentist jobs in Bos
 | 42 North Dental | [Specialty Dentist](https://carejobs.now/jobs/42-north-dental/specialty-dentist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 15 |
 | DOCS Health | [Dental Assistant](https://carejobs.now/jobs/docs-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 15 |
 | Harbor Health Services | [Dentist LL - Prevention Focused](https://carejobs.now/jobs/harbor-health-services/dentist-ll-prevention-focused?utm_source=github&utm_medium=dental-jobs-list) | $91225-$136838/yr | Dec 9 |
+| Zeal Med | [Dentist - General - Boston, MA](https://carejobs.now/jobs/zeal-med/dentist-general-boston-ma?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 9 |
 | 42 North Dental | [Dental Hygienist Internal Temp](https://carejobs.now/jobs/42-north-dental/dental-hygienist-internal-temp?utm_source=github&utm_medium=dental-jobs-list) | $50 - $60/hour | Nov 23 |
 | Mass General Brigham | [Dental Assistant](https://carejobs.now/jobs/mass-general-brigham/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $17.71-$26.58/hr | Nov 18 |
 | Tend | [Hygienist](https://carejobs.now/jobs/tend/hygienist?utm_source=github&utm_medium=dental-jobs-list) | $72-$92/hr | Nov 16 |

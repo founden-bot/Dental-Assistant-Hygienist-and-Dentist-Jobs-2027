@@ -5,9 +5,9 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Christ
 
 # Christ Community Health Services: dental assistant, dental hygienist and dentist jobs (2027)
 
-**5 open dental assistant, dental hygienist and dentist jobs at Christ Community Health Services on this list. Updated Dec 30, 2026.** [Christ Community Health Services on CareJobs.Now](https://carejobs.now/employers/christ-community-health-services?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**5 open dental assistant, dental hygienist and dentist jobs at Christ Community Health Services on this list. Updated Dec 31, 2026.** [Christ Community Health Services on CareJobs.Now](https://carejobs.now/employers/christ-community-health-services?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 

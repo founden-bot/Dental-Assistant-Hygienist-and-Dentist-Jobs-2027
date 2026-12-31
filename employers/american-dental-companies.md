@@ -5,15 +5,16 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Americ
 
 # American Dental Companies: dental assistant, dental hygienist and dentist jobs (2027)
 
-**30 open dental assistant, dental hygienist and dentist jobs at American Dental Companies on this list. Updated Dec 30, 2026.** [American Dental Companies on CareJobs.Now](https://carejobs.now/employers/american-dental-companies?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**29 open dental assistant, dental hygienist and dentist jobs at American Dental Companies on this list. Updated Dec 31, 2026.** [American Dental Companies on CareJobs.Now](https://carejobs.now/employers/american-dental-companies?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Dental Hygienist - Phoenix, AZ](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-phoenix-az?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, AZ | $52-$55/hr | Dec 28 |
+| [Dental Hygienist - Polk City, FL](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-polk-city-fl?utm_source=github&utm_medium=dental-jobs-list) | Polk City, FL | $36-$45/hr | Dec 30 |
+| [Dental Hygienist - South Lake Tahoe, CA](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-south-lake-tahoe-ca?utm_source=github&utm_medium=dental-jobs-list) | South Lake Tahoe, CA | $65-$70/hr | Dec 30 |
 | [Dental Assistant - Surprise, AZ](https://carejobs.now/jobs/american-dental-companies/dental-assistant-surprise-az?utm_source=github&utm_medium=dental-jobs-list) | Surprise, AZ | $20-$23/hr | Dec 22 |
 | [Registered Dental Assistant with Extended Functions / RDAEF - Rocklin, CA](https://carejobs.now/jobs/american-dental-companies/registered-dental-assistant-with-extended-functions-rdaef-rocklin-ca?utm_source=github&utm_medium=dental-jobs-list) | Rocklin, CA |  | Dec 21 |
 | [Dental Assistant - Peoria, AZ](https://carejobs.now/jobs/american-dental-companies/dental-assistant-peoria-az?utm_source=github&utm_medium=dental-jobs-list) | Peoria, AZ | $23-$27/hr | Dec 17 |
@@ -34,12 +35,10 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Americ
 | [Dental Assistant - Rochelle Hackley DDS - Rockville, MD](https://carejobs.now/jobs/american-dental-companies/dental-assistant-rochelle-hackley-dds-rockville-md?utm_source=github&utm_medium=dental-jobs-list) | Rockville, MD | $18-$24/hr | Oct 15 |
 | [Dental Hygienist - Part Time - American Fork, UT](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-part-time-american-fork-ut?utm_source=github&utm_medium=dental-jobs-list) | American Fork, UT | $45-$50/hr | Oct 13 |
 | [Dental Hygienist - RDH - Covington, GA](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-rdh-covington-ga?utm_source=github&utm_medium=dental-jobs-list) | Covington, GA | $45-$55/hr | Sep 28 |
+| [Dental Hygienist - Phoenix, AZ](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-phoenix-az?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, AZ | $52-$55/hr | Sep 25 |
 | [Associate Dentist - Herriman Hills Dental - Riverton, UT](https://carejobs.now/jobs/american-dental-companies/associate-dentist-herriman-hills-dental-riverton-ut?utm_source=github&utm_medium=dental-jobs-list) | Riverton, UT |  | Sep 22 |
 | [Dental Hygienist - J Street Dental - Sacramento, CA](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-j-street-dental-sacramento-ca?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA | $60-$65/hr | Sep 15 |
-| [Dental Hygienist - Part Time - Gilbert, AZ](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-part-time-gilbert-az?utm_source=github&utm_medium=dental-jobs-list) | Gilbert, AZ | $45-$55/hr | Sep 4 |
 | [Dental Hygienist - Sacramento, CA](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-sacramento-ca?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA | $60-$65/hr | Aug 3 |
 | [Dental Hygienist / Dr. Chandra Williams Family and Cosmetic Dentistry - Martinez, GA](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-dr-chandra-williams-family-and-cosmetic-dentistry-martinez-ga?utm_source=github&utm_medium=dental-jobs-list) | Martinez, GA |  | Jul 24 |
 | [Associate Dentist - Cottage Grove, MN](https://carejobs.now/jobs/american-dental-companies/associate-dentist-cottage-grove-mn?utm_source=github&utm_medium=dental-jobs-list) | Cottage Grove, MN |  | Jul 23 |
-| [Dental Hygienist - Santa Rosa Dentistry & Implant Center - Santa Rosa, CA](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-santa-rosa-dentistry-implant-center-santa-rosa-ca?utm_source=github&utm_medium=dental-jobs-list) | Santa Rosa, CA | $65-$70/hr | Jul 10 |
-| [Dental Hygienist - Aberdeen, WA](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-aberdeen-wa?utm_source=github&utm_medium=dental-jobs-list) | Aberdeen, WA | $50-$65/hr | Jul 2 |
 | [Associate Dentist - Johnstown, PA](https://carejobs.now/jobs/american-dental-companies/associate-dentist-johnstown-pa?utm_source=github&utm_medium=dental-jobs-list) | Johnstown, PA |  | May 8 |

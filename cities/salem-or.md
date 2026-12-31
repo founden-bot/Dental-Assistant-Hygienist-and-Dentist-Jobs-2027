@@ -1,18 +1,19 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Salem, OR (2027)"
-description: "7 open dental assistant, dental hygienist and dentist jobs in Salem, Oregon, with the pay each posting states. Updated every day."
+description: "8 open dental assistant, dental hygienist and dentist jobs in Salem, Oregon, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Salem, OR (2027)
 
-**7 open dental assistant, dental hygienist and dentist jobs in Salem, OR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Oregon: [dental assistants](https://carejobs.now/occupations/dental-assistant/oregon?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/oregon?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/oregon?utm_source=github&utm_medium=dental-jobs-list).
+**8 open dental assistant, dental hygienist and dentist jobs in Salem, OR, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Oregon: [dental assistants](https://carejobs.now/occupations/dental-assistant/oregon?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/oregon?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/oregon?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Oregon](../states/oregon.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Amergis Healthcare Staffing | [Dental Assistant](https://carejobs.now/jobs/amergis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 30 |
 | Kaiser Permanente | [Dental Assistant, North Lancaster Office (40hrs, Days)](https://carejobs.now/jobs/kaiser-permanente/dental-assistant-north-lancaster-office-40hrs-days?utm_source=github&utm_medium=dental-jobs-list) | $27.96-$34.8/hr | Dec 23 |
 | DOCS Health | [Dental Assistant](https://carejobs.now/jobs/docs-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 15 |
 | Smile Brands | [General Dentist](https://carejobs.now/jobs/smile-brands/general-dentist?utm_source=github&utm_medium=dental-jobs-list) |  | Nov 21 |

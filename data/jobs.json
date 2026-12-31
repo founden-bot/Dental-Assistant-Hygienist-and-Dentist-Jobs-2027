@@ -1,65 +1,66 @@
 {
  "source": "CareJobs.Now (https://carejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-30",
- "note": "\"Posted on\" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.",
+ "updated": "2026-12-31",
+ "note": "\"Posted on\" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.",
  "open_jobs_by_state": {
   "Alabama": {
    "dental-assistant": 22,
-   "dental-hygienist": 9,
-   "dentist": 27
+   "dental-hygienist": 10,
+   "dentist": 31
   },
   "Alaska": {
    "dental-assistant": 9,
+   "dental-hygienist": 5,
    "dentist": 10
   },
   "Arizona": {
    "dental-assistant": 55,
-   "dental-hygienist": 22,
+   "dental-hygienist": 21,
    "dentist": 35
   },
   "Arkansas": {
    "dental-assistant": 19,
    "dental-hygienist": 11,
-   "dentist": 15
+   "dentist": 16
   },
   "California": {
-   "dental-assistant": 183,
-   "dental-hygienist": 41,
-   "dentist": 103
+   "dental-assistant": 185,
+   "dental-hygienist": 42,
+   "dentist": 104
   },
   "Colorado": {
    "dental-assistant": 52,
-   "dental-hygienist": 25,
-   "dentist": 30
+   "dental-hygienist": 26,
+   "dentist": 35
   },
   "Connecticut": {
-   "dental-assistant": 32,
+   "dental-assistant": 35,
    "dental-hygienist": 17,
-   "dentist": 36
+   "dentist": 37
   },
   "Delaware": {
    "dental-assistant": 10,
-   "dental-hygienist": 5,
+   "dental-hygienist": 6,
    "dentist": 5
   },
   "District of Columbia": {
    "dental-assistant": 11
   },
   "Florida": {
-   "dental-assistant": 130,
+   "dental-assistant": 132,
    "dental-hygienist": 32,
-   "dentist": 68
+   "dentist": 69
   },
   "Georgia": {
    "dental-assistant": 57,
-   "dental-hygienist": 36,
-   "dentist": 49
+   "dental-hygienist": 37,
+   "dentist": 61
   },
   "Idaho": {
    "dental-assistant": 19,
-   "dental-hygienist": 9,
-   "dentist": 13
+   "dental-hygienist": 8,
+   "dentist": 14
   },
   "Illinois": {
    "dental-assistant": 63,
@@ -67,13 +68,13 @@
    "dentist": 38
   },
   "Indiana": {
-   "dental-assistant": 43,
+   "dental-assistant": 44,
    "dental-hygienist": 22,
    "dentist": 34
   },
   "Iowa": {
    "dental-assistant": 13,
-   "dental-hygienist": 13,
+   "dental-hygienist": 15,
    "dentist": 15
   },
   "Kansas": {
@@ -84,12 +85,12 @@
   "Kentucky": {
    "dental-assistant": 20,
    "dental-hygienist": 21,
-   "dentist": 21
+   "dentist": 24
   },
   "Louisiana": {
    "dental-assistant": 18,
    "dental-hygienist": 12,
-   "dentist": 24
+   "dentist": 27
   },
   "Maine": {
    "dental-assistant": 8,
@@ -99,17 +100,17 @@
   "Maryland": {
    "dental-assistant": 43,
    "dental-hygienist": 17,
-   "dentist": 42
+   "dentist": 43
   },
   "Massachusetts": {
-   "dental-assistant": 51,
+   "dental-assistant": 50,
    "dental-hygienist": 33,
-   "dentist": 41
+   "dentist": 45
   },
   "Michigan": {
-   "dental-assistant": 41,
-   "dental-hygienist": 34,
-   "dentist": 33
+   "dental-assistant": 44,
+   "dental-hygienist": 33,
+   "dentist": 35
   },
   "Minnesota": {
    "dental-assistant": 52,
@@ -117,27 +118,27 @@
    "dentist": 31
   },
   "Mississippi": {
-   "dental-assistant": 15,
+   "dental-assistant": 14,
    "dental-hygienist": 11,
-   "dentist": 29
+   "dentist": 30
   },
   "Missouri": {
    "dental-assistant": 46,
-   "dental-hygienist": 21,
-   "dentist": 35
+   "dental-hygienist": 22,
+   "dentist": 36
   },
   "Montana": {
    "dental-assistant": 5
   },
   "Nebraska": {
    "dental-assistant": 11,
-   "dental-hygienist": 5,
+   "dental-hygienist": 7,
    "dentist": 8
   },
   "Nevada": {
    "dental-assistant": 25,
-   "dental-hygienist": 9,
-   "dentist": 11
+   "dental-hygienist": 10,
+   "dentist": 12
   },
   "New Hampshire": {
    "dental-assistant": 15,
@@ -145,46 +146,46 @@
    "dentist": 7
   },
   "New Jersey": {
-   "dental-assistant": 47,
-   "dental-hygienist": 23,
-   "dentist": 24
+   "dental-assistant": 46,
+   "dental-hygienist": 24,
+   "dentist": 25
   },
   "New Mexico": {
    "dental-assistant": 30,
    "dental-hygienist": 10,
-   "dentist": 21
+   "dentist": 22
   },
   "New York": {
-   "dental-assistant": 92,
-   "dental-hygienist": 74,
-   "dentist": 67
+   "dental-assistant": 104,
+   "dental-hygienist": 82,
+   "dentist": 68
   },
   "North Carolina": {
    "dental-assistant": 58,
-   "dental-hygienist": 39,
-   "dentist": 45
+   "dental-hygienist": 40,
+   "dentist": 48
   },
   "North Dakota": {
    "dental-assistant": 5,
    "dentist": 8
   },
   "Ohio": {
-   "dental-assistant": 69,
+   "dental-assistant": 68,
    "dental-hygienist": 39,
-   "dentist": 50
+   "dentist": 54
   },
   "Oklahoma": {
-   "dental-assistant": 22,
-   "dental-hygienist": 9,
-   "dentist": 16
+   "dental-assistant": 21,
+   "dental-hygienist": 10,
+   "dentist": 21
   },
   "Oregon": {
    "dental-assistant": 35,
    "dental-hygienist": 20,
-   "dentist": 17
+   "dentist": 19
   },
   "Pennsylvania": {
-   "dental-assistant": 91,
+   "dental-assistant": 88,
    "dental-hygienist": 48,
    "dentist": 49
   },
@@ -194,52 +195,52 @@
    "dentist": 8
   },
   "South Carolina": {
-   "dental-assistant": 48,
-   "dental-hygienist": 41,
-   "dentist": 32
+   "dental-assistant": 49,
+   "dental-hygienist": 40,
+   "dentist": 37
   },
   "South Dakota": {
-   "dental-assistant": 7,
+   "dental-assistant": 8,
    "dentist": 5
   },
   "Tennessee": {
-   "dental-assistant": 44,
+   "dental-assistant": 43,
    "dental-hygienist": 19,
-   "dentist": 20
+   "dentist": 34
   },
   "Texas": {
    "dental-assistant": 115,
-   "dental-hygienist": 40,
-   "dentist": 83
+   "dental-hygienist": 41,
+   "dentist": 96
   },
   "Utah": {
-   "dental-assistant": 28,
+   "dental-assistant": 30,
    "dental-hygienist": 10,
    "dentist": 16
   },
   "Vermont": {
-   "dental-assistant": 12,
+   "dental-assistant": 11,
    "dental-hygienist": 9,
-   "dentist": 10
+   "dentist": 11
   },
   "Virginia": {
-   "dental-assistant": 44,
+   "dental-assistant": 43,
    "dental-hygienist": 45,
-   "dentist": 35
+   "dentist": 38
   },
   "Washington": {
    "dental-assistant": 62,
    "dental-hygienist": 27,
-   "dentist": 30
+   "dentist": 31
   },
   "West Virginia": {
-   "dental-assistant": 9,
+   "dental-assistant": 10,
    "dentist": 8
   },
   "Wisconsin": {
    "dental-assistant": 36,
    "dental-hygienist": 31,
-   "dentist": 31
+   "dentist": 33
   }
  },
  "jobs": [
@@ -273,47 +274,6 @@
    ],
    "posted_on": "2026-10-20",
    "url": "https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Orthodontic Assistant",
-   "employer": "Smile Doctors",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Montgomery, AL",
-   "states": [
-    "AL",
-    "CT",
-    "FL",
-    "GA",
-    "IL",
-    "MD",
-    "NC",
-    "TX"
-   ],
-   "posted_on": "2026-12-30",
-   "url": "https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant",
-   "employer": "Lone Peak Dental Group",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Midfield, AL",
-   "states": [
-    "AL",
-    "GA",
-    "ID",
-    "MD",
-    "NE",
-    "NV",
-    "SC",
-    "VA",
-    "WA"
-   ],
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant",
@@ -366,7 +326,7 @@
     "WV"
    ],
    "pay": "$15–$43/hr",
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
@@ -399,7 +359,6 @@
     "NH",
     "NY",
     "OH",
-    "OR",
     "PA",
     "SC",
     "SD",
@@ -411,7 +370,7 @@
     "WV"
    ],
    "pay": "$13–$25/hr",
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
@@ -424,25 +383,64 @@
    "states": [
     "AL",
     "CA",
-    "CT",
-    "FL",
     "GA",
-    "IN",
-    "KY",
     "LA",
     "ND",
     "NM",
-    "OH",
     "OR",
-    "PA",
-    "SC",
     "TN",
-    "VA",
     "WV"
    ],
    "pay": "$16–$40/hr",
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/aspen-dental/dental-assistant-expanded-functions?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant",
+   "employer": "Guardian Dentistry Partners",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Opelika, Foley and 1 more, AL",
+   "states": [
+    "AL",
+    "CT",
+    "DC",
+    "FL",
+    "MD",
+    "MI",
+    "NC",
+    "NH",
+    "NJ",
+    "NY",
+    "PA",
+    "TX",
+    "VA",
+    "VT"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant",
+   "employer": "Lone Peak Dental Group",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Midfield, AL",
+   "states": [
+    "AL",
+    "GA",
+    "ID",
+    "MD",
+    "NE",
+    "NV",
+    "SC",
+    "VA",
+    "WA"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant",
@@ -528,7 +526,6 @@
     "AR",
     "AZ",
     "CO",
-    "FL",
     "GA",
     "IN",
     "KY",
@@ -536,7 +533,6 @@
     "MD",
     "MI",
     "MO",
-    "MS",
     "NC",
     "NH",
     "NJ",
@@ -563,6 +559,24 @@
    ],
    "posted_on": "2026-11-26",
    "url": "https://carejobs.now/jobs/hh-health-system/cln-oral-surgery-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Orthodontic Assistant",
+   "employer": "Smile Doctors",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Montgomery, AL",
+   "states": [
+    "AL",
+    "CT",
+    "GA",
+    "IL",
+    "MD",
+    "NC"
+   ],
+   "posted_on": "2026-11-25",
+   "url": "https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant (Part Time)",
@@ -603,28 +617,6 @@
    ],
    "posted_on": "2026-11-04",
    "url": "https://carejobs.now/jobs/singing-river-dental-partners/lead-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant",
-   "employer": "Guardian Dentistry Partners",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Opelika, Foley and 1 more, AL",
-   "states": [
-    "AL",
-    "CT",
-    "DC",
-    "MD",
-    "MI",
-    "NC",
-    "NH",
-    "NJ",
-    "VA",
-    "VT"
-   ],
-   "posted_on": "2026-10-19",
-   "url": "https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant",
@@ -773,7 +765,6 @@
    "states": [
     "AK"
    ],
-   "pay": "$25.00 - $31.88/hour",
    "posted_on": "2026-11-23",
    "url": "https://carejobs.now/jobs/searhc/dental-assistant-sign-on-bonus-juneau-ak?utm_source=github&utm_medium=dental-jobs-list"
   },
@@ -805,7 +796,7 @@
    "url": "https://carejobs.now/jobs/searhc/dental-assistant-intermittent-sitka-ak?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant 12292026",
+   "title": "Dental Assistant 12302026",
    "employer": "btyDENTAL (Anchorage, AK)",
    "kinds": [
     "dental-assistant"
@@ -816,7 +807,7 @@
    ],
    "pay": "$18-$30/hr",
    "posted_on": "2026-09-08",
-   "url": "https://carejobs.now/jobs/btydental-anchorage-ak/dental-assistant-12292026?utm_source=github&utm_medium=dental-jobs-list"
+   "url": "https://carejobs.now/jobs/btydental-anchorage-ak/dental-assistant-12302026?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant",
@@ -864,17 +855,26 @@
    "where": "Phoenix, AZ",
    "states": [
     "AZ",
+    "CT",
+    "FL",
     "IA",
+    "IN",
+    "KY",
     "MA",
     "MD",
     "ME",
     "NC",
     "NH",
     "NJ",
-    "NY"
+    "NY",
+    "OH",
+    "PA",
+    "SC",
+    "TX",
+    "VA"
    ],
    "pay": "$18–$38/hr",
-   "posted_on": "2026-12-28",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
@@ -1366,6 +1366,19 @@
    "url": "https://carejobs.now/jobs/az-cosmetic-and-family-dentistry/full-time-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Registered Dental Assistant - Leap Kids Dental",
+   "employer": "Rock Dental Brands",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Fort Smith and Pine Bluff, AR",
+   "states": [
+    "AR"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/rock-dental-brands/registered-dental-assistant-leap-kids-dental?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Assistant - Leap Kids Dental",
    "employer": "Rock Dental Brands",
    "kinds": [
@@ -1377,19 +1390,6 @@
    ],
    "posted_on": "2026-12-16",
    "url": "https://carejobs.now/jobs/rock-dental-brands/dental-assistant-leap-kids-dental?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Registered Dental Assistant - Leap Kids Dental",
-   "employer": "Rock Dental Brands",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Pine Bluff, AR",
-   "states": [
-    "AR"
-   ],
-   "posted_on": "2026-12-09",
-   "url": "https://carejobs.now/jobs/rock-dental-brands/registered-dental-assistant-leap-kids-dental?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant - Impact Oral Surgery",
@@ -1416,7 +1416,7 @@
     "MO",
     "TN"
    ],
-   "posted_on": "2026-12-30",
+   "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/rock-dental-brands/orthodontic-assistant-westrock-orthodontics?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
@@ -1566,6 +1566,98 @@
   },
   {
    "title": "Dental Assistant",
+   "employer": "Amergis Healthcare Staffing",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Lodi and Sunnyvale, CA",
+   "states": [
+    "CA",
+    "CT",
+    "OR",
+    "WA"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/amergis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant",
+   "employer": "Hero Practice Services",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Van Nuys, CA",
+   "states": [
+    "CA",
+    "CO",
+    "DC",
+    "KS",
+    "MD",
+    "NM",
+    "OK"
+   ],
+   "pay": "$15–$28/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant",
+   "employer": "Omni Family Health",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Wasco, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$22.5-$26.44/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/omni-family-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant, Float",
+   "employer": "Family Health Centers of San Diego",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "San Diego, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$26.00 - $30.12/hour",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/family-health-centers-of-san-diego/dental-assistant-float?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant",
+   "employer": "West Coast Dental",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Riverside, Hemet and 6 more, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$19–$24/hr",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/west-coast-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "RDA-Ortho Traveling",
+   "employer": "West Coast Dental",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Menifee, Ontario and 2 more, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$24-$28/hr",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/west-coast-dental/rda-ortho-traveling?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant",
    "employer": "Specialty1 Partners",
    "kinds": [
     "dental-assistant"
@@ -1617,20 +1709,6 @@
    "pay": "$22.00 – $25.00 per hour",
    "posted_on": "2026-12-28",
    "url": "https://carejobs.now/jobs/bluetree-practice-services/registered-dental-assistant-or-dental-assistant-w-certifications?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant",
-   "employer": "West Coast Dental",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Buena Park, Long Beach and 5 more, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$19–$24/hr",
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/west-coast-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Part-Time Traveling Dental Assistant (Spanish and English Speaking) - Inland Empire, CA",
@@ -1732,26 +1810,6 @@
    "url": "https://carejobs.now/jobs/sga-dental-partners/dental-assistant-east-sac-dental?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant",
-   "employer": "Hero Practice Services",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Van Nuys, CA",
-   "states": [
-    "CA",
-    "CO",
-    "DC",
-    "KS",
-    "MD",
-    "NM",
-    "OK"
-   ],
-   "pay": "$15–$28/hr",
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Dental Back Office - Dental Assistant",
    "employer": "Unicare Community Health Center",
    "kinds": [
@@ -1849,19 +1907,6 @@
    "url": "https://carejobs.now/jobs/aligned-dental-partners/dental-assistant-el-dorado-hills-ca?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Pedo RDA",
-   "employer": "West Coast Dental",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Santa Fe Springs and Ontario, CA",
-   "states": [
-    "CA"
-   ],
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/west-coast-dental/pedo-rda?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Dental Back Office - Registered Dental Assistant",
    "employer": "Unicare Community Health Center",
    "kinds": [
@@ -1952,7 +1997,7 @@
    "kinds": [
     "dental-assistant"
    ],
-   "where": "Bakersfield, Fresno and 3 more, CA",
+   "where": "Bakersfield, Shafter and 1 more, CA",
    "states": [
     "CA"
    ],
@@ -1975,48 +2020,6 @@
    "pay": "$17.50–$31/hr",
    "posted_on": "2026-12-14",
    "url": "https://carejobs.now/jobs/hero-practice-services/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant - RDAEF2 - East Sac Dental",
-   "employer": "SGA Dental Partners",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Sacramento, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$36 - 39 / hr",
-   "posted_on": "2026-12-14",
-   "url": "https://carejobs.now/jobs/sga-dental-partners/dental-assistant-rdaef2-east-sac-dental?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant - Registered Dental Assistant - DA - RDA",
-   "employer": "Vista Community Clinic",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Oceanside and Vista, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$23.74 - $27.32/hour",
-   "posted_on": "2026-12-12",
-   "url": "https://carejobs.now/jobs/vista-community-clinic/dental-assistant-registered-dental-assistant-da-rda?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant III-Smith River",
-   "employer": "United Indian Health Services",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Smith River, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$26.7-$35.2/hr",
-   "posted_on": "2026-12-11",
-   "url": "https://carejobs.now/jobs/united-indian-health-services/dental-assistant-iii-smith-river?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant Lead",
@@ -2117,7 +2120,8 @@
    ],
    "where": "Westminster, CO",
    "states": [
-    "CO"
+    "CO",
+    "OR"
    ],
    "pay": "$18–$28/hr",
    "posted_on": "2026-12-17",
@@ -2414,18 +2418,37 @@
    "url": "https://carejobs.now/jobs/comfort-dental-aurora/expanded-duty-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Traveling Oral Surgery Dental Assistant",
+   "title": "Dental Assistant",
    "employer": "42 North Dental",
    "kinds": [
     "dental-assistant"
    ],
-   "where": "Newington, CT",
+   "where": "Torrington, East Hartford and 4 more, CT",
+   "states": [
+    "CT",
+    "MA",
+    "ME",
+    "NH",
+    "NJ",
+    "PA"
+   ],
+   "pay": "$20–$35/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/42-north-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Travel Dental Assistant",
+   "employer": "Talent4Health",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Danbury, CT",
    "states": [
     "CT"
    ],
-   "pay": "$33 - $37/hour",
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/42-north-dental/traveling-oral-surgery-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+   "pay": "$1,773 - $1,866/week",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/talent4health/travel-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant",
@@ -2445,8 +2468,22 @@
     "VA"
    ],
    "pay": "$19–$32/hr",
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Traveling Oral Surgery Dental Assistant",
+   "employer": "42 North Dental",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Newington, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$33 - $37/hour",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/42-north-dental/traveling-oral-surgery-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Surgical Dental Assistant",
@@ -2464,25 +2501,6 @@
    "pay": "$18–$36/hr",
    "posted_on": "2026-12-22",
    "url": "https://carejobs.now/jobs/max-surgical-specialty-management/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant",
-   "employer": "42 North Dental",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Torrington, East Hartford and 4 more, CT",
-   "states": [
-    "CT",
-    "MA",
-    "ME",
-    "NH",
-    "NJ",
-    "PA"
-   ],
-   "pay": "$20–$35/hr",
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/42-north-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant",
@@ -2602,6 +2620,20 @@
    "url": "https://carejobs.now/jobs/northwell-health/dental-assistant-flexstaff-contract?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Assistant - Contract Position! - Danbury, CT",
+   "employer": "Phaxis",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Danbury, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$33 to $36 per hour",
+   "posted_on": "2026-12-01",
+   "url": "https://carejobs.now/jobs/phaxis/dental-assistant-contract-position-danbury-ct?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Assistant",
    "employer": "Archway Dental Partners",
    "kinds": [
@@ -2624,7 +2656,6 @@
    "where": "Bloomfield, CT",
    "states": [
     "CT",
-    "MA",
     "NH"
    ],
    "pay": "$20–$34/hr",
@@ -2919,6 +2950,20 @@
   },
   {
    "title": "Dental Assistant",
+   "employer": "Family Health Centers of Southwest Florida",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Port Charlotte and Fort Myers, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$20–$21/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/family-health-centers-of-southwest-florida/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant",
    "employer": "Great Expressions Dental Centers",
    "kinds": [
     "dental-assistant"
@@ -2933,8 +2978,47 @@
     "NY",
     "OH"
    ],
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Periodontics Dental Assistant",
+   "employer": "Great Expressions Dental Centers",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Melbourne, Wesley Chapel and 1 more, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/great-expressions-dental-centers/periodontics-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant (DA) - Merritt Island, FL",
+   "employer": "Affiliated Dental Support",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Merritt Island, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/affiliated-dental-support/dental-assistant-da-merritt-island-fl?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant - Deltona, FL",
+   "employer": "Affiliated Dental Support",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Deltona, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/affiliated-dental-support/dental-assistant-deltona-fl?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "General Practice Dental Assistant",
@@ -2966,19 +3050,6 @@
    "url": "https://carejobs.now/jobs/orthosynetics/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Periodontics Dental Assistant",
-   "employer": "Great Expressions Dental Centers",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Wesley Chapel, Jacksonville and 1 more, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/great-expressions-dental-centers/periodontics-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Dental Assistant-Hudson",
    "employer": "Coast Dental",
    "kinds": [
@@ -2990,20 +3061,6 @@
    ],
    "posted_on": "2026-12-24",
    "url": "https://carejobs.now/jobs/coast-dental/dental-assistant-hudson?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant",
-   "employer": "Family Health Centers of Southwest Florida",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Fort Myers and Port Charlotte, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$20–$21/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/family-health-centers-of-southwest-florida/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant",
@@ -3264,19 +3321,6 @@
    "url": "https://carejobs.now/jobs/borinquen-health-care-center/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant - Dale D. Batten DMD, PA.",
-   "employer": "SGA Dental Partners",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "DeLand, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-10",
-   "url": "https://carejobs.now/jobs/sga-dental-partners/dental-assistant-dale-d-batten-dmd-pa?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Dental Assistant- Oral Surgery",
    "employer": "Smile Brands",
    "kinds": [
@@ -3289,6 +3333,19 @@
    "pay": "$25–$27/hr",
    "posted_on": "2026-12-08",
    "url": "https://carejobs.now/jobs/smile-brands/dental-assistant-oral-surgery?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant - Fayetteville ( Mon-Thursday)",
+   "employer": "Coast Dental",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Fayetteville, GA",
+   "states": [
+    "GA"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/coast-dental/dental-assistant-fayetteville-mon-thursday?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant - Marietta Trade ( Tuesday - Thursday)",
@@ -3309,7 +3366,7 @@
    "kinds": [
     "dental-assistant"
    ],
-   "where": "Atlanta, Conyers and 1 more, GA",
+   "where": "Atlanta and Kennesaw, GA",
    "states": [
     "GA"
    ],
@@ -3471,19 +3528,6 @@
    "url": "https://carejobs.now/jobs/docs-health/aafes-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant - Sprayberry( Monday through Thursday)",
-   "employer": "Coast Dental",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Marietta, GA",
-   "states": [
-    "GA"
-   ],
-   "posted_on": "2026-12-01",
-   "url": "https://carejobs.now/jobs/coast-dental/dental-assistant-sprayberry-monday-through-thursday?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Dental Assistant Full Time - Atlanta, GA",
    "employer": "A Smile 4 U",
    "kinds": [
@@ -3593,6 +3637,19 @@
   },
   {
    "title": "Dental Assistant",
+   "employer": "Family Health Services",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Twin Falls and Shoshone, ID",
+   "states": [
+    "ID"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/family-health-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant",
    "employer": "Willamette Dental Group",
    "kinds": [
     "dental-assistant"
@@ -3619,19 +3676,6 @@
    ],
    "posted_on": "2026-12-18",
    "url": "https://carejobs.now/jobs/specialty-dental-brands/orthodontic-assistant-at-treasure-valley-orthodontics?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant",
-   "employer": "Family Health Services",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Shoshone, ID",
-   "states": [
-    "ID"
-   ],
-   "posted_on": "2026-12-15",
-   "url": "https://carejobs.now/jobs/family-health-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant",
@@ -3746,6 +3790,26 @@
    "url": "https://carejobs.now/jobs/aspen-dental/part-time-dental-assistant-oral-surgery?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Assistant",
+   "employer": "Elite Dental Partners",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Johnsburg and Mahomet, IL",
+   "states": [
+    "IL",
+    "IN",
+    "MI",
+    "NJ",
+    "OH",
+    "PA",
+    "WI"
+   ],
+   "pay": "$19–$26/hr",
+   "posted_on": "2026-12-24",
+   "url": "https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Expanded Functions Dental Assistant (EFDA)",
    "employer": "Elite Dental Partners",
    "kinds": [
@@ -3761,6 +3825,37 @@
    "pay": "$25–$34/hr",
    "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/elite-dental-partners/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant",
+   "employer": "Familia Dental & Vivid Smiles",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Champaign and Addison, IL",
+   "states": [
+    "IL",
+    "IN",
+    "NM",
+    "TX",
+    "WI"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/familia-dental-and-vivid-smiles/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "General Dental Assistant",
+   "employer": "United Dental Partners",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Aurora, Naperville and 1 more, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$19–$23/hr",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/united-dental-partners/general-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant (DA)",
@@ -3789,26 +3884,6 @@
    "pay": "$16-$17/hr",
    "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/dental-dreams/dental-assistant-waukegan?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant",
-   "employer": "Elite Dental Partners",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Johnsburg and Mahomet, IL",
-   "states": [
-    "IL",
-    "IN",
-    "MI",
-    "NJ",
-    "OH",
-    "PA",
-    "WI"
-   ],
-   "pay": "$19–$26/hr",
-   "posted_on": "2026-12-24",
-   "url": "https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Traveling Dental Assistant – Multi-Specialty Healthcare | Midwest & East Coast",
@@ -3850,20 +3925,6 @@
    "pay": "$19.00-$28.50 Hourly",
    "posted_on": "2026-12-22",
    "url": "https://carejobs.now/jobs/lurie-childrens/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "General Dental Assistant",
-   "employer": "United Dental Partners",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Naperville and Berwyn, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$19–$23/hr",
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/united-dental-partners/general-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant - Surgical",
@@ -3961,20 +4022,6 @@
    ],
    "posted_on": "2026-12-10",
    "url": "https://carejobs.now/jobs/cherry-tree-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Oral Surgery Dental Assistant",
-   "employer": "United Dental Partners",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Melrose Park, Aurora and 1 more, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$20–$27/hr",
-   "posted_on": "2026-12-02",
-   "url": "https://carejobs.now/jobs/united-dental-partners/oral-surgery-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Chairside Dental Assistant",
@@ -4090,20 +4137,18 @@
    "url": "https://carejobs.now/jobs/quincy-medical-group/oral-surgery-dental-assistant-part-time?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant",
-   "employer": "Familia Dental & Vivid Smiles",
+   "title": "Oral Surgery Dental Assistant",
+   "employer": "United Dental Partners",
    "kinds": [
     "dental-assistant"
    ],
-   "where": "Addison and Peoria, IL",
+   "where": "Aurora and Elgin, IL",
    "states": [
-    "IL",
-    "IN",
-    "NM",
-    "WI"
+    "IL"
    ],
+   "pay": "$20-$26/hr",
    "posted_on": "2026-11-11",
-   "url": "https://carejobs.now/jobs/familia-dental-and-vivid-smiles/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+   "url": "https://carejobs.now/jobs/united-dental-partners/oral-surgery-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant-Orthodontic",
@@ -4327,6 +4372,20 @@
    "pay": "$26 Per Hour",
    "posted_on": "2026-12-04",
    "url": "https://carejobs.now/jobs/comprehensive-mobile-care/dental-assistant-fort-wayne-in?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "EFDA/Dental Assistant - Same Day Dental",
+   "employer": "Community Dental Partners",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Castleton and Indianapolis, IN",
+   "states": [
+    "IN"
+   ],
+   "pay": "$23-$27/hr",
+   "posted_on": "2026-11-19",
+   "url": "https://carejobs.now/jobs/community-dental-partners/efda-dental-assistant-same-day-dental?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Expanded Function Dental Assistant | $1000 Sign-On Bonus | Dr. J Pediatric Dentistry | Fishers, IN",
@@ -4687,6 +4746,7 @@
     "NC",
     "NV",
     "SC",
+    "TN",
     "VA",
     "WI"
    ],
@@ -4827,7 +4887,7 @@
    "states": [
     "LA"
    ],
-   "posted_on": "2026-11-11",
+   "posted_on": "2026-11-12",
    "url": "https://carejobs.now/jobs/swla-center-for-health-services/dental-assistant-edda?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
@@ -5221,17 +5281,18 @@
    "url": "https://carejobs.now/jobs/laurel-dental-office/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant",
-   "employer": "Excel Dental",
+   "title": "Oral Surgery Dental Assistant",
+   "employer": "42 North Dental",
    "kinds": [
     "dental-assistant"
    ],
-   "where": "Haverhill, Everett and 2 more, MA",
+   "where": "Quincy, MA",
    "states": [
     "MA"
    ],
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/excel-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+   "pay": "$20 - $30/hour",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/42-north-dental/oral-surgery-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Lead Dental Assistant",
@@ -5246,6 +5307,19 @@
    "pay": "$35-38/HR",
    "posted_on": "2026-12-21",
    "url": "https://carejobs.now/jobs/dental365/lead-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant",
+   "employer": "Excel Dental",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Billerica, Lowell and 2 more, MA",
+   "states": [
+    "MA"
+   ],
+   "posted_on": "2026-12-17",
+   "url": "https://carejobs.now/jobs/excel-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Licensed Dental Assistant (Brockton)",
@@ -5301,20 +5375,6 @@
    "pay": "$24.34-$36.52/hr",
    "posted_on": "2026-12-02",
    "url": "https://carejobs.now/jobs/harbor-health-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant (Grafton)",
-   "employer": "Dental Dreams",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Worcester, MA",
-   "states": [
-    "MA"
-   ],
-   "pay": "$23-$27/hr",
-   "posted_on": "2026-11-30",
-   "url": "https://carejobs.now/jobs/dental-dreams/dental-assistant-grafton?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant",
@@ -5374,18 +5434,32 @@
    "url": "https://carejobs.now/jobs/neighborhealth-east-boston/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant - TRAVELING / Coverage (Full time!)",
+   "title": "Dental Assistant - Orthodontic",
    "employer": "Perfect Dental Management",
    "kinds": [
     "dental-assistant"
    ],
-   "where": "Hyde Park, MA",
+   "where": "Norwood, MA",
    "states": [
     "MA"
    ],
-   "pay": "$28-$32/hr",
+   "pay": "$26-$34/hr",
    "posted_on": "2026-10-20",
-   "url": "https://carejobs.now/jobs/perfect-dental-management/dental-assistant-traveling-coverage-full-time?utm_source=github&utm_medium=dental-jobs-list"
+   "url": "https://carejobs.now/jobs/perfect-dental-management/dental-assistant-orthodontic?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant - Pediatric Dental Practice",
+   "employer": "Perfect Dental Management",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Norwood, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$22-$30/hr",
+   "posted_on": "2026-10-20",
+   "url": "https://carejobs.now/jobs/perfect-dental-management/dental-assistant-pediatric-dental-practice?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Pediatric Dental Assistant",
@@ -5393,7 +5467,7 @@
    "kinds": [
     "dental-assistant"
    ],
-   "where": "Roslindale, Quicy and 1 more, MA",
+   "where": "Malden, Roslindale and 1 more, MA",
    "states": [
     "MA"
    ],
@@ -5429,20 +5503,6 @@
    "url": "https://carejobs.now/jobs/healthfirst-family-care-center/paid-training-opportunity-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant – Multi-Specialty Team",
-   "employer": "Perfect Dental Management",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Mansfield, MA",
-   "states": [
-    "MA"
-   ],
-   "pay": "$24-$29/hr",
-   "posted_on": "2026-10-15",
-   "url": "https://carejobs.now/jobs/perfect-dental-management/dental-assistant-multi-specialty-team?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Dental Assistant - Per Diem",
    "employer": "Mass General Brigham",
    "kinds": [
@@ -5455,6 +5515,20 @@
    "pay": "$18.58 - $26.58/Hourly",
    "posted_on": "2026-10-07",
    "url": "https://carejobs.now/jobs/mass-general-brigham/dental-assistant-per-diem?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant (New Bedford)",
+   "employer": "Dental Dreams",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "New Bedford, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$21-$26/hr",
+   "posted_on": "2026-09-30",
+   "url": "https://carejobs.now/jobs/dental-dreams/dental-assistant-new-bedford?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Research Dental Assistant",
@@ -5525,6 +5599,48 @@
    "pay": "$20.19-$23.55/hr",
    "posted_on": "2025-05-21",
    "url": "https://carejobs.now/jobs/family-health-center-of-worcester/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant (Battle Creek)",
+   "employer": "Dental Dreams",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Battle Creek, MI",
+   "states": [
+    "MI"
+   ],
+   "pay": "$15-$21/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/dental-dreams/dental-assistant-battle-creek?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant (Ypsilanti)",
+   "employer": "Dental Dreams",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Ypsilanti, MI",
+   "states": [
+    "MI"
+   ],
+   "pay": "$15-$20/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/dental-dreams/dental-assistant-ypsilanti?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant - (Eastpointe)",
+   "employer": "Dental Dreams",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Detroit, MI",
+   "states": [
+    "MI"
+   ],
+   "pay": "$15-$20/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/dental-dreams/dental-assistant-eastpointe?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant",
@@ -5653,20 +5769,6 @@
    "url": "https://carejobs.now/jobs/wave-dental-professionals/dental-assistant-periodontics?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant (Muskegon)",
-   "employer": "Dental Dreams",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Muskegon, MI",
-   "states": [
-    "MI"
-   ],
-   "pay": "$15-$18/hr",
-   "posted_on": "2026-12-04",
-   "url": "https://carejobs.now/jobs/dental-dreams/dental-assistant-muskegon?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Periodontics/Endo Dental Assistant",
    "employer": "Great Expressions Dental Centers",
    "kinds": [
@@ -5706,34 +5808,6 @@
    "pay": "$17.00 per hr",
    "posted_on": "2026-11-25",
    "url": "https://carejobs.now/jobs/family-health-care/dental-assistant-i?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant - (Lansing)",
-   "employer": "Dental Dreams",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Lansing, MI",
-   "states": [
-    "MI"
-   ],
-   "pay": "$16-$21/hr",
-   "posted_on": "2026-11-12",
-   "url": "https://carejobs.now/jobs/dental-dreams/dental-assistant-lansing?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant (Saginaw)",
-   "employer": "Dental Dreams",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Saginaw, MI",
-   "states": [
-    "MI"
-   ],
-   "pay": "$15-$19/hr",
-   "posted_on": "2026-11-10",
-   "url": "https://carejobs.now/jobs/dental-dreams/dental-assistant-saginaw?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Surgical Dental Assistant - Daydreams Procedure Center",
@@ -6115,8 +6189,7 @@
    "states": [
     "MO",
     "MS",
-    "NC",
-    "OH"
+    "NC"
    ],
    "pay": "$13–$25/hr",
    "posted_on": "2026-12-29",
@@ -6560,6 +6633,20 @@
    "url": "https://carejobs.now/jobs/image-specialty-partners/orthodontic-assistant-north-platte-ne?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Assistant",
+   "employer": "Bluetree Practice Services",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Fallon and Fernley, NV",
+   "states": [
+    "NV"
+   ],
+   "pay": "$15–$20/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/bluetree-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Assistant - Las Vegas, NV",
    "employer": "Primecare Benefits",
    "kinds": [
@@ -6580,9 +6667,9 @@
    ],
    "where": "Henderson, NV",
    "states": [
-    "NV",
-    "WA"
+    "NV"
    ],
+   "pay": "$19/hour",
    "posted_on": "2026-12-18",
    "url": "https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-i-ft?utm_source=github&utm_medium=dental-jobs-list"
   },
@@ -6613,20 +6700,6 @@
    "pay": "$15.00 to $20.00 hr",
    "posted_on": "2026-12-09",
    "url": "https://carejobs.now/jobs/choice-healthcare-services/dental-assistant-ortho-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant",
-   "employer": "Bluetree Practice Services",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Sparks and Fernley, NV",
-   "states": [
-    "NV"
-   ],
-   "pay": "$16–$20/hr",
-   "posted_on": "2026-12-07",
-   "url": "https://carejobs.now/jobs/bluetree-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Lead Dental Assistant",
@@ -6793,6 +6866,20 @@
    "url": "https://carejobs.now/jobs/nhoms/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Registered Dental Assistant (RDA)",
+   "employer": "Dental365",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Tinton Falls and Somerset, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$28–$36/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/dental365/registered-dental-assistant-rda?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Part Time Traveling Orthodontics Dental Assistant",
    "employer": "Great Expressions Dental Centers",
    "kinds": [
@@ -6804,20 +6891,6 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/great-expressions-dental-centers/part-time-traveling-orthodontics-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Registered Dental Assistant (RDA)",
-   "employer": "Dental365",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Somerset and Tinton Falls, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$28–$36/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/dental365/registered-dental-assistant-rda?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Registered Dental Assistant",
@@ -6888,20 +6961,6 @@
    "pay": "$31-$33/hr",
    "posted_on": "2026-12-03",
    "url": "https://carejobs.now/jobs/chord-specialty-dental-partners/pediatric-registered-dental-assistant-dentistry-for-children?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant",
-   "employer": "Henry J Austin Health Center",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Trenton, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$44,100 - $60,800/year",
-   "posted_on": "2026-12-03",
-   "url": "https://carejobs.now/jobs/henry-j-austin-health-center/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant",
@@ -7041,6 +7100,19 @@
    "url": "https://carejobs.now/jobs/specialty-dental-brands/orthodontic-assistant-at-caggiano-orthodontics?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Registered Dental Assistant",
+   "employer": "Smile Brands",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "White House Station, NJ",
+   "states": [
+    "NJ"
+   ],
+   "posted_on": "2026-05-09",
+   "url": "https://carejobs.now/jobs/smile-brands/registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Assistant II",
    "employer": "Presbyterian Medical Services",
    "kinds": [
@@ -7150,6 +7222,20 @@
    "url": "https://carejobs.now/jobs/dental-dreams/dental-assistant-atrisco?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Assistant (12-05)",
+   "employer": "La Clinica de Familia",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Chaparral, NM",
+   "states": [
+    "NM"
+   ],
+   "pay": "$22/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/la-clinica-de-familia/dental-assistant-12-05?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Non-Certified Dental Assistant - Peñasco, NM",
    "employer": "El Centro Family Health",
    "kinds": [
@@ -7200,20 +7286,6 @@
    ],
    "posted_on": "2026-10-19",
    "url": "https://carejobs.now/jobs/choice-healthcare-services/dental-assistant-sign-on-bonus-3-000?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant (12-05)",
-   "employer": "La Clinica de Familia",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Chaparral, NM",
-   "states": [
-    "NM"
-   ],
-   "pay": "$22/hr",
-   "posted_on": "2026-10-06",
-   "url": "https://carejobs.now/jobs/la-clinica-de-familia/dental-assistant-12-05?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Expanded Functions Dental Auxiliary (EFDA)",
@@ -7280,6 +7352,20 @@
    ],
    "posted_on": "2026-01-20",
    "url": "https://carejobs.now/jobs/el-centro-family-health/certified-dental-assistant-penasco-nm?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant",
+   "employer": "Anthony L. Jordan Health",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Rochester, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$21.55-$22.76/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/anthony-l-jordan-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant (Part-Time)",
@@ -7437,19 +7523,6 @@
    "url": "https://carejobs.now/jobs/the-smilist/dental-assistant-endodontics?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Orthodontics Dental Assistant",
-   "employer": "Great Expressions Dental Centers",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Bay Shore, NY",
-   "states": [
-    "NY"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/great-expressions-dental-centers/orthodontics-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Dental Assistant - M-F 8a-4p - Float position",
    "employer": "NYU Langone Health",
    "kinds": [
@@ -7576,32 +7649,31 @@
    "url": "https://carejobs.now/jobs/the-smilist/dental-assistant-orthodontics?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant | Rochester",
-   "employer": "Affordable Dentures & Implants",
+   "title": "Orthodontics Dental Assistant",
+   "employer": "Great Expressions Dental Centers",
    "kinds": [
     "dental-assistant"
    ],
-   "where": "Rochester, NY",
+   "where": "Bay Shore, NY",
    "states": [
     "NY"
    ],
-   "pay": "$18-$24/hr",
-   "posted_on": "2026-12-08",
-   "url": "https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant-rochester?utm_source=github&utm_medium=dental-jobs-list"
+   "posted_on": "2026-12-11",
+   "url": "https://carejobs.now/jobs/great-expressions-dental-centers/orthodontics-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Certified Dental Assistant- Brooklyn, NY- Full-Time- Temp Position",
-   "employer": "Northwell Health",
+   "title": "Dental Assistant II",
+   "employer": "Riccobene Associates Family Dentistry",
    "kinds": [
     "dental-assistant"
    ],
-   "where": "Lake Success, NY",
+   "where": "Concord, High Point and 2 more, NC",
    "states": [
-    "NY"
+    "NC",
+    "SC"
    ],
-   "pay": "$28-$32/hr",
-   "posted_on": "2026-12-07",
-   "url": "https://carejobs.now/jobs/northwell-health/certified-dental-assistant-brooklyn-ny-full-time-temp-position?utm_source=github&utm_medium=dental-jobs-list"
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/riccobene-associates-family-dentistry/dental-assistant-ii?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Ortho Dental Assistant",
@@ -7684,19 +7756,6 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://carejobs.now/jobs/southeast-dental-partners/endodontic-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Orthodontic Dental Assistant",
-   "employer": "Riccobene Associates Family Dentistry",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Clayton, NC",
-   "states": [
-    "NC"
-   ],
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/riccobene-associates-family-dentistry/orthodontic-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant",
@@ -7984,6 +8043,19 @@
    "url": "https://carejobs.now/jobs/community-health-care-fargo-nd/registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Assistant, Full Time, First Shift",
+   "employer": "UC Health (Cincinnati)",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Cincinnati, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/uc-health-cincinnati/dental-assistant-full-time-first-shift?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Expanded Function Dental Assistant (EFDA)",
    "employer": "Dental365",
    "kinds": [
@@ -8062,20 +8134,6 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://carejobs.now/jobs/university-otolaryngologists/dental-assistant-oral-pathology?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Expanded Functions Dental Assistant",
-   "employer": "Kids Dental Brands",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Hamilton, OH",
-   "states": [
-    "OH"
-   ],
-   "pay": "$32-38 per hour",
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/kids-dental-brands/expanded-functions-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant - Westerville, OH",
@@ -8212,6 +8270,19 @@
    "pay": "$33-35/hour",
    "posted_on": "2026-12-02",
    "url": "https://carejobs.now/jobs/smile-programs/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant - St. Elizabeth Youngstown Medical Office Building",
+   "employer": "Mercy Health (Ohio and Kentucky)",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Youngstown, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-11-30",
+   "url": "https://carejobs.now/jobs/mercy-health-ohio-kentucky/dental-assistant-st-elizabeth-youngstown-medical-office-building?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Spring Dental Memorial - Dental Assistant",
@@ -8689,20 +8760,6 @@
    "url": "https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dental-assistant-pittsburgh-pa?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant (York)",
-   "employer": "Dental Dreams",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "York, PA",
-   "states": [
-    "PA"
-   ],
-   "pay": "$18-$25/hr",
-   "posted_on": "2026-12-15",
-   "url": "https://carejobs.now/jobs/dental-dreams/dental-assistant-york?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Orthodontic Assistant - Division of Plastic Surgery",
    "employer": "Children's Hospital of Philadelphia",
    "kinds": [
@@ -8787,18 +8844,18 @@
    "url": "https://carejobs.now/jobs/smile-brands/dental-assistant-with-efda?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Expanded Functions Dental Assistant",
+   "title": "Expanded Function Dental Assistant",
    "employer": "Verber Dental Group",
    "kinds": [
     "dental-assistant"
    ],
-   "where": "Lemoyne, PA",
+   "where": "Lemoyne and Camp Hill, PA",
    "states": [
     "PA"
    ],
-   "pay": "$25-$30.5/hr",
+   "pay": "$25–$31.50/hr",
    "posted_on": "2026-12-09",
-   "url": "https://carejobs.now/jobs/verber-dental-group/expanded-functions-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
+   "url": "https://carejobs.now/jobs/verber-dental-group/expanded-function-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Orthodontic Assistant | Spark Orthodontics",
@@ -8897,6 +8954,19 @@
    "url": "https://carejobs.now/jobs/specialty-dental-brands/orthodontic-assistant-at-rhode-island-children-s-dentistry-orthodontics?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Assistant Full-Time",
+   "employer": "Lone Peak Dental Group",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Spartanburg and Myrtle Beach, SC",
+   "states": [
+    "SC"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-full-time?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Oral Surgery Assistant II",
    "employer": "Flagship Specialty Partners",
    "kinds": [
@@ -8910,6 +8980,34 @@
    "url": "https://carejobs.now/jobs/flagship-specialty-partners/oral-surgery-assistant-ii?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Travel Dental Assistant - Charleston, SC",
+   "employer": "ProCare USA",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Charleston, SC",
+   "states": [
+    "SC"
+   ],
+   "pay": "$1232.8/wk",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/procare-usa/travel-dental-assistant-charleston-sc?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Travel Allied: Dental Assistant - Charleston, SC",
+   "employer": "Wellspring One",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Charleston, SC",
+   "states": [
+    "SC"
+   ],
+   "pay": "$1,218–$1,392/wk",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/wellspring-one/travel-allied-dental-assistant-charleston-sc?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Assistant/Business Associate - Greenville, SC",
    "employer": "Family Dental Health",
    "kinds": [
@@ -8921,19 +9019,6 @@
    ],
    "posted_on": "2026-12-28",
    "url": "https://carejobs.now/jobs/family-dental-health/dental-assistant-business-associate-greenville-sc?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant - Full-Time",
-   "employer": "Lone Peak Dental Group",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Myrtle Beach, SC",
-   "states": [
-    "SC"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-full-time?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "UNIV - Dental Assistant III, Pre-Doctoral Clinics - College of Dental Medicine",
@@ -8974,33 +9059,6 @@
    "pay": "$16–$25/hr",
    "posted_on": "2026-12-15",
    "url": "https://carejobs.now/jobs/union-dental-group/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant II",
-   "employer": "Riccobene Associates Family Dentistry",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Myrtle Beach, SC",
-   "states": [
-    "SC"
-   ],
-   "posted_on": "2026-12-14",
-   "url": "https://carejobs.now/jobs/riccobene-associates-family-dentistry/dental-assistant-ii?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant - (Columbia, SC)",
-   "employer": "Dental Dreams",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Columbia, SC",
-   "states": [
-    "SC"
-   ],
-   "pay": "$16-$18/hr",
-   "posted_on": "2026-12-10",
-   "url": "https://carejobs.now/jobs/dental-dreams/dental-assistant-columbia-sc?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Bilingual Dental Assistant (Spanish-English) DANB Certified - iGrin Pediatric Dentistry - Boiling Springs, SC",
@@ -9089,7 +9147,7 @@
    "kinds": [
     "dental-assistant"
    ],
-   "where": "South Carolina",
+   "where": "Florence, SC",
    "states": [
     "SC"
    ],
@@ -9162,6 +9220,20 @@
    "url": "https://carejobs.now/jobs/riccobene-associates-family-dentistry/dental-assistant-ii-pipeline-for-future-opportunities?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Registered Dental Assistant at Children's Dental Center",
+   "employer": "Specialty Dental Brands",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Sioux Falls, SD",
+   "states": [
+    "SD"
+   ],
+   "pay": "$20.00 - $29.00 per hour",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/specialty-dental-brands/registered-dental-assistant-at-children-s-dental-center?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Orthodontic Assistant at Meyer and Dana Orthodontics",
    "employer": "Specialty Dental Brands",
    "kinds": [
@@ -9200,20 +9272,6 @@
    ],
    "posted_on": "2026-09-18",
    "url": "https://carejobs.now/jobs/specialty-dental-brands/orthodontic-assistant-at-meyer-dana-orthodontics?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Orthodontic Assistant at Parkway Orthodontics",
-   "employer": "Specialty Dental Brands",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Sioux Falls, SD",
-   "states": [
-    "SD"
-   ],
-   "pay": "$20.00 - $29.00 per hour",
-   "posted_on": "2026-09-08",
-   "url": "https://carejobs.now/jobs/specialty-dental-brands/orthodontic-assistant-at-parkway-orthodontics?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant - Dr. Edward Perdue Pediatric Dentistry",
@@ -9419,19 +9477,6 @@
    "url": "https://carejobs.now/jobs/smile-brands/dental-assistant-ortho?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant - North River Periodontics & Implants - Hixson",
-   "employer": "SGA Dental Partners",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Hixson, TN",
-   "states": [
-    "TN"
-   ],
-   "posted_on": "2026-10-30",
-   "url": "https://carejobs.now/jobs/sga-dental-partners/dental-assistant-north-river-periodontics-implants-hixson?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Registered Dental Assistant (RDA)",
    "employer": "Mindy Thompson, DDS",
    "kinds": [
@@ -9524,33 +9569,6 @@
    "pay": "$20 - $22/hour",
    "posted_on": "2026-09-08",
    "url": "https://carejobs.now/jobs/specialty-dental-brands/registered-dental-assistant-at-just-4-kids-teeth?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Lead Registered Dental Assistant",
-   "employer": "Community Dental Partners",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Grand Prairie, Duncanville and 6 more, TX",
-   "states": [
-    "TX"
-   ],
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/community-dental-partners/lead-registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Entry Level Dental Assistant",
-   "employer": "Aspen Dental",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Richardson, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$18–$25/hr",
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/aspen-dental/entry-level-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant - Bee Cave",
@@ -9745,6 +9763,19 @@
    "url": "https://carejobs.now/jobs/peak-dental-services/dental-hygiene-assistant-rda?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Orthodontic Assistant at Fairbanks Orthodontics",
+   "employer": "Specialty Dental Brands",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Lehi, UT",
+   "states": [
+    "UT"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/specialty-dental-brands/orthodontic-assistant-at-fairbanks-orthodontics?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Orthodontic Assistant at Broadbent Orthodontics",
    "employer": "Specialty Dental Brands",
    "kinds": [
@@ -9827,20 +9858,6 @@
    "url": "https://carejobs.now/jobs/wee-care-pediatrics/dental-assistant-full-time?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant at Smart Pediatric Dentistry",
-   "employer": "Specialty Dental Brands",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Provo, Pleasent Grove and 1 more, UT",
-   "states": [
-    "UT"
-   ],
-   "pay": "$15–$22/hr",
-   "posted_on": "2026-12-11",
-   "url": "https://carejobs.now/jobs/specialty-dental-brands/dental-assistant-at-smart-pediatric-dentistry?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Dental Assistant - Part Time",
    "employer": "Wee Care Pediatrics",
    "kinds": [
@@ -9853,6 +9870,19 @@
    "pay": "$18-$22/hr",
    "posted_on": "2026-12-10",
    "url": "https://carejobs.now/jobs/wee-care-pediatrics/dental-assistant-part-time?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant - Hill AFB, UT",
+   "employer": "NURSES Etc Staffing",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Hill AFB, UT",
+   "states": [
+    "UT"
+   ],
+   "posted_on": "2026-12-01",
+   "url": "https://carejobs.now/jobs/nurses-etc-staffing/dental-assistant-hill-afb-ut?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant - Comfort Dental of Clinton",
@@ -9980,20 +10010,6 @@
    "url": "https://carejobs.now/jobs/max-surgical-specialty-management/surgical-dental-assistant-sign-on-bonus-2-500?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant - w/x-ray endorsement PT",
-   "employer": "UVM Health",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "South Burlington, VT",
-   "states": [
-    "VT"
-   ],
-   "pay": "$22.93 - $33.44/hour",
-   "posted_on": "2026-08-04",
-   "url": "https://carejobs.now/jobs/uvm-health/dental-assistant-w-x-ray-endorsement-pt?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Part-time Dental Assistant - Endodontist",
    "employer": "Aspen Dental",
    "kinds": [
@@ -10075,20 +10091,6 @@
    "pay": "$18-$25/hr",
    "posted_on": "2026-12-15",
    "url": "https://carejobs.now/jobs/virginia-family-dentistry/orthodontic-assistant-brandermill-midlothian?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Part Time Dental Assistant | Fridays | Burkeville, VA",
-   "employer": "Comprehensive Mobile Care",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Burkeville, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$27+ per hour",
-   "posted_on": "2026-11-16",
-   "url": "https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dental-assistant-fridays-burkeville-va?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant - Bright Smiles Dental",
@@ -10186,6 +10188,34 @@
    "pay": "$28/hr",
    "posted_on": "2025-08-19",
    "url": "https://carejobs.now/jobs/comprehensive-mobile-care/dental-assistant-virginia-28-hr?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant - Yakima, WA",
+   "employer": "Yakima Neighborhood Health Services",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Yakima, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$23-$25/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/yakima-neighborhood-health-services/dental-assistant-yakima-wa?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Registered Dental Assistant - Dr. Richard Weigand, DDS - Spokane",
+   "employer": "Mosaic Dental Collective",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Spokane, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$21-$25.34 hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/mosaic-dental-collective/registered-dental-assistant-dr-richard-weigand-dds-spokane?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Orthodontic Assistant at Roos Orthodontics",
@@ -10310,6 +10340,19 @@
    "url": "https://carejobs.now/jobs/wellpath/dental-assistant-prn?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Assistant - Registered/Certified",
+   "employer": "Lone Peak Dental Group",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Tacoma, WA",
+   "states": [
+    "WA"
+   ],
+   "posted_on": "2026-12-12",
+   "url": "https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-registered-certified?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Assistant",
    "employer": "Unity Care NW",
    "kinds": [
@@ -10351,20 +10394,6 @@
    "url": "https://carejobs.now/jobs/sea-mar-community-health-centers/dental-assistant-i?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistant - Yakima, WA",
-   "employer": "Yakima Neighborhood Health Services",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Yakima, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$23-$25/hr",
-   "posted_on": "2026-11-17",
-   "url": "https://carejobs.now/jobs/yakima-neighborhood-health-services/dental-assistant-yakima-wa?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "$30+/hr Full Time Dental Assistant | $500 Sign On Bonus",
    "employer": "Comprehensive Mobile Care",
    "kinds": [
@@ -10404,20 +10433,6 @@
    "pay": "$22–$28/hr",
    "posted_on": "2026-10-21",
    "url": "https://carejobs.now/jobs/smile-brands/dental-assistant-new-grads-welcome?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Registered Dental Assistant (Temporary)- Ottosen & Nygard Endo - Wenatchee",
-   "employer": "Mosaic Dental Collective",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Wenatchee, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$20.60-$30.97 hr",
-   "posted_on": "2026-10-19",
-   "url": "https://carejobs.now/jobs/mosaic-dental-collective/registered-dental-assistant-temporary-ottosen-nygard-endo-wenatchee?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant 1",
@@ -10517,19 +10532,6 @@
    "url": "https://carejobs.now/jobs/btydental/experienced-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Assistants needed for PRN, periodic weekend events serving our military service members!",
-   "employer": "DOCS Health",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Tacoma, WA",
-   "states": [
-    "WA"
-   ],
-   "posted_on": "2026-02-17",
-   "url": "https://carejobs.now/jobs/docs-health/dental-assistants-needed-for-prn-periodic-weekend-events-serving-our-military-service?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Dental Assistant",
    "employer": "WVU Medicine",
    "kinds": [
@@ -10554,6 +10556,32 @@
    ],
    "posted_on": "2026-12-02",
    "url": "https://carejobs.now/jobs/marshall-health/dental-assistant-marshall-dentistry?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant - Welch, WV",
+   "employer": "NURSES Etc Staffing",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Welch, WV",
+   "states": [
+    "WV"
+   ],
+   "posted_on": "2026-11-30",
+   "url": "https://carejobs.now/jobs/nurses-etc-staffing/dental-assistant-welch-wv?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Assistant - Milwaukee, WI",
+   "employer": "Progressive Community Health Centers",
+   "kinds": [
+    "dental-assistant"
+   ],
+   "where": "Milwaukee, WI",
+   "states": [
+    "WI"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/progressive-community-health-centers/dental-assistant-milwaukee-wi?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant - Burlington",
@@ -10637,20 +10665,6 @@
    "pay": "$20-$26/hr",
    "posted_on": "2026-12-11",
    "url": "https://carejobs.now/jobs/orthodontic-experts/orthodontic-assistant-madison?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Assistant",
-   "employer": "Mercy Dental Group",
-   "kinds": [
-    "dental-assistant"
-   ],
-   "where": "Madison, WI",
-   "states": [
-    "WI"
-   ],
-   "pay": "$20-$26/hr",
-   "posted_on": "2026-12-01",
-   "url": "https://carejobs.now/jobs/mercy-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Assistant Perio - Fitchburg, WI",
@@ -10848,8 +10862,21 @@
     "VT",
     "WI"
    ],
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist - Alabaster Smiles",
+   "employer": "Rock Dental Brands",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Alabaster, AL",
+   "states": [
+    "AL"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/rock-dental-brands/dental-hygienist-alabaster-smiles?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist",
@@ -10857,7 +10884,7 @@
    "kinds": [
     "dental-hygienist"
    ],
-   "where": "Birmingham and Montgomery, AL",
+   "where": "Montgomery, AL",
    "states": [
     "AL",
     "NC",
@@ -10917,23 +10944,6 @@
    "url": "https://carejobs.now/jobs/aligned-dental-partners/registered-dental-hygienist-alabaster-al?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Hygienist - $5,000 Sign On",
-   "employer": "Guardian Dentistry Partners",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Opelika, AL",
-   "states": [
-    "AL",
-    "FL",
-    "PA",
-    "VA"
-   ],
-   "pay": "$33–$65/hr",
-   "posted_on": "2026-12-11",
-   "url": "https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-5-000-sign-on?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Part-Time Hygienist - Alabaster Smiles",
    "employer": "Rock Dental Brands",
    "kinds": [
@@ -10960,6 +10970,23 @@
    ],
    "posted_on": "2026-11-17",
    "url": "https://carejobs.now/jobs/advantage-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist - $5,000 Sign On",
+   "employer": "Guardian Dentistry Partners",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Opelika, AL",
+   "states": [
+    "AL",
+    "FL",
+    "PA",
+    "VA"
+   ],
+   "pay": "$33–$65/hr",
+   "posted_on": "2026-11-06",
+   "url": "https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-5-000-sign-on?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist - $5000 Sign On",
@@ -10989,18 +11016,69 @@
    "url": "https://carejobs.now/jobs/singing-river-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Hygienist - Phoenix, AZ",
-   "employer": "American Dental Companies",
+   "title": "DENTAL HYGIENIST - Juneau, AK",
+   "employer": "SEARHC",
    "kinds": [
     "dental-hygienist"
    ],
-   "where": "Phoenix, AZ",
+   "where": "Juneau, AK",
    "states": [
-    "AZ"
+    "AK"
    ],
-   "pay": "$52-$55/hr",
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/american-dental-companies/dental-hygienist-phoenix-az?utm_source=github&utm_medium=dental-jobs-list"
+   "posted_on": "2026-12-18",
+   "url": "https://carejobs.now/jobs/searhc/dental-hygienist-juneau-ak?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist (Pediatric) - Juneau, AK",
+   "employer": "SEARHC",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Juneau, AK",
+   "states": [
+    "AK"
+   ],
+   "posted_on": "2026-11-27",
+   "url": "https://carejobs.now/jobs/searhc/dental-hygienist-pediatric-juneau-ak?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Part-Time Registered Dental Hygienist",
+   "employer": "Interior Community Health Center",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Fairbanks, AK",
+   "states": [
+    "AK"
+   ],
+   "posted_on": "2026-11-11",
+   "url": "https://carejobs.now/jobs/interior-community-health-center/part-time-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist",
+   "employer": "Kenaitze Indian Tribe",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Kenai, AK",
+   "states": [
+    "AK"
+   ],
+   "posted_on": "2026-05-19",
+   "url": "https://carejobs.now/jobs/kenaitze-indian-tribe/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist - Sitka, AK",
+   "employer": "AB Staffing Solutions",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Sitka, AK",
+   "states": [
+    "AK"
+   ],
+   "posted_on": "2026-02-23",
+   "url": "https://carejobs.now/jobs/ab-staffing-solutions/dental-hygienist-sitka-ak?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "FT Registered Dental Hygienist (RDH) - Tucson, AZ",
@@ -11219,6 +11297,20 @@
    "url": "https://carejobs.now/jobs/commonspirit-health/dental-hygienist-registered-critical-care?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Hygienist - Phoenix, AZ",
+   "employer": "American Dental Companies",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Phoenix, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$52-$55/hr",
+   "posted_on": "2026-09-25",
+   "url": "https://carejobs.now/jobs/american-dental-companies/dental-hygienist-phoenix-az?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Hygienist - General Application - All Locations!",
    "employer": "SGA Dental Partners",
    "kinds": [
@@ -11244,20 +11336,6 @@
    "pay": "$28 - 75 / hr",
    "posted_on": "2026-09-08",
    "url": "https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-general-application-all-locations?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Hygienist - Part Time - Gilbert, AZ",
-   "employer": "American Dental Companies",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Gilbert, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$45-$55/hr",
-   "posted_on": "2026-09-04",
-   "url": "https://carejobs.now/jobs/american-dental-companies/dental-hygienist-part-time-gilbert-az?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Registered Dental Hygienist - Southwest - Adult Dental",
@@ -11464,17 +11542,31 @@
    "url": "https://carejobs.now/jobs/boston-mountain-rural-health-center/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Hygienist - South Lake Tahoe, CA",
+   "employer": "American Dental Companies",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "South Lake Tahoe, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$65-$70/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/american-dental-companies/dental-hygienist-south-lake-tahoe-ca?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "RDH - Hygienist",
    "employer": "West Coast Dental",
    "kinds": [
     "dental-hygienist"
    ],
-   "where": "Los Angeles, Hawthorne and 8 more, CA",
+   "where": "Los Angeles, Pomona and 7 more, CA",
    "states": [
     "CA"
    ],
    "pay": "$50–$85/hr",
-   "posted_on": "2026-12-28",
+   "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/west-coast-dental/rdh-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
@@ -11731,7 +11823,7 @@
    "states": [
     "CA"
    ],
-   "pay": "$60-$64/hr",
+   "pay": "$62-$67/hr",
    "posted_on": "2026-10-27",
    "url": "https://carejobs.now/jobs/mosaic-dental-collective/dental-hygienist-citrus-heights-dental?utm_source=github&utm_medium=dental-jobs-list"
   },
@@ -11889,20 +11981,6 @@
    "url": "https://carejobs.now/jobs/american-dental-companies/dental-hygienist-sacramento-ca?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Hygienist - Santa Rosa Dentistry & Implant Center - Santa Rosa, CA",
-   "employer": "American Dental Companies",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Santa Rosa, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$65-$70/hr",
-   "posted_on": "2026-07-10",
-   "url": "https://carejobs.now/jobs/american-dental-companies/dental-hygienist-santa-rosa-dentistry-implant-center-santa-rosa-ca?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Industrial Hygienist",
    "employer": "Valor Healthcare",
    "kinds": [
@@ -11943,6 +12021,20 @@
    "pay": "$86,000–$99,100/yr",
    "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/salud-family-health/dental-hygienist-with-benefits?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist - Sterling, CO",
+   "employer": "WSI Healthcare Personnel",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Sterling, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$40-$82/hr",
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/wsi-healthcare-personnel/dental-hygienist-sterling-co?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist, Medical-Dental Integration and Patient Services- Eastside Dental Clinic",
@@ -12117,24 +12209,6 @@
   },
   {
    "title": "Dental Hygienist",
-   "employer": "42 North Dental",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "East Hartford, Ansonia and 8 more, CT",
-   "states": [
-    "CT",
-    "MA",
-    "ME",
-    "NH",
-    "NY",
-    "PA"
-   ],
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/42-north-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Hygienist",
    "employer": "Dental365",
    "kinds": [
     "dental-hygienist"
@@ -12150,8 +12224,26 @@
     "RI"
    ],
    "pay": "$40–$65/hr",
-   "posted_on": "2026-12-28",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/dental365/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist",
+   "employer": "42 North Dental",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "East Hartford, Ansonia and 7 more, CT",
+   "states": [
+    "CT",
+    "MA",
+    "ME",
+    "NH",
+    "NY",
+    "PA"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/42-north-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist (RDH)",
@@ -12258,11 +12350,12 @@
    "kinds": [
     "dental-hygienist"
    ],
-   "where": "West Hartford, Fairfield and 4 more, CT",
+   "where": "Danbury, West Hartford and 4 more, CT",
    "states": [
     "CT",
     "MA"
    ],
+   "pay": "$45–$56/hr",
    "posted_on": "2026-10-20",
    "url": "https://carejobs.now/jobs/archway-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
@@ -12307,6 +12400,21 @@
    "pay": "$35–$58/hr",
    "posted_on": "2023-08-17",
    "url": "https://carejobs.now/jobs/affinity-dental-management/dental-hygienist-temporary?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist",
+   "employer": "Amergis Healthcare Staffing",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Dover and Newark, DE",
+   "states": [
+    "DE",
+    "NE",
+    "WA"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/amergis/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Periodontal Registered Dental Hygienist",
@@ -12373,6 +12481,59 @@
    ],
    "posted_on": "2026-07-17",
    "url": "https://carejobs.now/jobs/nemours/registered-dental-hygienist-kingswood-bonus-eligible?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist - Polk City, FL",
+   "employer": "American Dental Companies",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Polk City, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$36-$45/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/american-dental-companies/dental-hygienist-polk-city-fl?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Hygienist - FL Hyde Park Full Time",
+   "employer": "Coast Dental",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Tampa, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/coast-dental/hygienist-fl-hyde-park-full-time?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Hygienist - FL Inverness 2 to 3 days",
+   "employer": "Coast Dental",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Inverness, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/coast-dental/hygienist-fl-inverness-2-to-3-days?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Hygienist - FL Ocala Full Time",
+   "employer": "Coast Dental",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Ocala, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/coast-dental/hygienist-fl-ocala-full-time?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Hygienist",
@@ -12447,45 +12608,6 @@
    ],
    "posted_on": "2026-12-22",
    "url": "https://carejobs.now/jobs/family-health-centers-of-southwest-florida/dental-hygienist-clinical?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Hygienist - FL Ocala Full Time",
-   "employer": "Coast Dental",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Ocala, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/coast-dental/hygienist-fl-ocala-full-time?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Hygienist - FL Hyde Park Full Time",
-   "employer": "Coast Dental",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Tampa, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/coast-dental/hygienist-fl-hyde-park-full-time?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Hygienist - FL Inverness 2 to 3 days",
-   "employer": "Coast Dental",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Inverness, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/coast-dental/hygienist-fl-inverness-2-to-3-days?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist - Part Time - Ressler Dental",
@@ -12746,19 +12868,6 @@
    "url": "https://carejobs.now/jobs/keys-dental-specialists/hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Hygienist - Dental Partners Americus",
-   "employer": "SGA Dental Partners",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Americus, GA",
-   "states": [
-    "GA"
-   ],
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-dental-partners-americus?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Hygienist - GA Conyers Full Time",
    "employer": "Coast Dental",
    "kinds": [
@@ -12768,7 +12877,7 @@
    "states": [
     "GA"
    ],
-   "posted_on": "2026-12-21",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/coast-dental/hygienist-ga-conyers-full-time?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
@@ -12781,8 +12890,34 @@
    "states": [
     "GA"
    ],
-   "posted_on": "2026-12-18",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/coast-dental/hygienist-ga-east-cobb-full-time?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Hygienist - GA Marietta Trade (Monday to Thursday)",
+   "employer": "Coast Dental",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Marietta, GA",
+   "states": [
+    "GA"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/coast-dental/hygienist-ga-marietta-trade-monday-to-thursday?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist - Dental Partners Americus",
+   "employer": "SGA Dental Partners",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Americus, GA",
+   "states": [
+    "GA"
+   ],
+   "posted_on": "2026-12-22",
+   "url": "https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-dental-partners-americus?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist",
@@ -12942,7 +13077,6 @@
    "states": [
     "GA"
    ],
-   "pay": "$40 - $45/hour",
    "posted_on": "2026-10-20",
    "url": "https://carejobs.now/jobs/specialty-dental-brands/registered-dental-hygienist-at-suwanee-pediatric-dentistry?utm_source=github&utm_medium=dental-jobs-list"
   },
@@ -13038,7 +13172,7 @@
     "WA"
    ],
    "pay": "$45–$75/hr",
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/willamette-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
@@ -13085,19 +13219,6 @@
    "url": "https://carejobs.now/jobs/accelerate-dental/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Hygienist",
-   "employer": "Lone Peak Dental Group",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Boise, ID",
-   "states": [
-    "ID"
-   ],
-   "posted_on": "2026-11-05",
-   "url": "https://carejobs.now/jobs/lone-peak-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Dental Hygienist |Flexible PRN Opportunity| Coeur d'Alene, ID",
    "employer": "Heritage Health",
    "kinds": [
@@ -13139,20 +13260,6 @@
   },
   {
    "title": "Dental Hygienist",
-   "employer": "Aspen Dental",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Bloomingdale, IL",
-   "states": [
-    "IL",
-    "MI"
-   ],
-   "posted_on": "2026-12-24",
-   "url": "https://carejobs.now/jobs/aspen-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Hygienist",
    "employer": "Elite Dental Partners",
    "kinds": [
     "dental-hygienist"
@@ -13169,8 +13276,22 @@
     "WI"
    ],
    "pay": "$38–$61/hr",
-   "posted_on": "2026-12-22",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist",
+   "employer": "Aspen Dental",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Bloomingdale, IL",
+   "states": [
+    "IL",
+    "MI"
+   ],
+   "posted_on": "2026-12-24",
+   "url": "https://carejobs.now/jobs/aspen-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Registered Dental Hygienist",
@@ -13509,6 +13630,20 @@
    "url": "https://carejobs.now/jobs/ladd-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Hygienist Sign On Bonus",
+   "employer": "Iowa Primary Care Association",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Des Moines, Council Bluffs and 1 more, IA",
+   "states": [
+    "IA"
+   ],
+   "pay": "$57,440–$95,400/yr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/iowa-primary-care-association/dental-hygienist-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Hygienist - Dental Clinic - Full Time - 0.8FTE",
    "employer": "Broadlawns Medical Center",
    "kinds": [
@@ -13605,20 +13740,6 @@
    "url": "https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-fridays?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Hygienist Sign On Bonus",
-   "employer": "Iowa Primary Care Association",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Council Bluffs, Des Moines and 1 more, IA",
-   "states": [
-    "IA"
-   ],
-   "pay": "$57,440–$95,400/yr",
-   "posted_on": "2026-09-10",
-   "url": "https://carejobs.now/jobs/iowa-primary-care-association/dental-hygienist-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Dental Hygienist",
    "employer": "Iowa Primary Care Association",
    "kinds": [
@@ -13630,6 +13751,32 @@
    ],
    "posted_on": "2026-05-19",
    "url": "https://carejobs.now/jobs/iowa-primary-care-association/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist - Mason City, IA",
+   "employer": "AB Staffing Solutions",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Mason City, IA",
+   "states": [
+    "IA"
+   ],
+   "posted_on": "2026-05-14",
+   "url": "https://carejobs.now/jobs/ab-staffing-solutions/dental-hygienist-mason-city-ia?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist - Fort Dodge, IA",
+   "employer": "AB Staffing Solutions",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Fort Dodge, IA",
+   "states": [
+    "IA"
+   ],
+   "posted_on": "2026-03-05",
+   "url": "https://carejobs.now/jobs/ab-staffing-solutions/dental-hygienist-fort-dodge-ia?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist Independent Practice",
@@ -14324,6 +14471,19 @@
    "url": "https://carejobs.now/jobs/cambridge-health-alliance/dental-hygienist-per-diem-community-health?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Hygienist - Temp",
+   "employer": "Great Expressions Dental Centers",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Monroe and Westland, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/great-expressions-dental-centers/dental-hygienist-temp?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Registered Dental Hygienist (RDH)",
    "employer": "Seva Dental Team",
    "kinds": [
@@ -14350,19 +14510,6 @@
    ],
    "posted_on": "2026-12-18",
    "url": "https://carejobs.now/jobs/aligned-dental-partners/registered-dental-hygienist-ft-chesaning-mi?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Hygienist - Temp",
-   "employer": "Great Expressions Dental Centers",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Westland, MI",
-   "states": [
-    "MI"
-   ],
-   "posted_on": "2026-12-11",
-   "url": "https://carejobs.now/jobs/great-expressions-dental-centers/dental-hygienist-temp?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Registered Dental Hygienist Team Lead",
@@ -14470,20 +14617,6 @@
    ],
    "posted_on": "2026-10-16",
    "url": "https://carejobs.now/jobs/comprehensive-mobile-care/dental-hygienist-detroit-michigan-serving-seniors?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Pediatric Dental Hygienist",
-   "employer": "Smile Doctors",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Novi, MI",
-   "states": [
-    "MI",
-    "NJ"
-   ],
-   "posted_on": "2026-10-12",
-   "url": "https://carejobs.now/jobs/smile-doctors/pediatric-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist",
@@ -14804,6 +14937,19 @@
    "url": "https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-advanced-dental-clinic?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Registered Dental Hygienist - Kansas City, MO",
+   "employer": "Favorite Staffing",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Kansas City, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/favorite-staffing/registered-dental-hygienist-kansas-city-mo?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Hygienist (RDH) - $15,000 Sign On Bonus",
    "employer": "Aspen Dental",
    "kinds": [
@@ -14968,6 +15114,20 @@
    "url": "https://carejobs.now/jobs/central-ozarks-medical-center/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Hygienist 32 hours to 40 hours",
+   "employer": "Bluestem Health",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Lincoln, NE",
+   "states": [
+    "NE"
+   ],
+   "pay": "$42-$47/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/bluestem-health/dental-hygienist-32-hours-to-40-hours?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Willow Dental Millard - Registered Dental Hygienist",
    "employer": "Lumio Dental",
    "kinds": [
@@ -15090,6 +15250,20 @@
    "url": "https://carejobs.now/jobs/absolute-dental/dental-hygienist-northern-nevada?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Hygienist - Aland Family Dentistry",
+   "employer": "Bluetree Practice Services",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Reno, NV",
+   "states": [
+    "NV"
+   ],
+   "pay": "$40.00–$50.00 per hour",
+   "posted_on": "2026-02-04",
+   "url": "https://carejobs.now/jobs/bluetree-practice-services/dental-hygienist-aland-family-dentistry?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Hygienist",
    "employer": "Absolute Dental",
    "kinds": [
@@ -15114,6 +15288,32 @@
    ],
    "posted_on": "2026-10-13",
    "url": "https://carejobs.now/jobs/concord-hospital/dental-hygienist-lacona-dental-resources-4-day-work-week?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Hygienist- Per Diem",
+   "employer": "Community Health Care (Bridgeton, NJ)",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Vineland, NJ",
+   "states": [
+    "NJ"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/community-health-care-bridgeton-nj/hygienist-per-diem?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist - RDH (Full Time)",
+   "employer": "Community Health Care (Bridgeton, NJ)",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Wildwood, NJ",
+   "states": [
+    "NJ"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/community-health-care-bridgeton-nj/dental-hygienist-rdh-full-time?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist - $8,000 Sign On",
@@ -15304,6 +15504,20 @@
    "pay": "$40-$48/hr",
    "posted_on": "2026-11-19",
    "url": "https://carejobs.now/jobs/concierge-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist",
+   "employer": "OLV Human Services",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Lackawanna, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$44.00-$46.50 per hour",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/olv-human-services/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist",
@@ -15555,6 +15769,19 @@
    "url": "https://carejobs.now/jobs/dentserv-dental-services/dental-hygienist-rdh-long-term-care-facilities?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Hygienist - Deer Park, NY",
+   "employer": "Phaxis",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Deer Park, NY",
+   "states": [
+    "NY"
+   ],
+   "posted_on": "2026-11-10",
+   "url": "https://carejobs.now/jobs/phaxis/dental-hygienist-deer-park-ny?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Hygienist",
    "employer": "Cornerstone Family Healthcare",
    "kinds": [
@@ -15597,31 +15824,18 @@
    "url": "https://carejobs.now/jobs/the-valere-group/part-time-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Hygienist",
-   "employer": "LaSante Health Center",
+   "title": "Dental Hygienist - $10,000 signing bonus!",
+   "employer": "Triangle Family Dentistry",
    "kinds": [
     "dental-hygienist"
    ],
-   "where": "Brooklyn, NY",
+   "where": "Morrisville, NC",
    "states": [
-    "NY"
+    "NC"
    ],
-   "pay": "$40-$45/hr",
-   "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/lasante-health-center/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Registered Dental Hygienist (RDH)",
-   "employer": "Dentserv Dental Services",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "East Syracuse and Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/dentserv-dental-services/registered-dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list"
+   "pay": "$55-60/hour",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/triangle-family-dentistry/dental-hygienist-10-000-signing-bonus?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Registered Dental Hygienist",
@@ -15651,20 +15865,6 @@
    ],
    "posted_on": "2026-12-23",
    "url": "https://carejobs.now/jobs/southeast-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Hygienist - $10,000 signing bonus!",
-   "employer": "Triangle Family Dentistry",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Morrisville, NC",
-   "states": [
-    "NC"
-   ],
-   "pay": "$48-$55/hr",
-   "posted_on": "2026-12-11",
-   "url": "https://carejobs.now/jobs/triangle-family-dentistry/dental-hygienist-10-000-signing-bonus?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Assisted Hygienist",
@@ -15938,6 +16138,19 @@
    "pay": "$75/hour",
    "posted_on": "2025-03-02",
    "url": "https://carejobs.now/jobs/village-dental/dental-hygienist-leadership-based-hygiene-model-75-hour?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist",
+   "employer": "NC Dental",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Cary, NC",
+   "states": [
+    "NC"
+   ],
+   "posted_on": "2022-10-07",
+   "url": "https://carejobs.now/jobs/nc-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist (Part-Time)",
@@ -16266,7 +16479,7 @@
    "kinds": [
     "dental-hygienist"
    ],
-   "where": "Ardmore, Norman and 13 more, OK",
+   "where": "Ardmore, Watonga and 13 more, OK",
    "states": [
     "OK"
    ],
@@ -16285,6 +16498,19 @@
    ],
    "posted_on": "2026-11-10",
    "url": "https://carejobs.now/jobs/catalyst-dental-allies/registered-dental-hygienist-pt?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dental Hygienist - Stillwater, OK",
+   "employer": "AB Staffing Solutions",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Stillwater, OK",
+   "states": [
+    "OK"
+   ],
+   "posted_on": "2026-05-14",
+   "url": "https://carejobs.now/jobs/ab-staffing-solutions/dental-hygienist-stillwater-ok?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist",
@@ -16451,6 +16677,32 @@
    "url": "https://carejobs.now/jobs/virginia-garcia-memorial-health-center/dental-hygienist-on-call?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Hygienist - Allentown, PA",
+   "employer": "Neighborhood Health Centers of the Lehigh Valley",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Allentown, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/neighborhood-health-centers-of-the-lehigh-valley/dental-hygienist-allentown-pa?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Permanent Industrial Hygienist Occupational Health - Lyon Station, PA",
+   "employer": "GHR Healthcare",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Lyon Station, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-12-24",
+   "url": "https://carejobs.now/jobs/ghr-healthcare-llc/permanent-industrial-hygienist-occupational-health-lyon-station-pa?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Hygienist",
    "employer": "PrimeCare Medical",
    "kinds": [
@@ -16491,19 +16743,6 @@
    "pay": "$50-$54/hr",
    "posted_on": "2026-11-24",
    "url": "https://carejobs.now/jobs/chord-specialty-dental-partners/pediatric-dental-hygienist-10-000-bonus-pediatric-dental-associates?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Hygienist",
-   "employer": "Affordable Dentures & Implants",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Mechanicsburg, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-11-21",
-   "url": "https://carejobs.now/jobs/affordable-dentures-and-implants/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist",
@@ -16587,6 +16826,19 @@
    "url": "https://carejobs.now/jobs/smilebuilderz/temp-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Temp Pediatric Dental Hygienist",
+   "employer": "Smilebuilderz",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Lancaster, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-10-20",
+   "url": "https://carejobs.now/jobs/smilebuilderz/temp-pediatric-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Hygienist - Full Time - Star Community Health Allentown",
    "employer": "St. Luke's University Health Network",
    "kinds": [
@@ -16640,19 +16892,6 @@
    "url": "https://carejobs.now/jobs/allegheny-health-network/dental-hygienist-dental-medicine-agh-full-time?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Hygienist - Dental Medicine - AGH - Part Time",
-   "employer": "Allegheny Health Network",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Pittsburgh, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-10-02",
-   "url": "https://carejobs.now/jobs/allegheny-health-network/dental-hygienist-dental-medicine-agh-part-time?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Dental Hygienist - Bethlehem, PA",
    "employer": "Neighborhood Health Centers of the Lehigh Valley",
    "kinds": [
@@ -16692,19 +16931,6 @@
    "pay": "$25.83-$42.89/hr",
    "posted_on": "2026-09-24",
    "url": "https://carejobs.now/jobs/upmc/dental-hygienist-partnership?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Temp Pediatric Dental Hygienist",
-   "employer": "Smilebuilderz",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Lancaster, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-09-18",
-   "url": "https://carejobs.now/jobs/smilebuilderz/temp-pediatric-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "PRN Dental Hygienist at Rhode Island Children's Dentistry & Orthodontic",
@@ -17710,6 +17936,20 @@
    "url": "https://carejobs.now/jobs/virginia-family-dentistry/dental-hygienist-mechanicsville?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Hygienist - Yakima, WA",
+   "employer": "Yakima Neighborhood Health Services",
+   "kinds": [
+    "dental-hygienist"
+   ],
+   "where": "Yakima, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$48-$50/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/yakima-neighborhood-health-services/dental-hygienist-yakima-wa?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dental Hygienist - $1,000 Signing Bonus!",
    "employer": "Unity Care NW",
    "kinds": [
@@ -17738,7 +17978,7 @@
    "url": "https://carejobs.now/jobs/mosaic-dental-collective/dental-hygienist-leavenworth-dental?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dental Hygienist - Richard Weigand, DDS",
+   "title": "Dental Hygienist - Richard D. Weigand, DDS",
    "employer": "Mosaic Dental Collective",
    "kinds": [
     "dental-hygienist"
@@ -17747,22 +17987,9 @@
    "states": [
     "WA"
    ],
-   "pay": "$51.35-$61.62 /hr",
+   "pay": "$53-$61/hr",
    "posted_on": "2026-11-30",
-   "url": "https://carejobs.now/jobs/mosaic-dental-collective/dental-hygienist-richard-weigand-dds?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Hygienist - Yakima, WA",
-   "employer": "Yakima Neighborhood Health Services",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Yakima, WA",
-   "states": [
-    "WA"
-   ],
-   "posted_on": "2026-11-25",
-   "url": "https://carejobs.now/jobs/yakima-neighborhood-health-services/dental-hygienist-yakima-wa?utm_source=github&utm_medium=dental-jobs-list"
+   "url": "https://carejobs.now/jobs/mosaic-dental-collective/dental-hygienist-richard-d-weigand-dds?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist - Spektor Dental",
@@ -17847,20 +18074,6 @@
    "pay": "$96512-$141294/yr",
    "posted_on": "2026-08-13",
    "url": "https://carejobs.now/jobs/international-community-health-services/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dental Hygienist - Aberdeen, WA",
-   "employer": "American Dental Companies",
-   "kinds": [
-    "dental-hygienist"
-   ],
-   "where": "Aberdeen, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$50-$65/hr",
-   "posted_on": "2026-07-02",
-   "url": "https://carejobs.now/jobs/american-dental-companies/dental-hygienist-aberdeen-wa?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dental Hygienist - Lakewood, WA",
@@ -18226,7 +18439,7 @@
     "WI",
     "WV"
    ],
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
@@ -18273,7 +18486,7 @@
     "WI",
     "WV"
    ],
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
@@ -18424,6 +18637,45 @@
    ],
    "posted_on": "2026-12-14",
    "url": "https://carejobs.now/jobs/aligned-dental-partners/associate-general-dentist-pt-or-ft-alabaster-al?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - General - Foley, AL",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Foley, AL",
+   "states": [
+    "AL"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-foley-al?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - General - Madison, AL",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Madison, AL",
+   "states": [
+    "AL"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-madison-al?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - General - Woodland, AL",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Woodland, AL",
+   "states": [
+    "AL"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-woodland-al?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "CLN Clinic Assistant Oral Maxillofacial Surgeon - PRN - First Shift",
@@ -18807,7 +19059,7 @@
    "url": "https://carejobs.now/jobs/bristol-bay-area-health-corporation/staff-dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "General Dentist 12292026",
+   "title": "General Dentist 12302026",
    "employer": "btyDENTAL (Anchorage, AK)",
    "kinds": [
     "dentist"
@@ -18817,7 +19069,7 @@
     "AK"
    ],
    "posted_on": "2026-09-08",
-   "url": "https://carejobs.now/jobs/btydental-anchorage-ak/general-dentist-12292026?utm_source=github&utm_medium=dental-jobs-list"
+   "url": "https://carejobs.now/jobs/btydental-anchorage-ak/general-dentist-12302026?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "RHRP - Dentist",
@@ -18860,6 +19112,21 @@
    ],
    "posted_on": "2026-04-24",
    "url": "https://carejobs.now/jobs/docs-health/dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Surgical Assistant at Arizona Oral & Maxillofacial Surgeons",
+   "employer": "Specialty Dental Brands",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$19 - $23/hour",
+   "specialty": "Oral surgeon",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/specialty-dental-brands/surgical-assistant-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Part-Time Dentist | Outpatient Clinic Setting",
@@ -18926,21 +19193,6 @@
    "specialty": "Oral surgeon",
    "posted_on": "2026-12-28",
    "url": "https://carejobs.now/jobs/specialty-dental-brands/lead-surgical-assistant-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Surgical Assistant at Arizona Oral & Maxillofacial Surgeons",
-   "employer": "Specialty Dental Brands",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Tucson, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$19 - $23/hour",
-   "specialty": "Oral surgeon",
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/specialty-dental-brands/surgical-assistant-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Associate Dentist",
@@ -19272,6 +19524,19 @@
    "url": "https://carejobs.now/jobs/az-cosmetic-and-family-dentistry-glendale-az/dentist-assistant-dental-assistant?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - General - Van Buren, AR",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Van Buren, AR",
+   "states": [
+    "AR"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-van-buren-ar?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Locum General Dentist",
    "employer": "Smile Brands",
    "kinds": [
@@ -19444,6 +19709,49 @@
    "url": "https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Locum Physician - Dentist",
+   "employer": "Astrya Global",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Imperial, CA",
+   "states": [
+    "CA",
+    "WI"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/astrya-global/locum-physician-dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Orthodontist",
+   "employer": "West Coast Dental",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Torrance and Menifee, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$150,000–$400,000/yr",
+   "specialty": "Orthodontist",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/west-coast-dental/orthodontist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Associate Dentist",
+   "employer": "West Coast Dental",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Los Angeles, Pomona and 8 more, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$150,000–$400,000/yr",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/west-coast-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Part-Time Dentist (DDS/DMD) – Victorville, CA | High Desert | $900/Visit",
    "employer": "Comprehensive Mobile Care",
    "kinds": [
@@ -19462,27 +19770,13 @@
    "kinds": [
     "dentist"
    ],
-   "where": "Rialto, Riverside and 7 more, CA",
+   "where": "Rialto, Riverside and 1 more, CA",
    "states": [
     "CA"
    ],
    "pay": "$200000-$400000/yr",
    "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/west-coast-dental/general-dentist-focused-on-pediatrics?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Associate Dentist",
-   "employer": "West Coast Dental",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Hawthorne, Pico Rivera and 6 more, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$150,000–$400,000/yr",
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/west-coast-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Associate Dentist",
@@ -19497,21 +19791,6 @@
    ],
    "posted_on": "2026-12-23",
    "url": "https://carejobs.now/jobs/gold-coast-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Orthodontist",
-   "employer": "West Coast Dental",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Menifee, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$150000-$300000/yr",
-   "specialty": "Orthodontist",
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/west-coast-dental/orthodontist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Staff Dentist (Retention award $12,000)",
@@ -19658,19 +19937,6 @@
    ],
    "posted_on": "2026-12-15",
    "url": "https://carejobs.now/jobs/mosaic-dental-collective/associate-dentist-dr-ronny-rasi?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Associate Dentist",
-   "employer": "Dental Views",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Murrieta, Temecula and 2 more, CA",
-   "states": [
-    "CA"
-   ],
-   "posted_on": "2026-12-12",
-   "url": "https://carejobs.now/jobs/dental-views/associate-dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Oral Surgeon",
@@ -19900,6 +20166,19 @@
    "url": "https://carejobs.now/jobs/clinica-sierra-vista/staff-dentist-comprehensive-care-center?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Associate Dentist",
+   "employer": "Dental Views",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Riverside, Murrieta and 2 more, CA",
+   "states": [
+    "CA"
+   ],
+   "posted_on": "2026-11-11",
+   "url": "https://carejobs.now/jobs/dental-views/associate-dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dentist I (Temporary 0.4 FTE)",
    "employer": "La Clinica de La Raza",
    "kinds": [
@@ -19943,17 +20222,18 @@
   },
   {
    "title": "Dentist",
-   "employer": "Children's Dental FunZone",
+   "employer": "Amergis Healthcare Staffing",
    "kinds": [
     "dentist"
    ],
-   "where": "Corona, Moreno Valley and 3 more, CA",
+   "where": "Delta and Cañon City, CO",
    "states": [
-    "CA"
+    "CO",
+    "NY"
    ],
-   "pay": "$900 - $1,200/day",
-   "posted_on": "2026-11-05",
-   "url": "https://carejobs.now/jobs/childrens-dental-funzone/dentist?utm_source=github&utm_medium=dental-jobs-list"
+   "pay": "$70–$150/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/amergis/dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Orthodontist",
@@ -20089,6 +20369,45 @@
    "url": "https://carejobs.now/jobs/comprehensive-mobile-care/full-time-dentist-outpatient-clinical-setting-1000-per-visit?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - General - Falcon, CO",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Falcon, CO",
+   "states": [
+    "CO"
+   ],
+   "posted_on": "2026-11-10",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-falcon-co?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - General - Fountain, CO",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Fountain, CO",
+   "states": [
+    "CO"
+   ],
+   "posted_on": "2026-11-10",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-fountain-co?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - General - Windsor, CO",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Windsor, CO",
+   "states": [
+    "CO"
+   ],
+   "posted_on": "2026-11-10",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-windsor-co?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dentist",
    "employer": "River Valley Family Health Centers",
    "kinds": [
@@ -20199,6 +20518,20 @@
    "url": "https://carejobs.now/jobs/choice-healthcare-services/dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "General Dentist – (Multiple Denver Health Locations)",
+   "employer": "Denver Health",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Denver, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$170,700.00 - $213,900.00 / yr",
+   "posted_on": "2026-10-07",
+   "url": "https://carejobs.now/jobs/denver-health/general-dentist-multiple-denver-health-locations?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "PT Dentist - Fort Collins, CO",
    "employer": "CorrHealth",
    "kinds": [
@@ -20211,20 +20544,6 @@
    "pay": "$120-$125/hr",
    "posted_on": "2026-09-14",
    "url": "https://carejobs.now/jobs/corrhealth/pt-dentist-fort-collins-co?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "General Dentist – (Multiple Denver Health Locations)",
-   "employer": "Denver Health",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Denver, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$170,700.00 - $213,900.00 / yr",
-   "posted_on": "2026-09-02",
-   "url": "https://carejobs.now/jobs/denver-health/general-dentist-multiple-denver-health-locations?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "General Dentist",
@@ -20287,6 +20606,19 @@
    ],
    "posted_on": "2026-12-15",
    "url": "https://carejobs.now/jobs/42-north-dental/specialty-dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - General - East Lyme, CT",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "East Lyme, CT",
+   "states": [
+    "CT"
+   ],
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-east-lyme-ct?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dentist",
@@ -20498,7 +20830,7 @@
    ],
    "pay": "$300000-$500000/yr",
    "specialty": "Oral surgeon",
-   "posted_on": "2026-10-14",
+   "posted_on": "2026-10-20",
    "url": "https://carejobs.now/jobs/archway-dental-partners/oral-surgeon-traveling?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
@@ -20752,6 +21084,20 @@
    "url": "https://carejobs.now/jobs/dental-care-alliance/dentist-ft-myers?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - Orthodontist - Crestview, FL",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Crestview, FL",
+   "states": [
+    "FL"
+   ],
+   "specialty": "Orthodontist",
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-orthodontist-crestview-fl?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Oral Surgeon",
    "employer": "Sage Dental",
    "kinds": [
@@ -20765,19 +21111,6 @@
    "specialty": "Oral surgeon",
    "posted_on": "2026-12-11",
    "url": "https://carejobs.now/jobs/sage-dental/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "General Dentist Full Time - Merritt Island, FL",
-   "employer": "Affiliated Dental Support",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Merritt Island, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-10",
-   "url": "https://carejobs.now/jobs/affiliated-dental-support/general-dentist-full-time-merritt-island-fl?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Oral Surgeon-DDS/DMD",
@@ -20852,6 +21185,20 @@
    ],
    "posted_on": "2026-11-19",
    "url": "https://carejobs.now/jobs/wellpath/dentist-prn?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Pediatric - Orlando, FL",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Orlando, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$1,200 - $1,600/day",
+   "posted_on": "2026-11-17",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-pediatric-orlando-fl?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Oral Surgeon",
@@ -21034,19 +21381,6 @@
    "url": "https://carejobs.now/jobs/sga-dental-partners/part-time-dentist-jonesville-family-dentistry?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "General Dentist",
-   "employer": "Watts Dental Florida",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Lithia, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2025-12-09",
-   "url": "https://carejobs.now/jobs/watts-dental-florida/general-dentist?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "PRN - PART TIME Dentist - Savannah, GA",
    "employer": "J.C. Lewis Primary Healthcare Center",
    "kinds": [
@@ -21101,6 +21435,19 @@
    "pay": "$200000-$350000/yr",
    "posted_on": "2026-12-17",
    "url": "https://carejobs.now/jobs/great-expressions-dental-centers/lead-dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Gen/Ped - Acworth, GA",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Acworth, GA",
+   "states": [
+    "GA"
+   ],
+   "posted_on": "2026-12-17",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-acworth-ga?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Orthodontist",
@@ -21206,6 +21553,19 @@
    "url": "https://carejobs.now/jobs/coast-dental/general-dentist-fayetteville-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - Gen/Ped - Cornelia, GA",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Cornelia, GA",
+   "states": [
+    "GA"
+   ],
+   "posted_on": "2026-12-01",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-cornelia-ga?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "General Dentist",
    "employer": "Dental Care Alliance",
    "kinds": [
@@ -21308,6 +21668,19 @@
    ],
    "posted_on": "2026-11-02",
    "url": "https://carejobs.now/jobs/union-dental-group/dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - General - Albany, GA",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Albany, GA",
+   "states": [
+    "GA"
+   ],
+   "posted_on": "2026-10-28",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-albany-ga?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Locum Tenens Dentist",
@@ -21417,7 +21790,7 @@
    "url": "https://carejobs.now/jobs/oral-surgery-partners/athens-georgia-oral-surgeon?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Associate Dentist - Cottonwood Creek Dental (Part-time)",
+   "title": "Associate Dentist - Cottonwood Creek Dental",
    "employer": "Mosaic Dental Collective",
    "kinds": [
     "dentist"
@@ -21427,7 +21800,7 @@
     "ID"
    ],
    "posted_on": "2026-11-25",
-   "url": "https://carejobs.now/jobs/mosaic-dental-collective/associate-dentist-cottonwood-creek-dental-part-time?utm_source=github&utm_medium=dental-jobs-list"
+   "url": "https://carejobs.now/jobs/mosaic-dental-collective/associate-dentist-cottonwood-creek-dental?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "General Dentist",
@@ -21526,6 +21899,20 @@
    "specialty": "Orthodontist",
    "posted_on": "2026-10-07",
    "url": "https://carejobs.now/jobs/specialty-dental-brands/orthodontist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "General Dentist Job in Sun Valley, Idaho | 4-Day Work Week | $30K Sign-On | NHSC Eligible - Twin Falls, ID",
+   "employer": "Pacific Companies",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Twin Falls, ID",
+   "states": [
+    "ID"
+   ],
+   "pay": "$30,000/year",
+   "posted_on": "2025-09-18",
+   "url": "https://carejobs.now/jobs/pacific-companies/general-dentist-job-in-sun-valley-idaho-4-day-work-week-30k-sign-on-nhsc-eligible-twin?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "General Dentist",
@@ -22060,6 +22447,20 @@
   },
   {
    "title": "Dentist",
+   "employer": "Iowa Primary Care Association",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Keokuk, Sioux City and 4 more, IA",
+   "states": [
+    "IA"
+   ],
+   "pay": "$150,000–$250,000/yr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/iowa-primary-care-association/dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist",
    "employer": "Broadlawns Medical Center",
    "kinds": [
     "dentist"
@@ -22097,20 +22498,6 @@
    ],
    "posted_on": "2026-10-19",
    "url": "https://carejobs.now/jobs/naphcare/dentist-prn?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dentist",
-   "employer": "Iowa Primary Care Association",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Keokuk, Spencer and 4 more, IA",
-   "states": [
-    "IA"
-   ],
-   "pay": "$150,000–$250,000/yr",
-   "posted_on": "2026-10-12",
-   "url": "https://carejobs.now/jobs/iowa-primary-care-association/dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Associate Dentist - Iowa",
@@ -22348,6 +22735,32 @@
    "url": "https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting-900-per-day?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - Oral and Maxillofacial Surgery - Louisville, KY",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Louisville, KY",
+   "states": [
+    "KY"
+   ],
+   "posted_on": "2026-12-17",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-oral-and-maxillofacial-surgery-louisville-ky?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Oral and Maxillofacial Surgery - Paducah, KY",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Paducah, KY",
+   "states": [
+    "KY"
+   ],
+   "posted_on": "2026-12-17",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-oral-and-maxillofacial-surgery-paducah-ky?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Part-Time Dentist | $850 Guaranteed Per Visit | Flexible Schedul",
    "employer": "Comprehensive Mobile Care",
    "kinds": [
@@ -22414,6 +22827,19 @@
    "url": "https://carejobs.now/jobs/aspen-dental/louisville-full-time-oral-surgeon?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - Pediatric - Bowling Green, KY",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Bowling Green, KY",
+   "states": [
+    "KY"
+   ],
+   "posted_on": "2026-02-11",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-pediatric-bowling-green-ky?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Associate General Dentist (PT or FT) - New Orleans, LA",
    "employer": "Aligned Dental Partners",
    "kinds": [
@@ -22438,6 +22864,32 @@
    ],
    "posted_on": "2026-11-10",
    "url": "https://carejobs.now/jobs/southeast-community-health-systems/dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Gen/Ped - Alexandria, LA",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Alexandria, LA",
+   "states": [
+    "LA"
+   ],
+   "posted_on": "2026-11-05",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-alexandria-la?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - General - Shreveport, LA",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Shreveport, LA",
+   "states": [
+    "LA"
+   ],
+   "posted_on": "2026-11-02",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-shreveport-la?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dentist",
@@ -22544,6 +22996,20 @@
    "pay": "$55-$80/hr",
    "posted_on": "2026-03-05",
    "url": "https://carejobs.now/jobs/southeast-community-health-systems/staff-dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Pediatric - Metairie, LA",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Metairie, LA",
+   "states": [
+    "LA"
+   ],
+   "pay": "$1,200/day",
+   "posted_on": "2026-02-11",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-pediatric-metairie-la?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dentist",
@@ -22770,6 +23236,19 @@
    "url": "https://carejobs.now/jobs/star-dental-partners/general-dentist-75k-sign-on-package?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - Gen/Ped - Essex, MD",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Essex, MD",
+   "states": [
+    "MD"
+   ],
+   "posted_on": "2026-07-06",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-essex-md?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dentist-MD-Cumberland",
    "employer": "Comprehensive Mobile Care",
    "kinds": [
@@ -22926,6 +23405,19 @@
    "url": "https://carejobs.now/jobs/harbor-health-services/dentist-ll-prevention-focused?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - General - Boston, MA",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Boston, MA",
+   "states": [
+    "MA"
+   ],
+   "posted_on": "2026-12-09",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-boston-ma?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Awake Overnight- DDS ( 30 Hour) Pheasant Hollow",
    "employer": "Open Sky Community Services",
    "kinds": [
@@ -22938,6 +23430,19 @@
    "pay": "$20.00 - $20.00/hour",
    "posted_on": "2026-12-04",
    "url": "https://carejobs.now/jobs/open-sky-community-services/awake-overnight-dds-30-hour-pheasant-hollow?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - General - Worcester, MA",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Worcester, MA",
+   "states": [
+    "MA"
+   ],
+   "posted_on": "2026-12-01",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-worcester-ma?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "General Dentist Full Time - Methuen, MA",
@@ -22979,6 +23484,19 @@
    "pay": "$20.81/Hour",
    "posted_on": "2026-11-05",
    "url": "https://carejobs.now/jobs/bay-cove-human-services/family-support-dds-respite-family-support-services?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - General - Chelmsford, MA",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Chelmsford, MA",
+   "states": [
+    "MA"
+   ],
+   "posted_on": "2026-11-03",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-chelmsford-ma?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "General Dentist - Baystate Dental (Multiple MA locations)",
@@ -23088,6 +23606,19 @@
    "pay": "$146165-$219248/yr",
    "posted_on": "2025-01-03",
    "url": "https://carejobs.now/jobs/harbor-health-services/dentist-per-diem?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist",
+   "employer": "MedSource Consultants",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Kalamazoo, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-12-21",
+   "url": "https://carejobs.now/jobs/medsource-consultants/dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dentist (DMD, DDS)",
@@ -23264,6 +23795,19 @@
    ],
    "posted_on": "2026-08-17",
    "url": "https://carejobs.now/jobs/family-health-care/dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Endodontics - Dearborn Heights, MI",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Dearborn Heights, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-03-02",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-endodontics-dearborn-heights-mi?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dentist - Brookpark",
@@ -23490,6 +24034,21 @@
    "url": "https://carejobs.now/jobs/apple-tree-dental/dentist-prn-flexible-schedule?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist Anesthesiologist",
+   "employer": "Kids Dental Brands",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Meridian and Horn Lake, MS",
+   "states": [
+    "MS",
+    "NC",
+    "OH"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/kids-dental-brands/dentist-anesthesiologist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "General Dentist",
    "employer": "Epic4 Specialty Partners",
    "kinds": [
@@ -23501,6 +24060,19 @@
    ],
    "posted_on": "2026-12-07",
    "url": "https://carejobs.now/jobs/epic4-specialty-partners/general-dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - General - Oxford, MS",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Oxford, MS",
+   "states": [
+    "MS"
+   ],
+   "posted_on": "2026-11-17",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-oxford-ms?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dentist - Hattiesburg, MS",
@@ -23540,21 +24112,6 @@
    ],
    "posted_on": "2026-09-29",
    "url": "https://carejobs.now/jobs/cross-country-healthcare/locum-tenens-dentist-general-dentistry-natchez-ms?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dentist Anesthesiologist",
-   "employer": "Kids Dental Brands",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Horn Lake, MS",
-   "states": [
-    "MS",
-    "NC",
-    "OH"
-   ],
-   "posted_on": "2026-09-20",
-   "url": "https://carejobs.now/jobs/kids-dental-brands/dentist-anesthesiologist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dentist - Gautier Family Dental",
@@ -23756,7 +24313,7 @@
     "MO"
    ],
    "specialty": "Oral surgeon",
-   "posted_on": "2026-10-14",
+   "posted_on": "2026-10-15",
    "url": "https://carejobs.now/jobs/mercy/maxillofacial-surgeon-opportunity-with-mercy-in-joplin-mo-level-ii-trauma?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
@@ -23786,6 +24343,19 @@
    "specialty": "Orthodontist",
    "posted_on": "2026-09-22",
    "url": "https://carejobs.now/jobs/lumio-dental/orthodontist-southwest-missouri?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Gen/Ped - Springfield, MO",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Springfield, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2025-11-05",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-springfield-mo?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Copy of General Dentist – Supporting Military Health Readiness",
@@ -23911,6 +24481,19 @@
    "url": "https://carejobs.now/jobs/absolute-dental/general-dentist-northern-nevada?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - Endodontics - Reno, NV",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Reno, NV",
+   "states": [
+    "NV"
+   ],
+   "posted_on": "2026-06-19",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-endodontics-reno-nv?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dentist",
    "employer": "Coos County Family Health Services",
    "kinds": [
@@ -23936,6 +24519,19 @@
    "specialty": "Oral surgeon",
    "posted_on": "2026-05-07",
    "url": "https://carejobs.now/jobs/nhoms/oral-maxillofacial-surgeon?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist (Full Time)",
+   "employer": "Community Health Care (Bridgeton, NJ)",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Bridgeton, NJ",
+   "states": [
+    "NJ"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/community-health-care-bridgeton-nj/dentist-full-time?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "General Dentist",
@@ -23991,17 +24587,17 @@
    "url": "https://carejobs.now/jobs/henry-j-austin-health-center/dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dentist (15K SIGN ON BONUS)",
+   "title": "PT Dentist",
    "employer": "Guardian Dentistry Partners",
    "kinds": [
     "dentist"
    ],
-   "where": "Randolph Township, NJ",
+   "where": "Hillsborough Township, NJ",
    "states": [
     "NJ"
    ],
-   "posted_on": "2026-10-21",
-   "url": "https://carejobs.now/jobs/guardian-dentistry-partners/dentist-15k-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list"
+   "posted_on": "2026-10-23",
+   "url": "https://carejobs.now/jobs/guardian-dentistry-partners/pt-dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Part-time Dentist",
@@ -24207,6 +24803,19 @@
    ],
    "posted_on": "2026-09-28",
    "url": "https://carejobs.now/jobs/el-centro-family-health/dentist-las-vegas-nm?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Gen/Ped - Santa Fe, NM",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Santa Fe, NM",
+   "states": [
+    "NM"
+   ],
+   "posted_on": "2026-04-07",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-santa-fe-nm?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dentist - Peñasco, NM",
@@ -24492,7 +25101,7 @@
    "kinds": [
     "dentist"
    ],
-   "where": "Endicott, Clinton and 5 more, NY",
+   "where": "Clinton, Syracuse and 4 more, NY",
    "states": [
     "NY"
    ],
@@ -24581,6 +25190,20 @@
    "url": "https://carejobs.now/jobs/pharmko/part-time-dentist-in-plattsburgh-ny?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist (Bronx/Manhattan)",
+   "employer": "Care For the Homeless",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$145000-$160000/yr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/care-for-the-homeless/dentist-bronx-manhattan?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dentist -Mobile Dental Unit (PT)",
    "employer": "Oak Orchard Community Health Center",
    "kinds": [
@@ -24637,34 +25260,6 @@
    "url": "https://carejobs.now/jobs/connextcare/dentist-oswego?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "General Dentist - Full or Part Time 2-5 Days/Week",
-   "employer": "Dental Care Alliance",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Suffern, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$150,000 - $285,937/year",
-   "posted_on": "2026-10-19",
-   "url": "https://carejobs.now/jobs/dental-care-alliance/general-dentist-full-or-part-time-2-5-days-week?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dentist, Per Diem",
-   "employer": "OLV Human Services",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Lackawanna, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$102-$117/hr",
-   "posted_on": "2026-10-13",
-   "url": "https://carejobs.now/jobs/olv-human-services/dentist-per-diem?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "General Dentist (PRN)",
    "employer": "Triad Adult & Pediatric Medicine",
    "kinds": [
@@ -24716,6 +25311,19 @@
    ],
    "posted_on": "2026-11-16",
    "url": "https://carejobs.now/jobs/firsthealth-of-the-carolinas/full-time-dentist-for-non-profit-in-southern-pines-nc?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Gen/Ped - Raleigh, NC",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Raleigh, NC",
+   "states": [
+    "NC"
+   ],
+   "posted_on": "2026-11-16",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-raleigh-nc?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Associate Dentist",
@@ -24969,19 +25577,6 @@
    "url": "https://carejobs.now/jobs/high-country-community-health/general-dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "PRN Dentists – Supporting Military Health Readiness",
-   "employer": "DOCS Health",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Raleigh, Fort Bragg and 2 more, NC",
-   "states": [
-    "NC"
-   ],
-   "posted_on": "2026-04-17",
-   "url": "https://carejobs.now/jobs/docs-health/prn-dentists-supporting-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Associate Dentist - Fargo, ND",
    "employer": "Aspen Dental",
    "kinds": [
@@ -25049,6 +25644,20 @@
    "url": "https://carejobs.now/jobs/western-dental/orthodontist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - Orthodontist - Athens, OH",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Athens, OH",
+   "states": [
+    "OH"
+   ],
+   "specialty": "Orthodontist",
+   "posted_on": "2026-12-09",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-orthodontist-athens-oh?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Adolescent Dentist",
    "employer": "Akron Children's",
    "kinds": [
@@ -25088,6 +25697,33 @@
    ],
    "posted_on": "2026-12-07",
    "url": "https://carejobs.now/jobs/dimichaelangelo-family-dentistry/associate-partner-dentist-st-paris-oh?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Orthodontist - Bryan, OH",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Bryan, OH",
+   "states": [
+    "OH"
+   ],
+   "specialty": "Orthodontist",
+   "posted_on": "2026-12-07",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-orthodontist-bryan-oh?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Oral and Maxillofacial Surgery - Dayton, OH",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Dayton, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-12-02",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-oral-and-maxillofacial-surgery-dayton-oh?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dentist",
@@ -25158,46 +25794,6 @@
    "url": "https://carejobs.now/jobs/dental-excellence-group/dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "General Dentist [Mansfield, OH]",
-   "employer": "Third Street Community Clinic",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Mansfield, OH",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-09-30",
-   "url": "https://carejobs.now/jobs/third-street-community-clinic/general-dentist-mansfield-oh?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dentist-Dentistry Ohio City - Cleveland, OH",
-   "employer": "The MetroHealth System",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Cleveland, OH",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-09-28",
-   "url": "https://carejobs.now/jobs/the-metrohealth-system/dentist-dentistry-ohio-city-cleveland-oh?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
-   "title": "Dentist - Advanced Practice",
-   "employer": "Axess Family Services",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Warren, Ravenna and 1 more, OH",
-   "states": [
-    "OH"
-   ],
-   "pay": "$170000-$185000/yr",
-   "posted_on": "2026-09-25",
-   "url": "https://carejobs.now/jobs/axess-family-services/dentist-advanced-practice?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Summer Dental Shawnee - General Dentist",
    "employer": "Lumio Dental",
    "kinds": [
@@ -25239,6 +25835,19 @@
    "url": "https://carejobs.now/jobs/catalyst-dental-allies/dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - General - Oklahoma City, OK",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Oklahoma City, OK",
+   "states": [
+    "OK"
+   ],
+   "posted_on": "2026-10-08",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-oklahoma-city-ok?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "General Dentist Opportunity | Pediatric-Focused Practice",
    "employer": "Specialty Dental Brands",
    "kinds": [
@@ -25250,6 +25859,45 @@
    ],
    "posted_on": "2026-09-21",
    "url": "https://carejobs.now/jobs/specialty-dental-brands/general-dentist-opportunity-pediatric-focused-practice?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Pediatric - Tahlequah, OK",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Tahlequah, OK",
+   "states": [
+    "OK"
+   ],
+   "posted_on": "2026-09-18",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-pediatric-tahlequah-ok?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - General - Tulsa, OK",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Tulsa, OK",
+   "states": [
+    "OK"
+   ],
+   "posted_on": "2026-07-22",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-tulsa-ok?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - OK",
+   "employer": "AB Staffing Solutions",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Oklahoma",
+   "states": [
+    "OK"
+   ],
+   "posted_on": "2026-02-02",
+   "url": "https://carejobs.now/jobs/ab-staffing-solutions/dentist-ok?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "PRN Dentist",
@@ -25336,6 +25984,33 @@
    "url": "https://carejobs.now/jobs/image-specialty-partners/orthodontist-salem-or?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dental Anesthesiologist (DDS/DMD) | Pediatric Dental | No Call | No Weekends | No Holidays",
+   "employer": "Anesthesia Associates of the Pacific Northwest (AAC)",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Portland, OR",
+   "states": [
+    "OR",
+    "WA"
+   ],
+   "posted_on": "2026-10-01",
+   "url": "https://carejobs.now/jobs/anesthesia-associates-of-the-pacific-northwest-aac/dental-anesthesiologist-dds-dmd-pediatric-dental-no-call-no-weekends-no-holidays?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "General Dentist",
+   "employer": "MedSource Consultants",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Portland, OR",
+   "states": [
+    "OR"
+   ],
+   "posted_on": "2026-09-15",
+   "url": "https://carejobs.now/jobs/medsource-consultants/general-dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "General Dentist - Eligible for Loan Repayment",
    "employer": "Willamette Dental Group",
    "kinds": [
@@ -25374,6 +26049,19 @@
    ],
    "posted_on": "2025-04-24",
    "url": "https://carejobs.now/jobs/virginia-garcia-memorial-health-center/dentist-on-call?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Allentown, PA",
+   "employer": "Neighborhood Health Centers of the Lehigh Valley",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Allentown, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/neighborhood-health-centers-of-the-lehigh-valley/dentist-allentown-pa?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dentist",
@@ -25617,19 +26305,6 @@
    "url": "https://carejobs.now/jobs/penn-state-health/oral-surgeon-otolaryngology-dental?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
-   "title": "Dentist - Allentown, PA",
-   "employer": "Neighborhood Health Centers of the Lehigh Valley",
-   "kinds": [
-    "dentist"
-   ],
-   "where": "Allentown, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-05-11",
-   "url": "https://carejobs.now/jobs/neighborhood-health-centers-of-the-lehigh-valley/dentist-allentown-pa?utm_source=github&utm_medium=dental-jobs-list"
-  },
-  {
    "title": "Associate Dentist - Johnstown, PA",
    "employer": "American Dental Companies",
    "kinds": [
@@ -25751,6 +26426,19 @@
    "url": "https://carejobs.now/jobs/progrin-dental/general-dentist-anderson-sc-anderson-sc?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - Gen/Ped - Columbia, SC",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Columbia, SC",
+   "states": [
+    "SC"
+   ],
+   "posted_on": "2026-12-01",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-columbia-sc?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Dentist - Southern Oak Dental Conway",
    "employer": "SGA Dental Partners",
    "kinds": [
@@ -25830,8 +26518,34 @@
    "states": [
     "SC"
    ],
-   "posted_on": "2026-09-03",
+   "posted_on": "2026-10-19",
    "url": "https://carejobs.now/jobs/guardian-dentistry-partners/dentist-25-000-signing-bonus?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Gen/Ped - Spartanburg, SC",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Spartanburg, SC",
+   "states": [
+    "SC"
+   ],
+   "posted_on": "2026-10-06",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-spartanburg-sc?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Gen/Ped - Sumter, SC",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Sumter, SC",
+   "states": [
+    "SC"
+   ],
+   "posted_on": "2026-10-06",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-sumter-sc?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Temp / Fill-In General Dentist",
@@ -25928,6 +26642,32 @@
    "url": "https://carejobs.now/jobs/wave-dental-professionals/oral-surgeon-part-time?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - Endodontics - Brentwood, TN",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Brentwood, TN",
+   "states": [
+    "TN"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-endodontics-brentwood-tn?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Pediatric - Nashville, TN",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Nashville, TN",
+   "states": [
+    "TN"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-pediatric-nashville-tn?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Pediatric Sedation Dentist",
    "employer": "Rock Dental Brands",
    "kinds": [
@@ -25939,6 +26679,19 @@
    ],
    "posted_on": "2026-12-11",
    "url": "https://carejobs.now/jobs/rock-dental-brands/pediatric-sedation-dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Gen/Ped - Lebanon, TN",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Lebanon, TN",
+   "states": [
+    "TN"
+   ],
+   "posted_on": "2026-12-07",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-lebanon-tn?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Associate Orthodontist - Germantown & Arlington, TN",
@@ -26192,7 +26945,7 @@
    "states": [
     "TX"
    ],
-   "posted_on": "2026-11-19",
+   "posted_on": "2026-11-25",
    "url": "https://carejobs.now/jobs/parkland-health/dentist?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
@@ -26357,6 +27110,19 @@
    ],
    "posted_on": "2026-08-11",
    "url": "https://carejobs.now/jobs/sga-dental-partners/dentist-comfort-dental-of-clinton?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "General Dentist - South Burlington, VT",
+   "employer": "Optigy Group",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "South Burlington, VT",
+   "states": [
+    "VT"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/optigy-group/general-dentist-south-burlington-vt?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Locum Tenens Dentist - General Dentistry - South Burlington, VT",
@@ -26546,6 +27312,19 @@
    "url": "https://carejobs.now/jobs/dental-care-alliance/general-dentist-ft-4-days?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
+   "title": "Dentist - Gen/Ped - Martinsville, VA",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Martinsville, VA",
+   "states": [
+    "VA"
+   ],
+   "posted_on": "2026-11-02",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-martinsville-va?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
    "title": "Emergency On-Call Dentists – Correctional Facility | Richmond, VA",
    "employer": "Dentserv Dental Services",
    "kinds": [
@@ -26584,6 +27363,32 @@
    ],
    "posted_on": "2026-10-05",
    "url": "https://carejobs.now/jobs/cascades-one-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Gen/Ped - Roanoke, VA",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Roanoke, VA",
+   "states": [
+    "VA"
+   ],
+   "posted_on": "2026-06-23",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-roanoke-va?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - Gen/Ped - Virginia Beach, VA",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Virginia Beach, VA",
+   "states": [
+    "VA"
+   ],
+   "posted_on": "2026-03-13",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-gen-ped-virginia-beach-va?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Associate Dentist",
@@ -26959,6 +27764,19 @@
    ],
    "posted_on": "2026-10-13",
    "url": "https://carejobs.now/jobs/dental-health-associates-of-madison/general-dentist-pt-locally-owned-independent-group-practice-in-madison?utm_source=github&utm_medium=dental-jobs-list"
+  },
+  {
+   "title": "Dentist - General - Medford, WI",
+   "employer": "Zeal Med",
+   "kinds": [
+    "dentist"
+   ],
+   "where": "Medford, WI",
+   "states": [
+    "WI"
+   ],
+   "posted_on": "2026-10-13",
+   "url": "https://carejobs.now/jobs/zeal-med/dentist-general-medford-wi?utm_source=github&utm_medium=dental-jobs-list"
   },
   {
    "title": "Dentist - Sturgeon Bay, WI",

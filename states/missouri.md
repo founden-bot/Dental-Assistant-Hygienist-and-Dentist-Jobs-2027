@@ -1,32 +1,32 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Missouri (2027)"
-description: "102 open dental assistant, dental hygienist and dentist jobs in Missouri, at Aspen Dental, Lumio Dental, MB2 Dental and others, with the pay each posting states. Updated every day."
+description: "104 open dental assistant, dental hygienist and dentist jobs in Missouri, at Aspen Dental, Lumio Dental, MB2 Dental and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Missouri (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [St. Louis](../cities/st-louis-mo.md) (18), [Springfield](../cities/springfield-mo.md) (10), [Columbia](../cities/columbia-mo.md) (7), [Joplin](../cities/joplin-mo.md) (6), [Brentwood](../cities/brentwood-mo.md) (5)
+By city: [St. Louis](../cities/st-louis-mo.md) (18), [Springfield](../cities/springfield-mo.md) (11), [Columbia](../cities/columbia-mo.md) (7), [Joplin](../cities/joplin-mo.md) (6), [Kansas City](../cities/kansas-city-mo.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (46), [Dental hygienists](#dental-hygienists) (21), [Dentists](#dentists) (35)
+Jump to: [Dental assistants](#dental-assistants) (46), [Dental hygienists](#dental-hygienists) (22), [Dentists](#dentists) (36)
 
 ## Dental assistants
 
-**46 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.62 and $26.25, with $23.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/missouri?utm_source=github&utm_medium=dental-jobs-list).
+**46 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.62 and $26.25, with $23.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/missouri?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Elite Dental Partners | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/elite-dental-partners/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | St. Louis, MO | $25-$34/hr | Dec 29 |
-| Rock Dental Brands | [Orthodontic Assistant - Westrock Orthodontics](https://carejobs.now/jobs/rock-dental-brands/orthodontic-assistant-westrock-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Raymore, Arnold and 3 more, MO |  | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Kansas City, Festus and 1 more, MO | $15-$43/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Wentzville, St. Peters and 2 more, MO | $13-$25/hr | Dec 30 |
 | Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Springfield, MO | $13-$25/hr | Dec 29 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | St. Peters, MO |  | Dec 29 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Kansas City, Festus and 1 more, MO | $15-$43/hr | Dec 29 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Wentzville, St. Peters and 2 more, MO | $13-$25/hr | Dec 29 |
+| Rock Dental Brands | [Orthodontic Assistant - Westrock Orthodontics](https://carejobs.now/jobs/rock-dental-brands/orthodontic-assistant-westrock-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Raymore, Poplar Bluff and 3 more, MO |  | Dec 29 |
 | Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | St. Louis and Kansas City, MO | $22-$30/hr | Dec 28 |
 | Lumio Dental | [Fremont Hills Dental Centre - Dental Assistant](https://carejobs.now/jobs/lumio-dental/fremont-hills-dental-centre-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Ozark, MO |  | Dec 23 |
 | VitalCore Health Strategies | [Dental Assistant](https://carejobs.now/jobs/vitalcore-health-strategies/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hillsboro, MO |  | Dec 23 |
@@ -64,16 +64,17 @@ Jump to: [Dental assistants](#dental-assistants) (46), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**21 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.50 and $51.25, with $49.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/missouri?utm_source=github&utm_medium=dental-jobs-list).
+**22 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.50 and $51.25, with $49.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/missouri?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Festus, Brentwood and 1 more, MO |  | Dec 29 |
+| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Monett, St. Louis and 1 more, MO | $38-$61/hr | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Independence, Festus and 2 more, MO |  | Dec 30 |
+| Favorite Staffing | [Registered Dental Hygienist - Kansas City, MO](https://carejobs.now/jobs/favorite-staffing/registered-dental-hygienist-kansas-city-mo?utm_source=github&utm_medium=dental-jobs-list) | Kansas City, MO |  | Dec 30 |
 | Aspen Dental | [Dental Hygienist (RDH) - $15,000 Sign On Bonus](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-15-000-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | St. Louis, MO | $ 52-$58 /hr | Dec 29 |
 | Lumio Dental | [Ballwin Family Smiles - Registered Dental Hygienist](https://carejobs.now/jobs/lumio-dental/ballwin-family-smiles-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Ballwin, MO | $96000-$120000/yr | Dec 28 |
 | Lumio Dental | [Fountainview Dental - Registered Dental Hygienist](https://carejobs.now/jobs/lumio-dental/fountainview-dental-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Harrisonville, MO | $46-$48/hr | Dec 28 |
 | Lumio Dental | [Columbia Family Dental - Registered Dental Hygienist](https://carejobs.now/jobs/lumio-dental/columbia-family-dental-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Columbia, MO |  | Dec 28 |
-| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Monett, St. Louis and 1 more, MO | $38-$61/hr | Dec 22 |
 | SGA Dental Partners | [Dental Hygienist - Moberly Family Dentistry](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-moberly-family-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Moberly, MO | $50 / hr | Dec 22 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | St. Louis, Mount Vernon and 3 more, MO |  | Dec 17 |
 | MB2 Dental | [Registered Dental Hygienist](https://carejobs.now/jobs/mb2-dental/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Imperial, MO |  | Dec 17 |
@@ -92,12 +93,12 @@ Jump to: [Dental assistants](#dental-assistants) (46), [Dental hygienists](#dent
 
 ## Dentists
 
-**35 open in Missouri. Updated Dec 30, 2026.** The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/missouri?utm_source=github&utm_medium=dental-jobs-list).
+**36 open in Missouri. Updated Dec 31, 2026.** The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/missouri?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Brentwood and Branson, MO |  | Dec 29 |
-| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Independence and St. Charles, MO |  | Dec 29 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Brentwood and Branson, MO |  | Dec 30 |
+| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Independence and St. Charles, MO |  | Dec 30 |
 | Lumio Dental | [General Dentist](https://carejobs.now/jobs/lumio-dental/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Joplin, MO | $250000-$350000/yr | Dec 28 |
 | Lumio Dental | [Post-Grad Mentorship Opportunity for Dentists](https://carejobs.now/jobs/lumio-dental/post-grad-mentorship-opportunity-for-dentists?utm_source=github&utm_medium=dental-jobs-list) | Joplin and Springfield, MO | $250000-$350000/yr | Dec 28 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | St. Louis, Chesterfield and 3 more, MO |  | Dec 17 |
@@ -122,12 +123,13 @@ Jump to: [Dental assistants](#dental-assistants) (46), [Dental hygienists](#dent
 | Brightli | [General Dentist](https://carejobs.now/jobs/brightli/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Columbia, MO |  | Oct 20 |
 | Southern Orthodontic Partners | [Orthodontist - Troy, MO - $50,000 Sign On Bonus](https://carejobs.now/jobs/southern-orthodontic-partners/orthodontist-troy-mo-50-000-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Troy, MO |  | Oct 16 |
 | Katy Trail Community Health | [General Dentist- Warsaw - Warsaw, MO](https://carejobs.now/jobs/katy-trail-community-health/general-dentist-warsaw-warsaw-mo?utm_source=github&utm_medium=dental-jobs-list) | Warsaw, MO |  | Oct 16 |
-| Mercy | [Maxillofacial Surgeon Opportunity with Mercy in Joplin, MO - Level II Trauma](https://carejobs.now/jobs/mercy/maxillofacial-surgeon-opportunity-with-mercy-in-joplin-mo-level-ii-trauma?utm_source=github&utm_medium=dental-jobs-list) | Joplin, MO |  | Oct 14 |
+| Mercy | [Maxillofacial Surgeon Opportunity with Mercy in Joplin, MO - Level II Trauma](https://carejobs.now/jobs/mercy/maxillofacial-surgeon-opportunity-with-mercy-in-joplin-mo-level-ii-trauma?utm_source=github&utm_medium=dental-jobs-list) | Joplin, MO |  | Oct 15 |
 | University Health (Kansas City) | [Oral and Maxillofacial Surgeon](https://carejobs.now/jobs/university-health-kansas-city/oral-and-maxillofacial-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Missouri |  | Oct 12 |
 | Lumio Dental | [Orthodontist-Southwest Missouri](https://carejobs.now/jobs/lumio-dental/orthodontist-southwest-missouri?utm_source=github&utm_medium=dental-jobs-list) | Missouri |  | Sep 22 |
 | Aria Care Partners | [Travel Dentist: Southern IL and IN](https://carejobs.now/jobs/aria-care-partners/travel-dentist-southern-il-and-in?utm_source=github&utm_medium=dental-jobs-list) | St. Louis, MO |  | Sep 15 |
 | P1 Dental Partners | [Orthodontist](https://carejobs.now/jobs/p1-dental-partners/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | St. Louis, MO |  | Sep 4 |
 | DOCS Health | [General Dentists – Supporting Military Health Readiness](https://carejobs.now/jobs/docs-health/general-dentists-supporting-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | St. Charles, Chillicothe and 7 more, MO |  | Apr 19 |
 | DOCS Health | [General Dentist – Supporting Military Health Readiness](https://carejobs.now/jobs/docs-health/general-dentist-supporting-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | St. Charles and De Soto, MO |  | Apr 19 |
+| Zeal Med | [Dentist - Gen/Ped - Springfield, MO](https://carejobs.now/jobs/zeal-med/dentist-gen-ped-springfield-mo?utm_source=github&utm_medium=dental-jobs-list) | Springfield, MO |  | Nov 5, 2025 |
 | DOCS Health | [Copy of General Dentist – Supporting Military Health Readiness](https://carejobs.now/jobs/docs-health/copy-of-general-dentist-supporting-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | Maryville, MO |  | Aug 7, 2025 |
 

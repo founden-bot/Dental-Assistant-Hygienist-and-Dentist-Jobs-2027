@@ -5,9 +5,9 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Dental
 
 # Dental Care Alliance: dental assistant, dental hygienist and dentist jobs (2027)
 
-**31 open dental assistant, dental hygienist and dentist jobs at Dental Care Alliance on this list. Updated Dec 30, 2026.** [Dental Care Alliance on CareJobs.Now](https://carejobs.now/employers/dental-care-alliance?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**30 open dental assistant, dental hygienist and dentist jobs at Dental Care Alliance on this list. Updated Dec 31, 2026.** [Dental Care Alliance on CareJobs.Now](https://carejobs.now/employers/dental-care-alliance?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -38,7 +38,6 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Dental
 | [Associate Dentist](https://carejobs.now/jobs/dental-care-alliance/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | East Lansing, MI |  | Oct 21 |
 | [General Dentist - Baystate Dental (Multiple MA locations)](https://carejobs.now/jobs/dental-care-alliance/general-dentist-baystate-dental-multiple-ma-locations?utm_source=github&utm_medium=dental-jobs-list) | Westfield, MA |  | Oct 19 |
 | [General Dentist - Fayetteville, GA](https://carejobs.now/jobs/dental-care-alliance/general-dentist-fayetteville-ga?utm_source=github&utm_medium=dental-jobs-list) | Fayetteville, GA |  | Oct 19 |
-| [General Dentist - Full or Part Time 2-5 Days/Week](https://carejobs.now/jobs/dental-care-alliance/general-dentist-full-or-part-time-2-5-days-week?utm_source=github&utm_medium=dental-jobs-list) | Suffern, NY | $150,000 - $285,937/year | Oct 19 |
 | [Oral Surgeon - Part Time](https://carejobs.now/jobs/dental-care-alliance/oral-surgeon-part-time?utm_source=github&utm_medium=dental-jobs-list) | Ramsey, NJ | $1,200 - $1,500/day | Oct 19 |
 | [Orthodontic Assistant](https://carejobs.now/jobs/dental-care-alliance/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | South Bend, IN |  | Oct 19 |
 | [Part-Time Dental Hygienist](https://carejobs.now/jobs/dental-care-alliance/part-time-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Fredericksburg, VA | $63-$65 per hour | Oct 19 |

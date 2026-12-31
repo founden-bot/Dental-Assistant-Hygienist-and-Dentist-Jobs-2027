@@ -5,15 +5,15 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Willam
 
 # Willamette Dental Group: dental assistant, dental hygienist and dentist jobs (2027)
 
-**12 open dental assistant, dental hygienist and dentist jobs at Willamette Dental Group on this list. Updated Dec 30, 2026.** [Willamette Dental Group on CareJobs.Now](https://carejobs.now/employers/willamette-dental-group?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**12 open dental assistant, dental hygienist and dentist jobs at Willamette Dental Group on this list. Updated Dec 31, 2026.** [Willamette Dental Group on CareJobs.Now](https://carejobs.now/employers/willamette-dental-group?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Dental Hygienist](https://carejobs.now/jobs/willamette-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Nampa and Coeur d'Alene, ID | $45-$75/hr | Dec 29 |
+| [Dental Hygienist](https://carejobs.now/jobs/willamette-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Nampa and Coeur d'Alene, ID | $45-$75/hr | Dec 30 |
 | [On-Call Dental Assistant](https://carejobs.now/jobs/willamette-dental-group/on-call-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hillsboro, OR | $33.18-$47.82/hr | Dec 22 |
 | [Dental Assistant](https://carejobs.now/jobs/willamette-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Boise and Coeur d'Alene, ID | $22-$41/hr | Dec 18 |
 | [Expanded Functions Dental Assistant](https://carejobs.now/jobs/willamette-dental-group/expanded-functions-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Gresham and Portland, OR | $26.00 to $36.00 per Hour | Dec 16 |

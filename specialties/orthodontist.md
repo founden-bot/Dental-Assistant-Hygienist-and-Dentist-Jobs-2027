@@ -1,24 +1,27 @@
 ---
 title: "Orthodontist Jobs (2027)"
-description: "34 open jobs whose title says orthodontist, with the place and the pay each posting states. Updated every day."
+description: "37 open jobs whose title says orthodontist, with the place and the pay each posting states. Updated every day."
 ---
 
 # Orthodontist Jobs (2027)
 
-**34 open jobs on this list whose title names this work, in 31 states. Updated Dec 30, 2026.**
+**37 open jobs on this list whose title names this work, in 31 states. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Orthodontist jobs, all of them with filters](https://carejobs.now/occupations/orthodontist?utm_source=github&utm_medium=dental-jobs-list) · [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| West Coast Dental | [Orthodontist](https://carejobs.now/jobs/west-coast-dental/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Menifee, CA | $150000-$300000/yr | Dec 21 |
+| West Coast Dental | [Orthodontist](https://carejobs.now/jobs/west-coast-dental/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Torrance and Menifee, CA | $150,000-$400,000/yr | Dec 30 |
 | MB2 Dental | [Orthodontist](https://carejobs.now/jobs/mb2-dental/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Windsor and Fort Collins, CO |  | Dec 17 |
 | Great Expressions Dental Centers | [Orthodontist](https://carejobs.now/jobs/great-expressions-dental-centers/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Fayetteville, GA | $220000-$275000/yr | Dec 14 |
 | Lone Peak Dental Group | [Orthodontist](https://carejobs.now/jobs/lone-peak-dental-group/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Birmingham, AL |  | Dec 14 |
+| Zeal Med | [Dentist - Orthodontist - Crestview, FL](https://carejobs.now/jobs/zeal-med/dentist-orthodontist-crestview-fl?utm_source=github&utm_medium=dental-jobs-list) | Crestview, FL |  | Dec 14 |
 | Chord Specialty Dental Partners | [Orthodontist](https://carejobs.now/jobs/chord-specialty-dental-partners/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Pottsville and Hazleton, PA |  | Dec 11 |
 | Western Dental | [Orthodontist](https://carejobs.now/jobs/western-dental/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Westerville, OH |  | Dec 10 |
+| Zeal Med | [Dentist - Orthodontist - Athens, OH](https://carejobs.now/jobs/zeal-med/dentist-orthodontist-athens-oh?utm_source=github&utm_medium=dental-jobs-list) | Athens, OH |  | Dec 9 |
+| Zeal Med | [Dentist - Orthodontist - Bryan, OH](https://carejobs.now/jobs/zeal-med/dentist-orthodontist-bryan-oh?utm_source=github&utm_medium=dental-jobs-list) | Bryan, OH |  | Dec 7 |
 | Benevis | [Orthodontist](https://carejobs.now/jobs/benevis/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Atlanta, Dalton and 1 more, GA |  | Dec 3 |
 | Affinity Dental Management | [Orthodontist - Concerned Dental Care & NowDental](https://carejobs.now/jobs/affinity-dental-management/orthodontist-concerned-dental-care-nowdental?utm_source=github&utm_medium=dental-jobs-list) | Farmingville, Smithtown and 1 more, NY | $1500 - $1800/day | Dec 2 |
 | Southern Orthodontic Partners | [Orthodontist - Northpointe, TX](https://carejobs.now/jobs/southern-orthodontic-partners/orthodontist-northpointe-tx?utm_source=github&utm_medium=dental-jobs-list) | Tomball, TX |  | Nov 17 |

@@ -1,33 +1,33 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Texas (2027)"
-description: "238 open dental assistant, dental hygienist and dentist jobs in Texas, at Aligned Dental Partners, Aspen Dental, Benevis and others, with the pay each posting states. Updated every day."
+description: "252 open dental assistant, dental hygienist and dentist jobs in Texas, at Aligned Dental Partners, Aspen Dental, Benevis and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Texas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Houston](../cities/houston-tx.md) (16), [San Antonio](../cities/san-antonio-tx.md) (14), [Dallas](../cities/dallas-tx.md) (12), [Austin](../cities/austin-tx.md) (11), [Plano](../cities/plano-tx.md) (5)
+By city: [Houston](../cities/houston-tx.md) (16), [San Antonio](../cities/san-antonio-tx.md) (14), [Dallas](../cities/dallas-tx.md) (13), [Austin](../cities/austin-tx.md) (9), [Plano](../cities/plano-tx.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (115), [Dental hygienists](#dental-hygienists) (40), [Dentists](#dentists) (83)
+Jump to: [Dental assistants](#dental-assistants) (115), [Dental hygienists](#dental-hygienists) (41), [Dentists](#dentists) (96)
 
 ## Dental assistants
 
-**115 open in Texas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.50 and $24.25, with $21.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/texas?utm_source=github&utm_medium=dental-jobs-list).
+**115 open in Texas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.50 and $24.50, with $21.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/texas?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Austin, TX |  | Dec 30 |
-| Community Dental Partners | [Lead Registered Dental Assistant](https://carejobs.now/jobs/community-dental-partners/lead-registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Grand Prairie, Duncanville and 6 more, TX |  | Dec 29 |
+| Familia Dental & Vivid Smiles | [Dental Assistant](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Abilene, TX |  | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lake Worth, Katy and 23 more, TX | $15-$43/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Alvin, Euless and 5 more, TX | $18-$38/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Kyle, Plano and 2 more, TX | $13-$25/hr | Dec 30 |
+| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Dallas, Aubrey and 1 more, TX |  | Dec 30 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Dallas and Plano, TX |  | Dec 29 |
 | Great Expressions Dental Centers | [General Practice Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/general-practice-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Saginaw, TX |  | Dec 29 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Katy, Austin and 23 more, TX | $15-$43/hr | Dec 29 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Kyle, Plano and 2 more, TX | $13-$25/hr | Dec 29 |
-| Aspen Dental | [Entry Level Dental Assistant](https://carejobs.now/jobs/aspen-dental/entry-level-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Richardson, TX | $18-$25/hr | Dec 29 |
 | The Airway Dentists | [Dental Assistant - Bee Cave](https://carejobs.now/jobs/the-airway-dentists/dental-assistant-bee-cave?utm_source=github&utm_medium=dental-jobs-list) | Bee Cave, TX |  | Dec 29 |
 | 7 to 7 Dental & Orthodontics | [Full-Time Registered Dental Assistant (Texas Dental)](https://carejobs.now/jobs/7-to-7-dental-and-orthodontics/full-time-registered-dental-assistant-texas-dental?utm_source=github&utm_medium=dental-jobs-list) | San Antonio, TX | $15-$22/hr | Dec 28 |
 | OrthoSynetics | [Orthodontic Assistant](https://carejobs.now/jobs/orthosynetics/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Anna, TX |  | Dec 28 |
@@ -64,11 +64,11 @@ Jump to: [Dental assistants](#dental-assistants) (115), [Dental hygienists](#den
 
 ## Dental hygienists
 
-**40 open in Texas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $49.50 and $53.50, with $51.50 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/texas?utm_source=github&utm_medium=dental-jobs-list).
+**41 open in Texas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $48.00 and $52.50, with $51.50 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/texas?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Houston, Conroe and 2 more, TX |  | Dec 29 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Houston, Conroe and 2 more, TX |  | Dec 30 |
 | Community Dental Partners | [Dental Hygienist: Castroville](https://carejobs.now/jobs/community-dental-partners/dental-hygienist-castroville?utm_source=github&utm_medium=dental-jobs-list) | Castroville, TX | $48 / hour | Dec 23 |
 | Aspen Dental | [Dental Hygienist (RDH) - Float](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-float?utm_source=github&utm_medium=dental-jobs-list) | Kyle, TX |  | Dec 23 |
 | Guardian Dentistry Partners | [Dental Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Coppell, TX |  | Dec 22 |
@@ -107,12 +107,12 @@ Jump to: [Dental assistants](#dental-assistants) (115), [Dental hygienists](#den
 
 ## Dentists
 
-**83 open in Texas. Updated Dec 30, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/texas?utm_source=github&utm_medium=dental-jobs-list).
+**96 open in Texas. Updated Dec 31, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/texas?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Arlington, Beaumont and 7 more, TX |  | Dec 29 |
-| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Odessa, Weatherford and 4 more, TX |  | Dec 29 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Conroe, Arlington and 8 more, TX |  | Dec 30 |
+| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Odessa, Weatherford and 4 more, TX |  | Dec 30 |
 | DOCS Health | [General Dentist](https://carejobs.now/jobs/docs-health/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Del Valle, TX |  | Dec 28 |
 | Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | Dallas and Heartland, TX |  | Dec 28 |
 | Gold Coast Dental | [Associate Dentist](https://carejobs.now/jobs/gold-coast-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Hurst, TX |  | Dec 23 |
@@ -144,8 +144,8 @@ Jump to: [Dental assistants](#dental-assistants) (115), [Dental hygienists](#den
 | Specialty1 Partners | [Oral Surgeon Opening](https://carejobs.now/jobs/specialty1-partners/oral-surgeon-opening?utm_source=github&utm_medium=dental-jobs-list) | Edinburg and Lake Jackson, TX |  | Nov 30 |
 | UTMB Health | [Correctional Dentist - Briscoe Unit](https://carejobs.now/jobs/utmb-health/correctional-dentist-briscoe-unit?utm_source=github&utm_medium=dental-jobs-list) | Dilley, TX |  | Nov 30 |
 | UTMB Health | [Correctional Dentist - Estelle Unit](https://carejobs.now/jobs/utmb-health/correctional-dentist-estelle-unit?utm_source=github&utm_medium=dental-jobs-list) | Huntsville, TX |  | Nov 30 |
+| Parkland Health | [Dentist](https://carejobs.now/jobs/parkland-health/dentist?utm_source=github&utm_medium=dental-jobs-list) | Homes, TX |  | Nov 25 |
 | Smile Brands | [General Dentist](https://carejobs.now/jobs/smile-brands/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Houston, Schertz and 4 more, TX |  | Nov 21 |
-| Parkland Health | [Dentist](https://carejobs.now/jobs/parkland-health/dentist?utm_source=github&utm_medium=dental-jobs-list) | Homes, TX |  | Nov 19 |
 | The Airway Dentists | [Dentist- San Antonio](https://carejobs.now/jobs/the-airway-dentists/dentist-san-antonio?utm_source=github&utm_medium=dental-jobs-list) | San Antonio, TX | $125000-$400000/yr | Nov 19 |
 | UT Health San Antonio | [General Dentist (General Dentistry Practice)](https://carejobs.now/jobs/ut-health-san-antonio/general-dentist-general-dentistry-practice?utm_source=github&utm_medium=dental-jobs-list) | San Antonio, TX |  | Nov 18 |
 | Southern Orthodontic Partners | [Orthodontist - Northpointe, TX](https://carejobs.now/jobs/southern-orthodontic-partners/orthodontist-northpointe-tx?utm_source=github&utm_medium=dental-jobs-list) | Tomball, TX |  | Nov 17 |

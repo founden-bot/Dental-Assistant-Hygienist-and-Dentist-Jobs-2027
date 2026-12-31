@@ -1,30 +1,31 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Indiana (2027)"
-description: "99 open dental assistant, dental hygienist and dentist jobs in Indiana, at Aspen Dental, Benevis, Ladd Dental Group and others, with the pay each posting states. Updated every day."
+description: "100 open dental assistant, dental hygienist and dentist jobs in Indiana, at Aspen Dental, Benevis, Ladd Dental Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Indiana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Indianapolis](../cities/indianapolis-in.md) (20), [South Bend](../cities/south-bend-in.md) (12), [Evansville](../cities/evansville-in.md) (7), [Fort Wayne](../cities/fort-wayne-in.md) (7), [Lafayette](../cities/lafayette-in.md) (5)
+By city: [Indianapolis](../cities/indianapolis-in.md) (23), [South Bend](../cities/south-bend-in.md) (12), [Evansville](../cities/evansville-in.md) (7), [Fort Wayne](../cities/fort-wayne-in.md) (7), [Lafayette](../cities/lafayette-in.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dental-hygienists) (22), [Dentists](#dentists) (34)
+Jump to: [Dental assistants](#dental-assistants) (44), [Dental hygienists](#dental-hygienists) (22), [Dentists](#dentists) (34)
 
 ## Dental assistants
 
-**43 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.50 and $27.63, with $23.00 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/indiana?utm_source=github&utm_medium=dental-jobs-list).
+**44 open in Indiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.50 and $27.50, with $23.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/indiana?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Highland, IN | $19-$26/hr | Dec 24 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bloomington, Michigan City and 5 more, IN | $15-$43/hr | Dec 29 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Highland, Vincennes and 1 more, IN | $13-$25/hr | Dec 29 |
-| Aspen Dental | [Dental Assistant - Expanded Functions](https://carejobs.now/jobs/aspen-dental/dental-assistant-expanded-functions?utm_source=github&utm_medium=dental-jobs-list) | Avon, Warsaw and 6 more, IN | $16-$40/hr | Dec 29 |
+| Familia Dental & Vivid Smiles | [Dental Assistant](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Indianapolis, Evansville and 1 more, IN |  | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bloomington, Michigan City and 5 more, IN | $15-$43/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Indianapolis, IN | $18-$38/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Crawfordsville, Highland and 2 more, IN | $13-$25/hr | Dec 30 |
 | Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Indianapolis, IN | $22-$30/hr | Dec 28 |
 | Orthodontic Experts | [Orthodontic Assistant (Lawrence)](https://carejobs.now/jobs/orthodontic-experts/orthodontic-assistant-lawrence?utm_source=github&utm_medium=dental-jobs-list) | Indianapolis, IN | $20-$25/hr | Dec 22 |
 | United Dental Partners | [Pediatric Dental Assistant](https://carejobs.now/jobs/united-dental-partners/pediatric-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Merrillville, IN | $20-$26/hr | Dec 22 |
@@ -45,7 +46,7 @@ Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dent
 | Affordable Dentures & Implants | [Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Jeffersonville, Mount Vernon and 8 more, IN |  | Dec 8 |
 | Smile Programs | [Dental Assistant](https://carejobs.now/jobs/smile-programs/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | South Bend, IN |  | Dec 8 |
 | Comprehensive Mobile Care | [Dental Assistant - Fort Wayne, IN](https://carejobs.now/jobs/comprehensive-mobile-care/dental-assistant-fort-wayne-in?utm_source=github&utm_medium=dental-jobs-list) | Fort Wayne, IN | $26 Per Hour | Dec 4 |
-| Familia Dental & Vivid Smiles | [Dental Assistant](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Terre Haute and Evansville, IN |  | Nov 11 |
+| Community Dental Partners | [EFDA/Dental Assistant - Same Day Dental](https://carejobs.now/jobs/community-dental-partners/efda-dental-assistant-same-day-dental?utm_source=github&utm_medium=dental-jobs-list) | Castleton and Indianapolis, IN | $23-$27/hr | Nov 19 |
 | Chord Specialty Dental Partners | [Expanded Function Dental Assistant / $1000 Sign-On Bonus / Dr. J Pediatric Dentistry / Fishers, IN](https://carejobs.now/jobs/chord-specialty-dental-partners/expanded-function-dental-assistant-1000-sign-on-bonus-dr-j-pediatric-dentistry-fishers-in?utm_source=github&utm_medium=dental-jobs-list) | Fishers, IN | $28-$30/hr | Nov 10 |
 | Chord Specialty Dental Partners | [Expanded Function Dental Assistant / $1000 Sign-On Bonus / Dr. J Pediatric Dentistry / Lawrence, IN](https://carejobs.now/jobs/chord-specialty-dental-partners/expanded-function-dental-assistant-1000-sign-on-bonus-dr-j-pediatric-dentistry-lawrence-in?utm_source=github&utm_medium=dental-jobs-list) | Indianapolis, IN | $28-$30/hr | Nov 10 |
 | Our Best Life Management | [Dental Assistant](https://carejobs.now/jobs/our-best-life-management/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | South Bend and Goshen, IN |  | Nov 10 |
@@ -59,13 +60,13 @@ Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**22 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $42.38 and $47.88, with $42.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/indiana?utm_source=github&utm_medium=dental-jobs-list).
+**22 open in Indiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $42.38 and $47.88, with $42.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/indiana?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Fort Wayne, Clarksville and 3 more, IN |  | Dec 29 |
+| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Fishers and Carmel, IN | $38-$61/hr | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Fort Wayne, Clarksville and 3 more, IN |  | Dec 30 |
 | Aspen Dental | [Dental Hygienist (RDH) - Float](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-float?utm_source=github&utm_medium=dental-jobs-list) | Merrillville and Greenwood, IN |  | Dec 23 |
-| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Fishers and Carmel, IN | $38-$61/hr | Dec 22 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Columbus and Lafayette, IN |  | Dec 17 |
 | North American Dental Group | [Dental Hygienist](https://carejobs.now/jobs/north-american-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | West Lafayette, IN |  | Dec 16 |
 | Indiana Health Centers | [Dental Hygienist (Part Time) - Kokomo](https://carejobs.now/jobs/indiana-health-centers/dental-hygienist-part-time-kokomo?utm_source=github&utm_medium=dental-jobs-list) | Kokomo, IN | $84749-$94919/yr | Dec 15 |
@@ -88,13 +89,13 @@ Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dent
 
 ## Dentists
 
-**34 open in Indiana. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/indiana?utm_source=github&utm_medium=dental-jobs-list).
+**34 open in Indiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/indiana?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Merrillville, IN |  | Dec 30 |
+| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Michigan City, Lafayette and 1 more, IN |  | Dec 30 |
 | Comprehensive Mobile Care | [Part-Time Dentist / Outpatient Clinic Setting](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting?utm_source=github&utm_medium=dental-jobs-list) | Fort Wayne, IN |  | Dec 29 |
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Merrillville, IN |  | Dec 29 |
-| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Michigan City, Lafayette and 1 more, IN |  | Dec 29 |
 | Indiana Health Centers | [Dentist (Part Time) - Western Ave Clinic, South Bend](https://carejobs.now/jobs/indiana-health-centers/dentist-part-time-western-ave-clinic-south-bend?utm_source=github&utm_medium=dental-jobs-list) | South Bend, IN |  | Dec 23 |
 | Smile Programs | [Dentist](https://carejobs.now/jobs/smile-programs/dentist?utm_source=github&utm_medium=dental-jobs-list) | Indianapolis, South Bend and 1 more, IN |  | Dec 17 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | Lafayette, IN |  | Dec 17 |

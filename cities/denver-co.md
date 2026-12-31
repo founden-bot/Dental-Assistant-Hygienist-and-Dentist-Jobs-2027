@@ -5,9 +5,9 @@ description: "26 open dental assistant, dental hygienist and dentist jobs in Den
 
 # Dental Assistant, Hygienist and Dentist Jobs in Denver, CO (2027)
 
-**26 open dental assistant, dental hygienist and dentist jobs in Denver, CO, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Colorado: [dental assistants](https://carejobs.now/occupations/dental-assistant/colorado?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/colorado?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/colorado?utm_source=github&utm_medium=dental-jobs-list).
+**26 open dental assistant, dental hygienist and dentist jobs in Denver, CO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Colorado: [dental assistants](https://carejobs.now/occupations/dental-assistant/colorado?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/colorado?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/colorado?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Colorado](../states/colorado.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -37,5 +37,5 @@ description: "26 open dental assistant, dental hygienist and dentist jobs in Den
 | Aria Care Partners | [Traveling Registered Dental Hygienist – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-registered-dental-hygienist-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) |  | Oct 20 |
 | Peak Dental Services | [Dental Hygienist Part Time](https://carejobs.now/jobs/peak-dental-services/dental-hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | $60-$65/HR | Oct 19 |
 | Denver Health | [Dental Hygienist- Montbello Dental Clinic](https://carejobs.now/jobs/denver-health/dental-hygienist-montbello-dental-clinic?utm_source=github&utm_medium=dental-jobs-list) | $108,300.00 - $128,000.00 / yr | Oct 7 |
+| Denver Health | [General Dentist – (Multiple Denver Health Locations)](https://carejobs.now/jobs/denver-health/general-dentist-multiple-denver-health-locations?utm_source=github&utm_medium=dental-jobs-list) | $170,700.00 - $213,900.00 / yr | Oct 7 |
 | Denver Health | [Dental Hygienist- Outpatient Medical Center (OMC)](https://carejobs.now/jobs/denver-health/dental-hygienist-outpatient-medical-center-omc?utm_source=github&utm_medium=dental-jobs-list) | $108,300.00 - $128,000.00 / yr | Sep 22 |
-| Denver Health | [General Dentist – (Multiple Denver Health Locations)](https://carejobs.now/jobs/denver-health/general-dentist-multiple-denver-health-locations?utm_source=github&utm_medium=dental-jobs-list) | $170,700.00 - $213,900.00 / yr | Sep 2 |

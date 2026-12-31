@@ -7,7 +7,7 @@ description: "132 open dental assistant, dental hygienist and dentist jobs in Mi
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,12 +17,12 @@ Jump to: [Dental assistants](#dental-assistants) (52), [Dental hygienists](#dent
 
 ## Dental assistants
 
-**52 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.50 and $32.58, with $32.58 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/minnesota?utm_source=github&utm_medium=dental-jobs-list).
+**52 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $32.50 and $32.58, with $32.58 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/minnesota?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Rochester, Forest Lake and 5 more, MN | $15-$43/hr | Dec 29 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Bloomington, Roseville and 1 more, MN | $13-$25/hr | Dec 29 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Rochester, Forest Lake and 5 more, MN | $15-$43/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Bloomington, Roseville and 1 more, MN | $13-$25/hr | Dec 30 |
 | Hennepin Healthcare | [Dental Assistant](https://carejobs.now/jobs/hennepin-healthcare/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Minneapolis, MN | $26.82-$33.69/hr | Dec 17 |
 | MB2 Dental | [Dental Assistant](https://carejobs.now/jobs/mb2-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Wadena, MN |  | Dec 17 |
 | Dental Care Alliance | [Dental Assistant](https://carejobs.now/jobs/dental-care-alliance/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | St. Paul, MN |  | Dec 17 |
@@ -55,7 +55,7 @@ Jump to: [Dental assistants](#dental-assistants) (52), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**49 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $58.75 and $60.00, with $60.00 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/minnesota?utm_source=github&utm_medium=dental-jobs-list).
+**49 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $58.75 and $60.00, with $60.00 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/minnesota?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -84,12 +84,12 @@ Jump to: [Dental assistants](#dental-assistants) (52), [Dental hygienists](#dent
 
 ## Dentists
 
-**31 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $79.50 and $95.00, with $95.00 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/minnesota?utm_source=github&utm_medium=dental-jobs-list).
+**31 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $79.50 and $95.00, with $95.00 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/minnesota?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Duluth, Brooklyn Center and 1 more, MN |  | Dec 29 |
-| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Baxter, MN |  | Dec 29 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Duluth, Brooklyn Center and 1 more, MN |  | Dec 30 |
+| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Baxter, MN |  | Dec 30 |
 | Smile Brands | [Locum General Dentist](https://carejobs.now/jobs/smile-brands/locum-general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Blaine, Wells and 1 more, MN |  | Dec 10 |
 | Park Dental | [Dentist - Brookpark](https://carejobs.now/jobs/park-dental/dentist-brookpark?utm_source=github&utm_medium=dental-jobs-list) | Brooklyn Center, MN | $155,000 - $200,000/year | Dec 8 |
 | Park Dental | [Dentist - Forest Lake](https://carejobs.now/jobs/park-dental/dentist-forest-lake?utm_source=github&utm_medium=dental-jobs-list) | Forest Lake, MN | $155,000 - $200,000/year | Dec 5 |

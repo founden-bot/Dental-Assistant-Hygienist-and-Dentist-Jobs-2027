@@ -5,16 +5,16 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Famili
 
 # Familia Dental & Vivid Smiles: dental assistant, dental hygienist and dentist jobs (2027)
 
-**11 open dental assistant, dental hygienist and dentist jobs at Familia Dental & Vivid Smiles on this list. Updated Dec 30, 2026.** [Familia Dental & Vivid Smiles on CareJobs.Now](https://carejobs.now/employers/familia-dental-and-vivid-smiles?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**11 open dental assistant, dental hygienist and dentist jobs at Familia Dental & Vivid Smiles on this list. Updated Dec 31, 2026.** [Familia Dental & Vivid Smiles on CareJobs.Now](https://carejobs.now/employers/familia-dental-and-vivid-smiles?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Dental Assistant](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Champaign and Addison, IL |  | Dec 30 |
 | [Ortho Dental Assistant - Part Time](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/ortho-dental-assistant-part-time?utm_source=github&utm_medium=dental-jobs-list) | Addison, IL | $17-$20/hr | Dec 10 |
-| [Dental Assistant](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Addison and Peoria, IL |  | Nov 11 |
 | [Orthodontist – Odessa, TX](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/orthodontist-odessa-tx?utm_source=github&utm_medium=dental-jobs-list) | Odessa, TX | $250000-$500000/yr | Nov 11 |
 | [Dental Assistant - No Experience Required](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/dental-assistant-no-experience-required?utm_source=github&utm_medium=dental-jobs-list) | Madison, WI |  | Oct 26 |
 | [General Dentist - Roswell, NM](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/general-dentist-roswell-nm?utm_source=github&utm_medium=dental-jobs-list) | Roswell, NM | $250000-$500000/yr | Oct 20 |

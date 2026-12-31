@@ -5,16 +5,16 @@ description: "25 open dental assistant, dental hygienist and dentist jobs in Bal
 
 # Dental Assistant, Hygienist and Dentist Jobs in Baltimore, MD (2027)
 
-**25 open dental assistant, dental hygienist and dentist jobs in Baltimore, MD, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Maryland: [dental assistants](https://carejobs.now/occupations/dental-assistant/maryland?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/maryland?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/maryland?utm_source=github&utm_medium=dental-jobs-list).
+**25 open dental assistant, dental hygienist and dentist jobs in Baltimore, MD, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Maryland: [dental assistants](https://carejobs.now/occupations/dental-assistant/maryland?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/maryland?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/maryland?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Maryland](../states/maryland.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Hero Practice Services | [Dental Assistant](https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$28/hr | Dec 30 |
 | Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 29 |
-| Hero Practice Services | [Dental Assistant](https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$28/hr | Dec 22 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 17 |
 | Benevis | [Orthodontic Assistant](https://carejobs.now/jobs/benevis/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 16 |
 | Dental Dreams | [Dental Assistant (Reisterstown)](https://carejobs.now/jobs/dental-dreams/dental-assistant-reisterstown?utm_source=github&utm_medium=dental-jobs-list) | $18-$25/hr | Dec 16 |

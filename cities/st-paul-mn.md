@@ -5,9 +5,9 @@ description: "10 open dental assistant, dental hygienist and dentist jobs in St.
 
 # Dental Assistant, Hygienist and Dentist Jobs in St. Paul, MN (2027)
 
-**10 open dental assistant, dental hygienist and dentist jobs in St. Paul, MN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Minnesota: [dental assistants](https://carejobs.now/occupations/dental-assistant/minnesota?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/minnesota?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/minnesota?utm_source=github&utm_medium=dental-jobs-list).
+**10 open dental assistant, dental hygienist and dentist jobs in St. Paul, MN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Minnesota: [dental assistants](https://carejobs.now/occupations/dental-assistant/minnesota?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/minnesota?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/minnesota?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Minnesota](../states/minnesota.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 

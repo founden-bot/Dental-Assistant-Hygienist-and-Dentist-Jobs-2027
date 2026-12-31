@@ -1,23 +1,24 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Tucson, AZ (2027)"
-description: "20 open dental assistant, dental hygienist and dentist jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
+description: "21 open dental assistant, dental hygienist and dentist jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Tucson, AZ (2027)
 
-**20 open dental assistant, dental hygienist and dentist jobs in Tucson, AZ, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Arizona: [dental assistants](https://carejobs.now/occupations/dental-assistant/arizona?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/arizona?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/arizona?utm_source=github&utm_medium=dental-jobs-list).
+**21 open dental assistant, dental hygienist and dentist jobs in Tucson, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arizona: [dental assistants](https://carejobs.now/occupations/dental-assistant/arizona?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/arizona?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/arizona?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Arizona](../states/arizona.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$43/hr | Dec 30 |
+| Specialty Dental Brands | [Surgical Assistant at Arizona Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/surgical-assistant-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | $19 - $23/hour | Dec 30 |
 | Specialty Dental Brands | [Lead Surgical Assistant at Arizona Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/lead-surgical-assistant-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | $25 - $29/hour | Dec 28 |
 | Specialty Dental Brands | [Patient Coordinator at Arizona Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/patient-coordinator-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | $18.50 - $20.50/hour | Dec 28 |
 | Aligned Dental Partners | [FT Registered Dental Hygienist (RDH) - Tucson, AZ](https://carejobs.now/jobs/aligned-dental-partners/ft-registered-dental-hygienist-rdh-tucson-az?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 22 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 17 |
-| Specialty Dental Brands | [Surgical Assistant at Arizona Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/surgical-assistant-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | $19 - $23/hour | Dec 16 |
 | El Rio Health | [Dental Assistant - All Locations](https://carejobs.now/jobs/el-rio-health/dental-assistant-all-locations?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 14 |
 | Aligned Dental Partners | [Dentist Full Time - Tucson, AZ](https://carejobs.now/jobs/aligned-dental-partners/dentist-full-time-tucson-az?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 11 |
 | NaphCare | [Dentist - Full Time](https://carejobs.now/jobs/naphcare/dentist-full-time?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 10 |

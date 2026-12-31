@@ -5,9 +5,9 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Compre
 
 # Comprehensive Mobile Care: dental assistant, dental hygienist and dentist jobs (2027)
 
-**32 open dental assistant, dental hygienist and dentist jobs at Comprehensive Mobile Care on this list. Updated Dec 30, 2026.** [Comprehensive Mobile Care on CareJobs.Now](https://carejobs.now/employers/comprehensive-mobile-care?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**31 open dental assistant, dental hygienist and dentist jobs at Comprehensive Mobile Care on this list. Updated Dec 31, 2026.** [Comprehensive Mobile Care on CareJobs.Now](https://carejobs.now/employers/comprehensive-mobile-care?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -30,7 +30,6 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Compre
 | [Part-Time Dentist / Outpatient Clinic Setting / Serving Seniors](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting-serving-seniors?utm_source=github&utm_medium=dental-jobs-list) | Pensacola, FL |  | Dec 2 |
 | [Part Time Dental Assistant / No weekends!](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dental-assistant-no-weekends?utm_source=github&utm_medium=dental-jobs-list) | Baltimore, MD | $26-$28+ per hour | Nov 30 |
 | [Part-Time Traveling Dental Assistant / No weekends!](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-traveling-dental-assistant-no-weekends?utm_source=github&utm_medium=dental-jobs-list) | Washington, DC | $26-$28+ per hour | Nov 30 |
-| [Part Time Dental Assistant / Fridays / Burkeville, VA](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dental-assistant-fridays-burkeville-va?utm_source=github&utm_medium=dental-jobs-list) | Burkeville, VA | $27+ per hour | Nov 16 |
 | [Part-Time Dentist / Outpatient Clinic Setting / Serving the Underserved](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting-serving-the-underserved?utm_source=github&utm_medium=dental-jobs-list) | Lansing and Newaygo, MI |  | Nov 11 |
 | [Full-Time Dentist / Outpatient Clinical Setting / $1000 per visit](https://carejobs.now/jobs/comprehensive-mobile-care/full-time-dentist-outpatient-clinical-setting-1000-per-visit?utm_source=github&utm_medium=dental-jobs-list) | Loveland, CO |  | Nov 10 |
 | [$30+/hr Full Time Dental Assistant / $500 Sign On Bonus](https://carejobs.now/jobs/comprehensive-mobile-care/30-hr-full-time-dental-assistant-500-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Seattle, WA | $30+/hr | Nov 9 |

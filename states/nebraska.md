@@ -1,28 +1,28 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Nebraska (2027)"
-description: "24 open dental assistant, dental hygienist and dentist jobs in Nebraska, at Lumio Dental, Mortenson Dental Partners, Specialty Dental Brands and others, with the pay each posting states. Updated every day."
+description: "26 open dental assistant, dental hygienist and dentist jobs in Nebraska, at Lumio Dental, Mortenson Dental Partners, Specialty Dental Brands and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Nebraska (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Omaha](../cities/omaha-ne.md) (15)
+By city: [Omaha](../cities/omaha-ne.md) (15), [Lincoln](../cities/lincoln-ne.md) (6)
 
-Jump to: [Dental assistants](#dental-assistants) (11), [Dental hygienists](#dental-hygienists) (5), [Dentists](#dentists) (8)
+Jump to: [Dental assistants](#dental-assistants) (11), [Dental hygienists](#dental-hygienists) (7), [Dentists](#dentists) (8)
 
 ## Dental assistants
 
-**11 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.50 and $26.00, with $24.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/nebraska?utm_source=github&utm_medium=dental-jobs-list).
+**11 open in Nebraska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.50 and $26.00, with $24.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/nebraska?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Lincoln, NE | $13-$25/hr | Dec 30 |
 | Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Omaha, NE |  | Dec 29 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Lincoln, NE | $13-$25/hr | Dec 29 |
 | Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Omaha, NE | $22-$30/hr | Dec 28 |
 | Mortenson Dental Partners | [Dental Assistant 1](https://carejobs.now/jobs/mortenson-dental-partners/dental-assistant-1?utm_source=github&utm_medium=dental-jobs-list) | Omaha, South Sioux City and 1 more, NE |  | Dec 28 |
 | Aspen Dental | [Dental Assistant - Oral Surgery](https://carejobs.now/jobs/aspen-dental/dental-assistant-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | Papillion, NE | $16-$39/hr | Dec 23 |
@@ -35,10 +35,12 @@ Jump to: [Dental assistants](#dental-assistants) (11), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**5 open in Nebraska. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/nebraska?utm_source=github&utm_medium=dental-jobs-list).
+**7 open in Nebraska. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/nebraska?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Bluestem Health | [Dental Hygienist 32 hours to 40 hours](https://carejobs.now/jobs/bluestem-health/dental-hygienist-32-hours-to-40-hours?utm_source=github&utm_medium=dental-jobs-list) | Lincoln, NE | $42-$47/hr | Dec 30 |
+| Amergis Healthcare Staffing | [Dental Hygienist](https://carejobs.now/jobs/amergis/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Lincoln, NE |  | Dec 30 |
 | Lumio Dental | [Willow Dental Millard - Registered Dental Hygienist](https://carejobs.now/jobs/lumio-dental/willow-dental-millard-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Millard, NE | $92000-$110000/yr | Dec 28 |
 | Lumio Dental | [Willow Dental Benson - Registered Dental Hygienist](https://carejobs.now/jobs/lumio-dental/willow-dental-benson-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Benson, NE | $92000-$110000/yr | Dec 28 |
 | Aligned Dental Partners | [Registered Dental Hygienist - Auburn, NE](https://carejobs.now/jobs/aligned-dental-partners/registered-dental-hygienist-auburn-ne?utm_source=github&utm_medium=dental-jobs-list) | Auburn, NE |  | Dec 18 |
@@ -47,7 +49,7 @@ Jump to: [Dental assistants](#dental-assistants) (11), [Dental hygienists](#dent
 
 ## Dentists
 
-**8 open in Nebraska. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/nebraska?utm_source=github&utm_medium=dental-jobs-list).
+**8 open in Nebraska. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/nebraska?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

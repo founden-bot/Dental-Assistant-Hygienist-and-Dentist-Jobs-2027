@@ -5,9 +5,9 @@ description: "Open dental assistant, dental hygienist and dentist jobs at DOCS H
 
 # DOCS Health: dental assistant, dental hygienist and dentist jobs (2027)
 
-**33 open dental assistant, dental hygienist and dentist jobs at DOCS Health on this list. Updated Dec 30, 2026.** [DOCS Health on CareJobs.Now](https://carejobs.now/employers/docs-health?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**31 open dental assistant, dental hygienist and dentist jobs at DOCS Health on this list. Updated Dec 31, 2026.** [DOCS Health on CareJobs.Now](https://carejobs.now/employers/docs-health?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -36,12 +36,10 @@ description: "Open dental assistant, dental hygienist and dentist jobs at DOCS H
 | [General Dentist – Supporting Military Health Readiness](https://carejobs.now/jobs/docs-health/general-dentist-supporting-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | Des Moines and Cedar Rapids, IA |  | Apr 19 |
 | [General Dentists](https://carejobs.now/jobs/docs-health/general-dentists?utm_source=github&utm_medium=dental-jobs-list) | Camp Shelby, MS |  | Apr 19 |
 | [General Dentists – Supporting Military Health Readiness](https://carejobs.now/jobs/docs-health/general-dentists-supporting-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | Birmingham, Enterprise and 5 more, AL |  | Apr 19 |
-| [PRN Dentists – Supporting Military Health Readiness](https://carejobs.now/jobs/docs-health/prn-dentists-supporting-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | Raleigh, Fort Bragg and 2 more, NC |  | Apr 17 |
 | [PRN-Dental Assistants! Serve Those Who Serve: Join Our Mission in Military Health Readiness.](https://carejobs.now/jobs/docs-health/prn-dental-assistants-serve-those-who-serve-join-our-mission-in-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | Greenville, KY |  | Apr 17 |
 | [PRN-General Dentists– Supporting Military Health Readiness](https://carejobs.now/jobs/docs-health/prn-general-dentists-supporting-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | Columbia, SC |  | Apr 17 |
 | [PRN Dentists](https://carejobs.now/jobs/docs-health/prn-dentists?utm_source=github&utm_medium=dental-jobs-list) | Tuscaloosa, AL |  | Apr 14 |
 | [Dental Assistants](https://carejobs.now/jobs/docs-health/dental-assistants?utm_source=github&utm_medium=dental-jobs-list) | Mobile, Anniston and 3 more, AL |  | Mar 26 |
-| [Dental Assistants needed for PRN, periodic weekend events serving our military service members!](https://carejobs.now/jobs/docs-health/dental-assistants-needed-for-prn-periodic-weekend-events-serving-our-military-service?utm_source=github&utm_medium=dental-jobs-list) | Tacoma, WA |  | Feb 17, 2026 |
 | [Copy of General Dentists – Supporting Military Health Readiness](https://carejobs.now/jobs/docs-health/copy-of-general-dentists-supporting-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | Elizabethton, TN |  | Feb 14, 2026 |
 | [PRN Dental Assistants needed for periodic weekend work!](https://carejobs.now/jobs/docs-health/prn-dental-assistants-needed-for-periodic-weekend-work?utm_source=github&utm_medium=dental-jobs-list) | Braggs, Muskogee and 4 more, OK |  | Oct 29, 2025 |
 | [General Dentist needed to work PRN military readiness events!](https://carejobs.now/jobs/docs-health/general-dentist-needed-to-work-prn-military-readiness-events?utm_source=github&utm_medium=dental-jobs-list) | Las Cruces, NM |  | Sep 17, 2025 |

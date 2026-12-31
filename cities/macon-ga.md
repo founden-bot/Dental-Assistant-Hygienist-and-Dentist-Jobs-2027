@@ -5,9 +5,9 @@ description: "6 open dental assistant, dental hygienist and dentist jobs in Maco
 
 # Dental Assistant, Hygienist and Dentist Jobs in Macon, GA (2027)
 
-**6 open dental assistant, dental hygienist and dentist jobs in Macon, GA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Georgia: [dental assistants](https://carejobs.now/occupations/dental-assistant/georgia?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/georgia?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/georgia?utm_source=github&utm_medium=dental-jobs-list).
+**6 open dental assistant, dental hygienist and dentist jobs in Macon, GA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Georgia: [dental assistants](https://carejobs.now/occupations/dental-assistant/georgia?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/georgia?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/georgia?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Georgia](../states/georgia.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 

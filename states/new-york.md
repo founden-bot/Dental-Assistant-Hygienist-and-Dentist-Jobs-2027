@@ -1,38 +1,40 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in New York (2027)"
-description: "233 open dental assistant, dental hygienist and dentist jobs in New York, at Aspen Dental, Dental365, Dentserv Dental Services and others, with the pay each posting states. Updated every day."
+description: "254 open dental assistant, dental hygienist and dentist jobs in New York, at Aspen Dental, Dental365, Great Expressions Dental Centers and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in New York (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Brooklyn](../cities/brooklyn-ny.md) (8), [Buffalo](../cities/buffalo-ny.md) (6), [New York](../cities/new-york-ny.md) (6), [Albany](../cities/albany-ny.md) (5), [Rochester](../cities/rochester-ny.md) (5)
+By city: [Brooklyn](../cities/brooklyn-ny.md) (7), [New York](../cities/new-york-ny.md) (7), [Buffalo](../cities/buffalo-ny.md) (6), [Albany](../cities/albany-ny.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (92), [Dental hygienists](#dental-hygienists) (74), [Dentists](#dentists) (67)
+Jump to: [Dental assistants](#dental-assistants) (104), [Dental hygienists](#dental-hygienists) (82), [Dentists](#dentists) (68)
 
 ## Dental assistants
 
-**92 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.00 and $26.07, with $24.21 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/new-york?utm_source=github&utm_medium=dental-jobs-list).
+**104 open in New York. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.00 and $26.50, with $24.40 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/new-york?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Anthony L. Jordan Health | [Dental Assistant](https://carejobs.now/jobs/anthony-l-jordan-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Rochester, NY | $21.55-$22.76/hr | Dec 30 |
+| Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Plainview, Medford and 2 more, NY | $19-$32/hr | Dec 30 |
+| Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Middletown and Monroe, NY |  | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Batavia, Commack and 7 more, NY | $15-$43/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Schenectady, Cheektowaga and 1 more, NY | $18-$38/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Lakewood, Riverhead and 17 more, NY | $13-$25/hr | Dec 30 |
+| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | White Plains, Garden City and 2 more, NY |  | Dec 30 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | New York, NY |  | Dec 29 |
-| Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Medford, Garden City and 1 more, NY | $19-$32/hr | Dec 29 |
 | Dental365 | [Dental Assistant (Part-Time)](https://carejobs.now/jobs/dental365/dental-assistant-part-time?utm_source=github&utm_medium=dental-jobs-list) | Huntington, NY | $18/HR - $21/HR | Dec 29 |
 | Dental365 | [Dental Assistant (Welcoming Bonus)](https://carejobs.now/jobs/dental365/dental-assistant-welcoming-bonus?utm_source=github&utm_medium=dental-jobs-list) | Bellmore, NY | $20-$30/hr | Dec 29 |
 | Oak Orchard Community Health Center | [Dental Assistant](https://carejobs.now/jobs/oak-orchard-community-health-center/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Brockport and Albion, NY | $21-$22/hr | Dec 29 |
-| Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Middletown and Monroe, NY |  | Dec 29 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Batavia, Commack and 7 more, NY | $15-$43/hr | Dec 29 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Riverhead, Rochester and 16 more, NY | $13-$25/hr | Dec 29 |
 | PDS Management Services | [Entry Level Dental Assistant - Albany, NY](https://carejobs.now/jobs/pds-management-services/entry-level-dental-assistant-albany-ny?utm_source=github&utm_medium=dental-jobs-list) | Albany, NY | $18-$21/hr | Dec 29 |
 | OLV Human Services | [Dental Assistant](https://carejobs.now/jobs/olv-human-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lackawanna, NY | $20.00-$29.00 per hour | Dec 28 |
-| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Schenectady, Cheektowaga and 1 more, NY | $18-$38/hr | Dec 28 |
-| The Smilist | [Dental Assistant](https://carejobs.now/jobs/the-smilist/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Woodside, Central Square and 11 more, NY | $20-$33/hr | Dec 28 |
+| The Smilist | [Dental Assistant](https://carejobs.now/jobs/the-smilist/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Woodside, Central Square and 10 more, NY | $20-$33/hr | Dec 28 |
 | Premier Care Dental Management | [Dental Assistant (Pediatrics)](https://carejobs.now/jobs/premier-care-dental-management/dental-assistant-pediatrics?utm_source=github&utm_medium=dental-jobs-list) | Plainview and Port Washington, NY | $22-$26/hr | Dec 23 |
 | Premier Care Dental Management | [Orthodontic Dental Assistant](https://carejobs.now/jobs/premier-care-dental-management/orthodontic-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Port Washington, NY | $28/HR - $34/HR | Dec 23 |
 | Premier Care Dental Management | [Registered Dental Assistant (Orthodontics)](https://carejobs.now/jobs/premier-care-dental-management/registered-dental-assistant-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | North Massapequa, NY | $28/HR - $34/HR | Dec 23 |
@@ -41,7 +43,6 @@ Jump to: [Dental assistants](#dental-assistants) (92), [Dental hygienists](#dent
 | APICHA Community Health Center | [Dental Assistant](https://carejobs.now/jobs/apicha-community-health-center/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Queens, NY | $23.48-$24.54/hr | Dec 22 |
 | Dentserv Dental Services | [Dental Assistant – Part-Time (Twice Monthly)](https://carejobs.now/jobs/dentserv-dental-services/dental-assistant-part-time-twice-monthly?utm_source=github&utm_medium=dental-jobs-list) | Niagara Falls, NY | $16-$23/hr | Dec 22 |
 | The Smilist | [Dental Assistant (Endodontics)](https://carejobs.now/jobs/the-smilist/dental-assistant-endodontics?utm_source=github&utm_medium=dental-jobs-list) | Commack, NY | $23.00-$28.00 per hour | Dec 21 |
-| Great Expressions Dental Centers | [Orthodontics Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/orthodontics-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bay Shore, NY |  | Dec 18 |
 | NYU Langone Health | [Dental Assistant - M-F 8a-4p - Float position](https://carejobs.now/jobs/nyu-langone-health/dental-assistant-m-f-8a-4p-float-position?utm_source=github&utm_medium=dental-jobs-list) | Brooklyn, NY | $52634.49/yr | Dec 17 |
 | NYU Langone Health | [Dental Assistant - M-F 9a-5p - Temp 3 months - Flatbush Brooklyn](https://carejobs.now/jobs/nyu-langone-health/dental-assistant-m-f-9a-5p-temp-3-months-flatbush-brooklyn?utm_source=github&utm_medium=dental-jobs-list) | Brooklyn, NY | $58766.87/yr | Dec 17 |
 | NYU Langone Health | [Dental Assistant - School Based Health - Floating - M-F 8a-4p](https://carejobs.now/jobs/nyu-langone-health/dental-assistant-school-based-health-floating-m-f-8a-4p?utm_source=github&utm_medium=dental-jobs-list) | Brooklyn, NY | $52634.49-$56861.47/yr | Dec 17 |
@@ -58,22 +59,22 @@ Jump to: [Dental assistants](#dental-assistants) (92), [Dental hygienists](#dent
 | The Smilist | [Dental Assistant (Orthodontics)](https://carejobs.now/jobs/the-smilist/dental-assistant-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Amherst, NY | $22.00-$26.00 per hour | Dec 14 |
 | MB2 Dental | [Orthodontic Assistant](https://carejobs.now/jobs/mb2-dental/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | East Greenbush, NY |  | Dec 12 |
 | North American Dental Group | [EFDA](https://carejobs.now/jobs/north-american-dental-group/efda?utm_source=github&utm_medium=dental-jobs-list) | Bath and Penn Yan, NY |  | Dec 11 |
+| Great Expressions Dental Centers | [Orthodontics Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/orthodontics-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bay Shore, NY |  | Dec 11 |
 | Affinity Dental Management | [Dental Assistant](https://carejobs.now/jobs/affinity-dental-management/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Yonkers and Smithtown, NY | $20-$28/hr | Dec 10 |
-| Affordable Dentures & Implants | [Dental Assistant / Rochester](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant-rochester?utm_source=github&utm_medium=dental-jobs-list) | Rochester, NY | $18-$24/hr | Dec 8 |
-| Northwell Health | [Certified Dental Assistant- Brooklyn, NY- Full-Time- Temp Position](https://carejobs.now/jobs/northwell-health/certified-dental-assistant-brooklyn-ny-full-time-temp-position?utm_source=github&utm_medium=dental-jobs-list) | Lake Success, NY | $28-$32/hr | Dec 7 |
 
 ## Dental hygienists
 
-**74 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.00 and $52.50, with $49.05 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/new-york?utm_source=github&utm_medium=dental-jobs-list).
+**82 open in New York. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $44.00 and $55.00, with $49.53 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/new-york?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Concierge Dental Group | [Dental Hygienist](https://carejobs.now/jobs/concierge-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Williamsville and Buffalo, NY | $40-$48/hr | Nov 19 |
+| Dental365 | [Dental Hygienist](https://carejobs.now/jobs/dental365/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Manhattan, NY | $40-$65/hr | Dec 30 |
+| OLV Human Services | [Dental Hygienist](https://carejobs.now/jobs/olv-human-services/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Lackawanna, NY | $44.00-$46.50 per hour | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Canandaigua, Rensselaer and 11 more, NY |  | Dec 30 |
 | 42 North Dental | [Dental Hygienist](https://carejobs.now/jobs/42-north-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Mount Kisco and White Plains, NY |  | Dec 29 |
 | Dental365 | [Dental Hygienist (Welcoming Bonus)](https://carejobs.now/jobs/dental365/dental-hygienist-welcoming-bonus?utm_source=github&utm_medium=dental-jobs-list) | Centereach and New City, NY | $44-$60/hr | Dec 29 |
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Canandaigua, Rensselaer and 11 more, NY |  | Dec 29 |
 | Guardian Dentistry Partners | [Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/hygienist?utm_source=github&utm_medium=dental-jobs-list) | Glenmont and Addison, NY |  | Dec 29 |
-| Dental365 | [Dental Hygienist](https://carejobs.now/jobs/dental365/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Manhattan, NY | $40-$65/hr | Dec 28 |
 | Great Expressions Dental Centers | [Dental Hygienist](https://carejobs.now/jobs/great-expressions-dental-centers/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Liberty, NY |  | Dec 28 |
 | Premier Care Dental Management | [Dental Hygienist](https://carejobs.now/jobs/premier-care-dental-management/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | New City, NY | $52-$57/hr | Dec 23 |
 | Aspen Dental | [Dental Hygienist (RDH) - Float](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-float?utm_source=github&utm_medium=dental-jobs-list) | Mohegan Lake and White Plains, NY |  | Dec 23 |
@@ -103,20 +104,20 @@ Jump to: [Dental assistants](#dental-assistants) (92), [Dental hygienists](#dent
 | The Valere Group | [Dental Hygienist](https://carejobs.now/jobs/the-valere-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | East Greenbush, NY |  | Dec 2 |
 | Tend | [Hygienist](https://carejobs.now/jobs/tend/hygienist?utm_source=github&utm_medium=dental-jobs-list) | Brooklyn, NY | $72-$92/hr | Nov 16 |
 | Dentserv Dental Services | [Dental Hygienist (RDH) – Long-Term Care Facilities](https://carejobs.now/jobs/dentserv-dental-services/dental-hygienist-rdh-long-term-care-facilities?utm_source=github&utm_medium=dental-jobs-list) | Syracuse and Watertown, NY |  | Nov 11 |
+| Phaxis | [Dental Hygienist - Deer Park, NY](https://carejobs.now/jobs/phaxis/dental-hygienist-deer-park-ny?utm_source=github&utm_medium=dental-jobs-list) | Deer Park, NY |  | Nov 10 |
 | Cornerstone Family Healthcare | [Dental Hygienist](https://carejobs.now/jobs/cornerstone-family-healthcare/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | New City, NY | $55-$60/hr | Nov 9 |
 | Hudson Headwaters Health Network | [School Based Dental Hygienist (Per Diem)](https://carejobs.now/jobs/hudson-headwaters-health-network/school-based-dental-hygienist-per-diem?utm_source=github&utm_medium=dental-jobs-list) | Queensbury, NY | $46.82/hour | Nov 5 |
 | The Valere Group | [Part-time Dental Hygienist](https://carejobs.now/jobs/the-valere-group/part-time-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Johnstown, NY | $50.00 per hour | Nov 5 |
-| LaSante Health Center | [Dental Hygienist](https://carejobs.now/jobs/lasante-health-center/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Brooklyn, NY | $40-$45/hr | Oct 29 |
-| Dentserv Dental Services | [Registered Dental Hygienist (RDH)](https://carejobs.now/jobs/dentserv-dental-services/registered-dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | East Syracuse and Rochester, NY |  | Oct 29 |
 
 ## Dentists
 
-**67 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $101.00 and $124.75, with $110.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/new-york?utm_source=github&utm_medium=dental-jobs-list).
+**68 open in New York. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $101.50 and $124.63, with $110.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/new-york?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Irondequoit, Schenectady and 12 more, NY |  | Dec 29 |
-| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Niagara Falls, Rensselaer and 3 more, NY |  | Dec 29 |
+| Amergis Healthcare Staffing | [Dentist](https://carejobs.now/jobs/amergis/dentist?utm_source=github&utm_medium=dental-jobs-list) | Marcy and Attica, NY | $70-$150/hr | Dec 30 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Irondequoit, Schenectady and 12 more, NY |  | Dec 30 |
+| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Niagara Falls, Rensselaer and 3 more, NY |  | Dec 30 |
 | Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | New York, New Rochelle and 2 more, NY |  | Dec 28 |
 | Great Expressions Dental Centers | [Dentist](https://carejobs.now/jobs/great-expressions-dental-centers/dentist?utm_source=github&utm_medium=dental-jobs-list) | Selden, Liberty and 1 more, NY |  | Dec 24 |
 | Dentserv Dental Services | [Part-Time General Dentist – Correctional Facility](https://carejobs.now/jobs/dentserv-dental-services/part-time-general-dentist-correctional-facility?utm_source=github&utm_medium=dental-jobs-list) | Mayville, Little Valley and 1 more, NY | $150/hr | Dec 18 |
@@ -141,18 +142,17 @@ Jump to: [Dental assistants](#dental-assistants) (92), [Dental hygienists](#dent
 | Affinity Dental Management | [Oral Surgeon - Concerned Dental Care of Long Island & Now Dental](https://carejobs.now/jobs/affinity-dental-management/oral-surgeon-concerned-dental-care-of-long-island-now-dental?utm_source=github&utm_medium=dental-jobs-list) | Farmingville, Smithtown and 1 more, NY |  | Nov 11 |
 | Affinity Dental Management | [Oral Surgeon - Capital District OMS](https://carejobs.now/jobs/affinity-dental-management/oral-surgeon-capital-district-oms?utm_source=github&utm_medium=dental-jobs-list) | Albany and Latham, NY |  | Nov 11 |
 | Dental Care Alliance | [General Dentist - FT or PT](https://carejobs.now/jobs/dental-care-alliance/general-dentist-ft-or-pt?utm_source=github&utm_medium=dental-jobs-list) | Lake Katrine, NY | $800 - $1200/day | Nov 5 |
-| Dentserv Dental Services | [General Dentist](https://carejobs.now/jobs/dentserv-dental-services/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Endicott, Clinton and 5 more, NY |  | Nov 5 |
+| Dentserv Dental Services | [General Dentist](https://carejobs.now/jobs/dentserv-dental-services/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Clinton, Syracuse and 4 more, NY |  | Nov 5 |
 | Dentserv Dental Services | [Part Time Dentist](https://carejobs.now/jobs/dentserv-dental-services/part-time-dentist?utm_source=github&utm_medium=dental-jobs-list) | Brooklyn, Albion and 4 more, NY | $175,000-$350,000/yr | Nov 5 |
 | American Medical Associates | [Dentist](https://carejobs.now/jobs/american-medical-associates/dentist?utm_source=github&utm_medium=dental-jobs-list) | Albany, NY | $250000/yr | Oct 29 |
 | American Medical Associates | [General Dentist](https://carejobs.now/jobs/american-medical-associates/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Kiryas Joel, NY |  | Oct 29 |
 | CalleoHealth | [Dentist Family Health Center Kingston NY](https://carejobs.now/jobs/calleohealth/dentist-family-health-center-kingston-ny?utm_source=github&utm_medium=dental-jobs-list) | Kingston, NY |  | Oct 29 |
 | CalleoHealth | [Oral Surgeon Family Health](https://carejobs.now/jobs/calleohealth/oral-surgeon-family-health?utm_source=github&utm_medium=dental-jobs-list) | Kingston, NY |  | Oct 29 |
 | Pharmko | [Part time Dentist in Plattsburgh, NY](https://carejobs.now/jobs/pharmko/part-time-dentist-in-plattsburgh-ny?utm_source=github&utm_medium=dental-jobs-list) | Plattsburgh, NY |  | Oct 29 |
+| Care For the Homeless | [Dentist (Bronx/Manhattan)](https://carejobs.now/jobs/care-for-the-homeless/dentist-bronx-manhattan?utm_source=github&utm_medium=dental-jobs-list) | New York, NY | $145000-$160000/yr | Oct 29 |
 | Oak Orchard Community Health Center | [Dentist -Mobile Dental Unit (PT)](https://carejobs.now/jobs/oak-orchard-community-health-center/dentist-mobile-dental-unit-pt?utm_source=github&utm_medium=dental-jobs-list) | Albion, NY | $88000-$107000/yr | Oct 20 |
 | Connextcare | [Dentist](https://carejobs.now/jobs/connextcare/dentist?utm_source=github&utm_medium=dental-jobs-list) | Pulaski, NY | $145000-$165000/yr | Oct 20 |
 | DOCS Health | [Full Time Dentist](https://carejobs.now/jobs/docs-health/full-time-dentist?utm_source=github&utm_medium=dental-jobs-list) | Fort Drum, NY |  | Oct 20 |
 | DOCS Health | [Part-Time Dentist](https://carejobs.now/jobs/docs-health/part-time-dentist?utm_source=github&utm_medium=dental-jobs-list) | Monticello and Fort Drum, NY |  | Oct 20 |
 | Connextcare | [Dentist, Oswego](https://carejobs.now/jobs/connextcare/dentist-oswego?utm_source=github&utm_medium=dental-jobs-list) | Oswego, NY | $145000-$165000/yr | Oct 19 |
-| Dental Care Alliance | [General Dentist - Full or Part Time 2-5 Days/Week](https://carejobs.now/jobs/dental-care-alliance/general-dentist-full-or-part-time-2-5-days-week?utm_source=github&utm_medium=dental-jobs-list) | Suffern, NY | $150,000 - $285,937/year | Oct 19 |
-| OLV Human Services | [Dentist, Per Diem](https://carejobs.now/jobs/olv-human-services/dentist-per-diem?utm_source=github&utm_medium=dental-jobs-list) | Lackawanna, NY | $102-$117/hr | Oct 13 |
 

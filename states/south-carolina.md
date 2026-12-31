@@ -1,34 +1,37 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in South Carolina (2027)"
-description: "121 open dental assistant, dental hygienist and dentist jobs in South Carolina, at SGA Dental Partners, Aspen Dental, Benevis and others, with the pay each posting states. Updated every day."
+description: "126 open dental assistant, dental hygienist and dentist jobs in South Carolina, at SGA Dental Partners, Aspen Dental, Benevis and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in South Carolina (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Greenville](../cities/greenville-sc.md) (18), [Columbia](../cities/columbia-sc.md) (11), [Myrtle Beach](../cities/myrtle-beach-sc.md) (7), [Anderson](../cities/anderson-sc.md) (6), [Charleston](../cities/charleston-sc.md) (6), [Florence](../cities/florence-sc.md) (5), [Summerville](../cities/summerville-sc.md) (5)
+By city: [Greenville](../cities/greenville-sc.md) (18), [Columbia](../cities/columbia-sc.md) (11), [Charleston](../cities/charleston-sc.md) (8), [Myrtle Beach](../cities/myrtle-beach-sc.md) (7), [Anderson](../cities/anderson-sc.md) (6), [Florence](../cities/florence-sc.md) (6), [Spartanburg](../cities/spartanburg-sc.md) (5), [Summerville](../cities/summerville-sc.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (48), [Dental hygienists](#dental-hygienists) (41), [Dentists](#dentists) (32)
+Jump to: [Dental assistants](#dental-assistants) (49), [Dental hygienists](#dental-hygienists) (40), [Dentists](#dentists) (37)
 
 ## Dental assistants
 
-**48 open in South Carolina. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.75 and $27.63, with $23.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/south-carolina?utm_source=github&utm_medium=dental-jobs-list).
+**49 open in South Carolina. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.75 and $27.75, with $23.50 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/south-carolina?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Lone Peak Dental Group | [Dental Assistant Full-Time](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-full-time?utm_source=github&utm_medium=dental-jobs-list) | Spartanburg and Myrtle Beach, SC |  | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Myrtle Beach, North Myrtle Beach and 3 more, SC | $15-$43/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | North Augusta, SC | $18-$38/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Travelers Rest and Simpsonville, SC | $13-$25/hr | Dec 30 |
+| Riccobene Associates Family Dentistry | [Dental Assistant II](https://carejobs.now/jobs/riccobene-associates-family-dentistry/dental-assistant-ii?utm_source=github&utm_medium=dental-jobs-list) | Myrtle Beach, SC |  | Dec 30 |
 | Flagship Specialty Partners | [Oral Surgery Assistant II](https://carejobs.now/jobs/flagship-specialty-partners/oral-surgery-assistant-ii?utm_source=github&utm_medium=dental-jobs-list) | Greenville, SC |  | Dec 29 |
 | Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | North Charleston, SC |  | Dec 29 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Myrtle Beach, North Myrtle Beach and 3 more, SC | $15-$43/hr | Dec 29 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Travelers Rest and Simpsonville, SC | $13-$25/hr | Dec 29 |
-| Aspen Dental | [Dental Assistant - Expanded Functions](https://carejobs.now/jobs/aspen-dental/dental-assistant-expanded-functions?utm_source=github&utm_medium=dental-jobs-list) | Murrells Inlet, SC | $16-$40/hr | Dec 29 |
+| ProCare USA | [Travel Dental Assistant - Charleston, SC](https://carejobs.now/jobs/procare-usa/travel-dental-assistant-charleston-sc?utm_source=github&utm_medium=dental-jobs-list) | Charleston, SC | $1232.8/wk | Dec 29 |
+| Wellspring One | [Travel Allied: Dental Assistant - Charleston, SC](https://carejobs.now/jobs/wellspring-one/travel-allied-dental-assistant-charleston-sc?utm_source=github&utm_medium=dental-jobs-list) | Charleston, SC | $1,218-$1,392/wk | Dec 29 |
 | Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Summerville, SC | $22-$30/hr | Dec 28 |
 | Family Dental Health | [Dental Assistant/Business Associate - Greenville, SC](https://carejobs.now/jobs/family-dental-health/dental-assistant-business-associate-greenville-sc?utm_source=github&utm_medium=dental-jobs-list) | Greenville, SC |  | Dec 28 |
-| Lone Peak Dental Group | [Dental Assistant - Full-Time](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-full-time?utm_source=github&utm_medium=dental-jobs-list) | Myrtle Beach, SC |  | Dec 23 |
 | MUSC Health | [UNIV - Dental Assistant III, Pre-Doctoral Clinics - College of Dental Medicine](https://carejobs.now/jobs/musc-health/univ-dental-assistant-iii-pre-doctoral-clinics-college-of-dental-medicine?utm_source=github&utm_medium=dental-jobs-list) | Charleston, SC |  | Dec 23 |
 | Southeast Dental Partners | [Dental Assistant](https://carejobs.now/jobs/southeast-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Fort Mill, SC |  | Dec 22 |
 | Riccobene Associates Family Dentistry | [Dental Assistant](https://carejobs.now/jobs/riccobene-associates-family-dentistry/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | North Myrtle Beach and Mount Pleasant, SC |  | Dec 21 |
@@ -39,8 +42,6 @@ Jump to: [Dental assistants](#dental-assistants) (48), [Dental hygienists](#dent
 | Union Dental Group | [Orthodontic Assistant](https://carejobs.now/jobs/union-dental-group/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Murrells Inlet and Greenville, SC | $16-$25/hr | Dec 15 |
 | Benevis | [Dental Assistant](https://carejobs.now/jobs/benevis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Columbia, SC |  | Dec 15 |
 | Flagship Specialty Partners | [Oral Surgery Assistant I](https://carejobs.now/jobs/flagship-specialty-partners/oral-surgery-assistant-i?utm_source=github&utm_medium=dental-jobs-list) | Greenville, Spartanburg and 1 more, SC |  | Dec 14 |
-| Riccobene Associates Family Dentistry | [Dental Assistant II](https://carejobs.now/jobs/riccobene-associates-family-dentistry/dental-assistant-ii?utm_source=github&utm_medium=dental-jobs-list) | Myrtle Beach, SC |  | Dec 14 |
-| Dental Dreams | [Dental Assistant - (Columbia, SC)](https://carejobs.now/jobs/dental-dreams/dental-assistant-columbia-sc?utm_source=github&utm_medium=dental-jobs-list) | Columbia, SC | $16-$18/hr | Dec 10 |
 | ProGrin Dental | [Bilingual Dental Assistant (Spanish-English) DANB Certified - iGrin Pediatric Dentistry - Boiling Springs, SC](https://carejobs.now/jobs/progrin-dental/bilingual-dental-assistant-spanish-english-danb-certified-igrin-pediatric-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Boiling Springs, SC |  | Dec 10 |
 | Affordable Dentures & Implants | [Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Charleston, Columbia and 1 more, SC |  | Dec 8 |
 | Benevis | [Part-time Orthodontic Assistant](https://carejobs.now/jobs/benevis/part-time-orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Sumter and Orangeburg, SC | $18-$27/hr | Dec 4 |
@@ -50,7 +51,7 @@ Jump to: [Dental assistants](#dental-assistants) (48), [Dental hygienists](#dent
 | Dental Dreams | [Dental Assistant - (Rock Hill)](https://carejobs.now/jobs/dental-dreams/dental-assistant-rock-hill?utm_source=github&utm_medium=dental-jobs-list) | Rock Hill, SC | $16-$19/hr | Nov 24 |
 | Chord Specialty Dental Partners | [Dental Assistant](https://carejobs.now/jobs/chord-specialty-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Greenville, SC | $18/hr | Nov 19 |
 | Union Dental Group | [Dental Assistant](https://carejobs.now/jobs/union-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Murrells Inlet, Summerville and 1 more, SC | $21-$26/hr | Nov 15 |
-| McLeod Health | [Dental Assistant (As-Needed) - Family Medicine Center - Dental](https://carejobs.now/jobs/mcleod-health/dental-assistant-as-needed-family-medicine-center-dental?utm_source=github&utm_medium=dental-jobs-list) | South Carolina |  | Nov 12 |
+| McLeod Health | [Dental Assistant (As-Needed) - Family Medicine Center - Dental](https://carejobs.now/jobs/mcleod-health/dental-assistant-as-needed-family-medicine-center-dental?utm_source=github&utm_medium=dental-jobs-list) | Florence, SC |  | Nov 12 |
 | ProGrin Dental | [Certified Dental Assistant (Pediatric Office) - Boiling Springs - Boiling Springs, SC](https://carejobs.now/jobs/progrin-dental/certified-dental-assistant-pediatric-office-boiling-springs-boiling-springs-sc?utm_source=github&utm_medium=dental-jobs-list) | Boiling Springs, SC |  | Nov 10 |
 | MUSC Health | [Dental Assistant](https://carejobs.now/jobs/musc-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Florence, SC |  | Nov 9 |
 | MUSC Health | [UNIV - Dental Assistant III, Oral & Maxillofacial Surgery - College of Dental Medicine](https://carejobs.now/jobs/musc-health/univ-dental-assistant-iii-oral-maxillofacial-surgery-college-of-dental-medicine?utm_source=github&utm_medium=dental-jobs-list) | Charleston, SC |  | Nov 5 |
@@ -60,11 +61,11 @@ Jump to: [Dental assistants](#dental-assistants) (48), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**41 open in South Carolina. Updated Dec 30, 2026.** The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/south-carolina?utm_source=github&utm_medium=dental-jobs-list).
+**40 open in South Carolina. Updated Dec 31, 2026.** The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/south-carolina?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Bluffton, Lexington and 2 more, SC |  | Dec 29 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Bluffton, Lexington and 2 more, SC |  | Dec 30 |
 | Family Dental Health | [Registered Dental Hygienist - Charleston, SC](https://carejobs.now/jobs/family-dental-health/registered-dental-hygienist-charleston-sc?utm_source=github&utm_medium=dental-jobs-list) | Charleston, SC |  | Dec 29 |
 | Family Dental Health | [Registered Dental Hygienist - Columbia, SC](https://carejobs.now/jobs/family-dental-health/registered-dental-hygienist-columbia-sc?utm_source=github&utm_medium=dental-jobs-list) | Columbia, SC |  | Dec 29 |
 | Riccobene Associates Family Dentistry | [Registered Dental Hygienist](https://carejobs.now/jobs/riccobene-associates-family-dentistry/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Greenville, Simpsonville and 3 more, SC |  | Dec 28 |
@@ -90,12 +91,12 @@ Jump to: [Dental assistants](#dental-assistants) (48), [Dental hygienists](#dent
 
 ## Dentists
 
-**32 open in South Carolina. Updated Dec 30, 2026.** The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/south-carolina?utm_source=github&utm_medium=dental-jobs-list).
+**37 open in South Carolina. Updated Dec 31, 2026.** The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/south-carolina?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Lexington and Sumter, SC |  | Dec 29 |
-| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Conway, Myrtle Beach and 3 more, SC |  | Dec 29 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Lexington and Sumter, SC |  | Dec 30 |
+| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Conway, Myrtle Beach and 3 more, SC |  | Dec 30 |
 | Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | Spartanburg, SC |  | Dec 28 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | Greenville, SC |  | Dec 17 |
 | Sage Dental | [General Dentist](https://carejobs.now/jobs/sage-dental/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | North Charleston, SC |  | Dec 16 |
@@ -112,13 +113,16 @@ Jump to: [Dental assistants](#dental-assistants) (48), [Dental hygienists](#dent
 | ProGrin Dental | [General Dentist- Anderson, SC - Anderson, SC](https://carejobs.now/jobs/progrin-dental/general-dentist-anderson-sc-anderson-sc?utm_source=github&utm_medium=dental-jobs-list) | Anderson, SC |  | Dec 8 |
 | Star Dental Partners | [General Dentist](https://carejobs.now/jobs/star-dental-partners/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Rock Hill, SC |  | Dec 4 |
 | Riccobene Associates Family Dentistry | [General Dentist](https://carejobs.now/jobs/riccobene-associates-family-dentistry/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | North Myrtle Beach, SC |  | Dec 2 |
+| Zeal Med | [Dentist - Gen/Ped - Columbia, SC](https://carejobs.now/jobs/zeal-med/dentist-gen-ped-columbia-sc?utm_source=github&utm_medium=dental-jobs-list) | Columbia, SC |  | Dec 1 |
 | SGA Dental Partners | [Dentist - Southern Oak Dental Conway](https://carejobs.now/jobs/sga-dental-partners/dentist-southern-oak-dental-conway?utm_source=github&utm_medium=dental-jobs-list) | Conway, SC | $1000/day | Nov 23 |
 | Benevis | [Oral Surgeon](https://carejobs.now/jobs/benevis/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Orangeburg, Greenville and 1 more, SC |  | Nov 18 |
 | Oral Surgery Partners | [Greenville, SC - Oral Surgeon](https://carejobs.now/jobs/oral-surgery-partners/greenville-sc-oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Greenville, SC |  | Nov 10 |
 | Oral Surgery Partners | [Charleston, SC - Oral Surgeon](https://carejobs.now/jobs/oral-surgery-partners/charleston-sc-oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Summerville, SC |  | Nov 10 |
 | Lone Peak Dental Group | [Dentist - 10K Sign-On Bonus!](https://carejobs.now/jobs/lone-peak-dental-group/dentist-10k-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Greenville, SC |  | Nov 5 |
 | Union Dental Group | [Dentist](https://carejobs.now/jobs/union-dental-group/dentist?utm_source=github&utm_medium=dental-jobs-list) | Saluda, SC |  | Nov 2 |
-| Guardian Dentistry Partners | [Dentist, $25,000 Signing Bonus](https://carejobs.now/jobs/guardian-dentistry-partners/dentist-25-000-signing-bonus?utm_source=github&utm_medium=dental-jobs-list) | Florence, SC |  | Sep 3 |
+| Guardian Dentistry Partners | [Dentist, $25,000 Signing Bonus](https://carejobs.now/jobs/guardian-dentistry-partners/dentist-25-000-signing-bonus?utm_source=github&utm_medium=dental-jobs-list) | Florence, SC |  | Oct 19 |
+| Zeal Med | [Dentist - Gen/Ped - Spartanburg, SC](https://carejobs.now/jobs/zeal-med/dentist-gen-ped-spartanburg-sc?utm_source=github&utm_medium=dental-jobs-list) | Spartanburg, SC |  | Oct 6 |
+| Zeal Med | [Dentist - Gen/Ped - Sumter, SC](https://carejobs.now/jobs/zeal-med/dentist-gen-ped-sumter-sc?utm_source=github&utm_medium=dental-jobs-list) | Sumter, SC |  | Oct 6 |
 | Riccobene Associates Family Dentistry | [Temp / Fill-In General Dentist](https://carejobs.now/jobs/riccobene-associates-family-dentistry/temp-fill-in-general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Greenville, Myrtle Beach and 1 more, SC |  | May 26 |
 | DOCS Health | [PRN-General Dentists– Supporting Military Health Readiness](https://carejobs.now/jobs/docs-health/prn-general-dentists-supporting-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | Columbia, SC |  | Apr 17 |
 | Oral Surgery Partners | [Columbia, South Carolina - Oral Surgeon](https://carejobs.now/jobs/oral-surgery-partners/columbia-south-carolina-oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Columbia, SC |  | May 23, 2025 |

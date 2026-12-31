@@ -1,15 +1,15 @@
 ---
 title: "Dental Hygienist Jobs by State (2027)"
-description: "681 open jobs for dental hygienists, by state, with the pay each posting states. Updated every day."
+description: "699 open jobs for dental hygienists, by state, with the pay each posting states. Updated every day."
 ---
 
 # Dental Hygienist Jobs by State (2027)
 
-**681 open in 43 states. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $46.00 and $60.00, with $52.10 in the middle. [All of them, with filters](https://carejobs.now/occupations/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list).
+**699 open in 44 states. Updated Dec 31, 2026.** Half of the hourly pay in the postings is between $46.00 and $60.00, with $52.35 in the middle. [All of them, with filters](https://carejobs.now/occupations/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Pay, state by state](https://carejobs.now/salaries/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) · [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -19,48 +19,49 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | State | Open jobs | Pay in the postings, an hour |
 |---|---|---|
-| [Alabama](../states/alabama.md) | 9 |  |
-| [Arizona](../states/arizona.md) | 22 | $51.13 to $53.63 |
+| [Alabama](../states/alabama.md) | 10 |  |
+| [Alaska](../states/alaska.md) | 5 |  |
+| [Arizona](../states/arizona.md) | 21 | $52.00 to $53.75 |
 | [Arkansas](../states/arkansas.md) | 11 |  |
-| [California](../states/california.md) | 41 | $52.42 to $67.13 |
-| [Colorado](../states/colorado.md) | 25 | $51.25 to $61.25 |
-| [Connecticut](../states/connecticut.md) | 17 | $46.50 to $50.00 |
-| [Delaware](../states/delaware.md) | 5 |  |
-| [Florida](../states/florida.md) | 32 | $45.63 to $47.50 |
-| [Georgia](../states/georgia.md) | 36 | $50.38 to $63.49 |
-| [Idaho](../states/idaho.md) | 9 | $47.50 to $58.80 |
+| [California](../states/california.md) | 42 | $52.50 to $67.50 |
+| [Colorado](../states/colorado.md) | 26 | $53.88 to $61.38 |
+| [Connecticut](../states/connecticut.md) | 17 | $47.38 to $50.38 |
+| [Delaware](../states/delaware.md) | 6 |  |
+| [Florida](../states/florida.md) | 32 | $44.50 to $47.50 |
+| [Georgia](../states/georgia.md) | 37 | $51.50 to $63.83 |
+| [Idaho](../states/idaho.md) | 8 | $47.50 to $58.80 |
 | [Illinois](../states/illinois.md) | 20 | $51.75 to $56.38 |
 | [Indiana](../states/indiana.md) | 22 | $42.38 to $47.88 |
-| [Iowa](../states/iowa.md) | 13 |  |
+| [Iowa](../states/iowa.md) | 15 |  |
 | [Kansas](../states/kansas.md) | 8 |  |
 | [Kentucky](../states/kentucky.md) | 21 | $38.00 to $45.63 |
 | [Louisiana](../states/louisiana.md) | 12 | $36.00 to $51.50 |
 | [Maine](../states/maine.md) | 6 |  |
 | [Maryland](../states/maryland.md) | 17 | $59.00 to $65.00 |
-| [Massachusetts](../states/massachusetts.md) | 33 | $49.37 to $57.25 |
-| [Michigan](../states/michigan.md) | 34 | $46.13 to $52.00 |
+| [Massachusetts](../states/massachusetts.md) | 33 | $49.68 to $57.13 |
+| [Michigan](../states/michigan.md) | 33 | $46.13 to $52.00 |
 | [Minnesota](../states/minnesota.md) | 49 | $58.75 to $60.00 |
 | [Mississippi](../states/mississippi.md) | 11 | $46.88 to $63.13 |
-| [Missouri](../states/missouri.md) | 21 | $46.50 to $51.25 |
-| [Nebraska](../states/nebraska.md) | 5 |  |
-| [Nevada](../states/nevada.md) | 9 |  |
+| [Missouri](../states/missouri.md) | 22 | $46.50 to $51.25 |
+| [Nebraska](../states/nebraska.md) | 7 |  |
+| [Nevada](../states/nevada.md) | 10 |  |
 | [New Hampshire](../states/new-hampshire.md) | 5 |  |
-| [New Jersey](../states/new-jersey.md) | 23 | $50.13 to $56.38 |
+| [New Jersey](../states/new-jersey.md) | 24 | $50.13 to $56.38 |
 | [New Mexico](../states/new-mexico.md) | 10 |  |
-| [New York](../states/new-york.md) | 74 | $44.00 to $52.50 |
-| [North Carolina](../states/north-carolina.md) | 39 | $40.00 to $55.00 |
+| [New York](../states/new-york.md) | 82 | $44.00 to $55.00 |
+| [North Carolina](../states/north-carolina.md) | 40 | $40.00 to $55.00 |
 | [Ohio](../states/ohio.md) | 39 | $49.00 to $52.25 |
-| [Oklahoma](../states/oklahoma.md) | 9 |  |
+| [Oklahoma](../states/oklahoma.md) | 10 |  |
 | [Oregon](../states/oregon.md) | 20 | $58.25 to $62.40 |
 | [Pennsylvania](../states/pennsylvania.md) | 48 | $39.14 to $52.00 |
 | [Rhode Island](../states/rhode-island.md) | 8 | $44.00 to $50.00 |
-| [South Carolina](../states/south-carolina.md) | 41 |  |
+| [South Carolina](../states/south-carolina.md) | 40 |  |
 | [Tennessee](../states/tennessee.md) | 19 |  |
-| [Texas](../states/texas.md) | 40 | $49.50 to $53.50 |
+| [Texas](../states/texas.md) | 41 | $48.00 to $52.50 |
 | [Utah](../states/utah.md) | 10 | $42.75 to $46.63 |
 | [Vermont](../states/vermont.md) | 9 | $50.18 to $55.93 |
 | [Virginia](../states/virginia.md) | 45 | $54.00 to $62.50 |
-| [Washington](../states/washington.md) | 27 | $57.42 to $73.75 |
+| [Washington](../states/washington.md) | 27 | $57.00 to $74.50 |
 | [Wisconsin](../states/wisconsin.md) | 31 | $49.75 to $53.75 |
 
 ## Jobs
@@ -70,8 +71,31 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Concierge Dental Group | [Dental Hygienist](https://carejobs.now/jobs/concierge-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Williamsville and Buffalo, NY | $40-$48/hr | Nov 19 |
-| 42 North Dental | [Dental Hygienist](https://carejobs.now/jobs/42-north-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | East Hartford, Ansonia and 8 more, CT |  | Dec 29 |
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Foley, AL |  | Dec 29 |
+| Amergis Healthcare Staffing | [Dental Hygienist](https://carejobs.now/jobs/amergis/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Dover and Newark, DE |  | Dec 30 |
+| American Dental Companies | [Dental Hygienist - Polk City, FL](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-polk-city-fl?utm_source=github&utm_medium=dental-jobs-list) | Polk City, FL | $36-$45/hr | Dec 30 |
+| American Dental Companies | [Dental Hygienist - South Lake Tahoe, CA](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-south-lake-tahoe-ca?utm_source=github&utm_medium=dental-jobs-list) | South Lake Tahoe, CA | $65-$70/hr | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Foley, AL |  | Dec 30 |
+| Bluestem Health | [Dental Hygienist 32 hours to 40 hours](https://carejobs.now/jobs/bluestem-health/dental-hygienist-32-hours-to-40-hours?utm_source=github&utm_medium=dental-jobs-list) | Lincoln, NE | $42-$47/hr | Dec 30 |
+| Coast Dental | [Hygienist - FL Hyde Park Full Time](https://carejobs.now/jobs/coast-dental/hygienist-fl-hyde-park-full-time?utm_source=github&utm_medium=dental-jobs-list) | Tampa, FL |  | Dec 30 |
+| Coast Dental | [Hygienist - FL Inverness 2 to 3 days](https://carejobs.now/jobs/coast-dental/hygienist-fl-inverness-2-to-3-days?utm_source=github&utm_medium=dental-jobs-list) | Inverness, FL |  | Dec 30 |
+| Coast Dental | [Hygienist - FL Ocala Full Time](https://carejobs.now/jobs/coast-dental/hygienist-fl-ocala-full-time?utm_source=github&utm_medium=dental-jobs-list) | Ocala, FL |  | Dec 30 |
+| Coast Dental | [Hygienist - GA Conyers Full Time](https://carejobs.now/jobs/coast-dental/hygienist-ga-conyers-full-time?utm_source=github&utm_medium=dental-jobs-list) | Conyers, GA |  | Dec 30 |
+| Coast Dental | [Hygienist - GA East Cobb Full Time](https://carejobs.now/jobs/coast-dental/hygienist-ga-east-cobb-full-time?utm_source=github&utm_medium=dental-jobs-list) | Marietta, GA |  | Dec 30 |
+| Coast Dental | [Hygienist - GA Marietta Trade (Monday to Thursday)](https://carejobs.now/jobs/coast-dental/hygienist-ga-marietta-trade-monday-to-thursday?utm_source=github&utm_medium=dental-jobs-list) | Marietta, GA |  | Dec 30 |
+| Community Health Care (Bridgeton, NJ) | [Dental Hygienist - RDH (Full Time)](https://carejobs.now/jobs/community-health-care-bridgeton-nj/dental-hygienist-rdh-full-time?utm_source=github&utm_medium=dental-jobs-list) | Wildwood, NJ |  | Dec 30 |
+| Community Health Care (Bridgeton, NJ) | [Hygienist- Per Diem](https://carejobs.now/jobs/community-health-care-bridgeton-nj/hygienist-per-diem?utm_source=github&utm_medium=dental-jobs-list) | Vineland, NJ |  | Dec 30 |
+| Dental365 | [Dental Hygienist](https://carejobs.now/jobs/dental365/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Stamford, CT | $40-$65/hr | Dec 30 |
+| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Wheaton, Dupo and 8 more, IL | $38-$61/hr | Dec 30 |
+| Favorite Staffing | [Registered Dental Hygienist - Kansas City, MO](https://carejobs.now/jobs/favorite-staffing/registered-dental-hygienist-kansas-city-mo?utm_source=github&utm_medium=dental-jobs-list) | Kansas City, MO |  | Dec 30 |
+| Great Expressions Dental Centers | [Dental Hygienist - Temp](https://carejobs.now/jobs/great-expressions-dental-centers/dental-hygienist-temp?utm_source=github&utm_medium=dental-jobs-list) | Monroe and Westland, MI |  | Dec 30 |
+| Iowa Primary Care Association | [Dental Hygienist Sign On Bonus](https://carejobs.now/jobs/iowa-primary-care-association/dental-hygienist-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, Council Bluffs and 1 more, IA | $57,440-$95,400/yr | Dec 30 |
+| Neighborhood Health Centers of the Lehigh Valley | [Dental Hygienist - Allentown, PA](https://carejobs.now/jobs/neighborhood-health-centers-of-the-lehigh-valley/dental-hygienist-allentown-pa?utm_source=github&utm_medium=dental-jobs-list) | Allentown, PA |  | Dec 30 |
+| OLV Human Services | [Dental Hygienist](https://carejobs.now/jobs/olv-human-services/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Lackawanna, NY | $44.00-$46.50 per hour | Dec 30 |
+| Rock Dental Brands | [Dental Hygienist - Alabaster Smiles](https://carejobs.now/jobs/rock-dental-brands/dental-hygienist-alabaster-smiles?utm_source=github&utm_medium=dental-jobs-list) | Alabaster, AL |  | Dec 30 |
+| Triangle Family Dentistry | [Dental Hygienist - $10,000 signing bonus!](https://carejobs.now/jobs/triangle-family-dentistry/dental-hygienist-10-000-signing-bonus?utm_source=github&utm_medium=dental-jobs-list) | Morrisville, NC | $55-60/hour | Dec 30 |
+| Willamette Dental Group | [Dental Hygienist](https://carejobs.now/jobs/willamette-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Nampa and Coeur d'Alene, ID | $45-$75/hr | Dec 30 |
+| Yakima Neighborhood Health Services | [Dental Hygienist - Yakima, WA](https://carejobs.now/jobs/yakima-neighborhood-health-services/dental-hygienist-yakima-wa?utm_source=github&utm_medium=dental-jobs-list) | Yakima, WA | $48-$50/hr | Dec 30 |
+| 42 North Dental | [Dental Hygienist](https://carejobs.now/jobs/42-north-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | East Hartford, Ansonia and 7 more, CT |  | Dec 29 |
 | Aspen Dental | [Dental Hygienist (RDH) - $15,000 Sign On Bonus](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-15-000-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | St. Louis, MO | $ 52-$58 /hr | Dec 29 |
 | Dental365 | [Dental Hygienist (Part-Time)](https://carejobs.now/jobs/dental365/dental-hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Woburn and Brookline, MA |  | Dec 29 |
 | Dental365 | [Dental Hygienist (Welcoming Bonus)](https://carejobs.now/jobs/dental365/dental-hygienist-welcoming-bonus?utm_source=github&utm_medium=dental-jobs-list) | Boston, MA | $44-$60/hr | Dec 29 |
@@ -80,10 +104,8 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Guardian Dentistry Partners | [Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/hygienist?utm_source=github&utm_medium=dental-jobs-list) | St. Petersburg and Tamarac, FL |  | Dec 29 |
 | Kids Dental Brands | [Dental Hygienist](https://carejobs.now/jobs/kids-dental-brands/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Gulfport, Horn Lake and 1 more, MS | $26-$40/hr | Dec 29 |
 | Salud Family Health | [Dental Hygienist - with Benefits](https://carejobs.now/jobs/salud-family-health/dental-hygienist-with-benefits?utm_source=github&utm_medium=dental-jobs-list) | Frederick, Commerce City and 2 more, CO | $86,000-$99,100/yr | Dec 29 |
-| Willamette Dental Group | [Dental Hygienist](https://carejobs.now/jobs/willamette-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Nampa and Coeur d'Alene, ID | $45-$75/hr | Dec 29 |
-| American Dental Companies | [Dental Hygienist - Phoenix, AZ](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-phoenix-az?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, AZ | $52-$55/hr | Dec 28 |
+| West Coast Dental | [RDH - Hygienist](https://carejobs.now/jobs/west-coast-dental/rdh-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Los Angeles, Pomona and 7 more, CA | $50-$85/hr | Dec 29 |
 | Aspen Dental | [Dental Hygienist Float](https://carejobs.now/jobs/aspen-dental/dental-hygienist-float?utm_source=github&utm_medium=dental-jobs-list) | Roseville, MN | $ 68-$73 /hr | Dec 28 |
-| Dental365 | [Dental Hygienist](https://carejobs.now/jobs/dental365/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Stamford, CT | $40-$65/hr | Dec 28 |
 | Great Expressions Dental Centers | [Dental Hygienist](https://carejobs.now/jobs/great-expressions-dental-centers/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Aventura, Stuart and 2 more, FL |  | Dec 28 |
 | Lumio Dental | [Ballwin Family Smiles - Registered Dental Hygienist](https://carejobs.now/jobs/lumio-dental/ballwin-family-smiles-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Ballwin, MO | $96000-$120000/yr | Dec 28 |
 | Lumio Dental | [Columbia Family Dental - Registered Dental Hygienist](https://carejobs.now/jobs/lumio-dental/columbia-family-dental-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Columbia, MO |  | Dec 28 |
@@ -98,8 +120,9 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Lumio Dental | [Willow Dental Millard - Registered Dental Hygienist](https://carejobs.now/jobs/lumio-dental/willow-dental-millard-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Millard, NE | $92000-$110000/yr | Dec 28 |
 | ProSmile | [Registered Dental Hygienist](https://carejobs.now/jobs/prosmile/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Charlotte Hall, MD | $52-$66/hr | Dec 28 |
 | Riccobene Associates Family Dentistry | [Registered Dental Hygienist](https://carejobs.now/jobs/riccobene-associates-family-dentistry/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Goldsboro, Apex and 10 more, NC |  | Dec 28 |
-| West Coast Dental | [RDH - Hygienist](https://carejobs.now/jobs/west-coast-dental/rdh-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Los Angeles, Hawthorne and 8 more, CA | $50-$85/hr | Dec 28 |
+| WSI Healthcare Personnel | [Dental Hygienist - Sterling, CO](https://carejobs.now/jobs/wsi-healthcare-personnel/dental-hygienist-sterling-co?utm_source=github&utm_medium=dental-jobs-list) | Sterling, CO | $40-$82/hr | Dec 28 |
 | Aspen Dental | [Dental Hygienist](https://carejobs.now/jobs/aspen-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Bloomingdale, IL |  | Dec 24 |
+| GHR Healthcare | [Permanent Industrial Hygienist Occupational Health - Lyon Station, PA](https://carejobs.now/jobs/ghr-healthcare-llc/permanent-industrial-hygienist-occupational-health-lyon-station-pa?utm_source=github&utm_medium=dental-jobs-list) | Lyon Station, PA |  | Dec 24 |
 | Aspen Dental | [Dental Hygienist (RDH) - Float](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-float?utm_source=github&utm_medium=dental-jobs-list) | Tallahassee and Bartow, FL |  | Dec 23 |
 | Community Dental Partners | [Dental Hygienist: Castroville](https://carejobs.now/jobs/community-dental-partners/dental-hygienist-castroville?utm_source=github&utm_medium=dental-jobs-list) | Castroville, TX | $48 / hour | Dec 23 |
 | Freedom Dental Health | [Periodontal Registered Dental Hygienist](https://carejobs.now/jobs/freedom-dental-health/periodontal-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Rehoboth and Dover, DE |  | Dec 23 |
@@ -108,18 +131,15 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Southeast Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/southeast-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Winston-Salem, Harrisburg and 5 more, NC |  | Dec 23 |
 | Aligned Dental Partners | [FT Registered Dental Hygienist (RDH) - Tucson, AZ](https://carejobs.now/jobs/aligned-dental-partners/ft-registered-dental-hygienist-rdh-tucson-az?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ |  | Dec 22 |
 | Broadlawns Medical Center | [Dental Hygienist - Dental Clinic - Full Time - 0.8FTE](https://carejobs.now/jobs/broadlawns-medical-center/dental-hygienist-dental-clinic-full-time-0-8fte?utm_source=github&utm_medium=dental-jobs-list) | Iowa |  | Dec 22 |
-| Coast Dental | [Hygienist - FL Ocala Full Time](https://carejobs.now/jobs/coast-dental/hygienist-fl-ocala-full-time?utm_source=github&utm_medium=dental-jobs-list) | Ocala, FL |  | Dec 22 |
 | Community Health Center of the North Country | [Dental Hygienist (RDH) - full-time, part-time, or per diem](https://carejobs.now/jobs/community-health-center-of-the-north-country/dental-hygienist-rdh-full-time-part-time-or-per-diem?utm_source=github&utm_medium=dental-jobs-list) | Ogdensburg, NY | $42-$48/hr | Dec 22 |
 | Dentologie | [Registered Dental Hygienist](https://carejobs.now/jobs/dentologie/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Chicago and Evanston, IL | $50-$57/hr | Dec 22 |
-| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Wheaton, Dupo and 8 more, IL | $38-$61/hr | Dec 22 |
 | Family Health Centers of Southwest Florida | [Dental Hygienist - Clinical](https://carejobs.now/jobs/family-health-centers-of-southwest-florida/dental-hygienist-clinical?utm_source=github&utm_medium=dental-jobs-list) | Port Charlotte and Fort Myers, FL |  | Dec 22 |
-| Guardian Dentistry Partners | [Dental Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Birmingham and Montgomery, AL |  | Dec 22 |
+| Guardian Dentistry Partners | [Dental Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 22 |
 | SGA Dental Partners | [Dental Hygienist - Dental Partners Americus](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-dental-partners-americus?utm_source=github&utm_medium=dental-jobs-list) | Americus, GA |  | Dec 22 |
 | SGA Dental Partners | [Dental Hygienist - Miss Lou Ferriday](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-miss-lou-ferriday?utm_source=github&utm_medium=dental-jobs-list) | Ferriday, LA | $35 - 37 / hr | Dec 22 |
 | SGA Dental Partners | [Dental Hygienist - Moberly Family Dentistry](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-moberly-family-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Moberly, MO | $50 / hr | Dec 22 |
 | SGA Dental Partners | [Dental Hygienist - PT - Outshine Family Dental - Mandeville](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-pt-outshine-family-dental-mandeville?utm_source=github&utm_medium=dental-jobs-list) | Mandeville, LA | $35 / hr | Dec 22 |
 | United Cerebral Palsy Assoc. of the North Country | [Dental Hygienist (RDH) - full-time, part-time, or per diem](https://carejobs.now/jobs/united-cerebral-palsy-assoc-of-the-north-country/dental-hygienist-rdh-full-time-part-time-or-per-diem?utm_source=github&utm_medium=dental-jobs-list) | Ogdensburg, NY | $42-$48/hr | Dec 22 |
-| Coast Dental | [Hygienist - GA Conyers Full Time](https://carejobs.now/jobs/coast-dental/hygienist-ga-conyers-full-time?utm_source=github&utm_medium=dental-jobs-list) | Conyers, GA |  | Dec 21 |
 | Denver Health | [Dental Hygienist, Medical-Dental Integration and Patient Services- Eastside Dental Clinic](https://carejobs.now/jobs/denver-health/dental-hygienist-medical-dental-integration-and-patient-services-eastside-dental-clinic?utm_source=github&utm_medium=dental-jobs-list) | Denver, CO | $80,000.00 - $120,000.00 / yr | Dec 21 |
 | Jefferson Dental & Orthodontics | [Registered Dental Hygienist](https://carejobs.now/jobs/jefferson-dental-and-orthodontics/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Houston, TX | $100000-$180000/yr | Dec 21 |
 | Kentuckiana Smile Partners | [Full-time Registered Dental Hygienist - Sacramento, CA](https://carejobs.now/jobs/kentuckiana-smile-partners/full-time-registered-dental-hygienist-sacramento-ca?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 21 |
@@ -136,13 +156,11 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Aligned Dental Partners | [Registered Dental Hygienist - El Dorado Hills, CA](https://carejobs.now/jobs/aligned-dental-partners/registered-dental-hygienist-el-dorado-hills-ca?utm_source=github&utm_medium=dental-jobs-list) | El Dorado Hills, CA |  | Dec 18 |
 | Aligned Dental Partners | [Registered Dental Hygienist - Norman, OK](https://carejobs.now/jobs/aligned-dental-partners/registered-dental-hygienist-norman-ok?utm_source=github&utm_medium=dental-jobs-list) | Norman, OK |  | Dec 18 |
 | Aligned Dental Partners | [Registered Dental Hygienist FT - Chesaning, MI](https://carejobs.now/jobs/aligned-dental-partners/registered-dental-hygienist-ft-chesaning-mi?utm_source=github&utm_medium=dental-jobs-list) | Chesaning, MI |  | Dec 18 |
-| Coast Dental | [Hygienist - FL Hyde Park Full Time](https://carejobs.now/jobs/coast-dental/hygienist-fl-hyde-park-full-time?utm_source=github&utm_medium=dental-jobs-list) | Tampa, FL |  | Dec 18 |
-| Coast Dental | [Hygienist - FL Inverness 2 to 3 days](https://carejobs.now/jobs/coast-dental/hygienist-fl-inverness-2-to-3-days?utm_source=github&utm_medium=dental-jobs-list) | Inverness, FL |  | Dec 18 |
-| Coast Dental | [Hygienist - GA East Cobb Full Time](https://carejobs.now/jobs/coast-dental/hygienist-ga-east-cobb-full-time?utm_source=github&utm_medium=dental-jobs-list) | Marietta, GA |  | Dec 18 |
 | Kentuckiana Smile Partners | [Part - Time Registered Dental Hygienist (RDH) - Park Ridge, IL](https://carejobs.now/jobs/kentuckiana-smile-partners/part-time-registered-dental-hygienist-rdh-park-ridge-il?utm_source=github&utm_medium=dental-jobs-list) | Park Ridge, IL | $50-$55/hr | Dec 18 |
 | Kentuckiana Smile Partners | [Registered Dental Hygienist (RDH) - Louisville, KY](https://carejobs.now/jobs/kentuckiana-smile-partners/registered-dental-hygienist-rdh-louisville-ky?utm_source=github&utm_medium=dental-jobs-list) | Louisville, KY | $45-$50/hr | Dec 18 |
 | Memorial Hermann Health System | [Certified Industrial Hygienist](https://carejobs.now/jobs/memorial-hermann/certified-industrial-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Houston, TX |  | Dec 18 |
 | Nationwide Children's Hospital | [Dental Hygienist Primary Care Northern Lights](https://carejobs.now/jobs/nationwide-childrens-hospital/dental-hygienist-primary-care-northern-lights?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH |  | Dec 18 |
+| SEARHC | [DENTAL HYGIENIST - Juneau, AK](https://carejobs.now/jobs/searhc/dental-hygienist-juneau-ak?utm_source=github&utm_medium=dental-jobs-list) | Juneau, AK |  | Dec 18 |
 | SGA Dental Partners | [Dental Hygienist - Part Time - Ressler Dental](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-part-time-ressler-dental?utm_source=github&utm_medium=dental-jobs-list) | Delray Beach, FL | $42 - 43 / hr | Dec 18 |
 | Webster Dental Management | [Registered Dental Hygienist](https://carejobs.now/jobs/webster-dental-management/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Chicago and Skokie, IL |  | Dec 18 |
 | Aligned Dental Partners | [Full or Part - Time Registered Dental Hygienist - College Station, TX](https://carejobs.now/jobs/aligned-dental-partners/full-or-part-time-registered-dental-hygienist-college-station-tx?utm_source=github&utm_medium=dental-jobs-list) | College Station, TX |  | Dec 17 |
@@ -161,7 +179,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | 360care | [Dental Hygienist Independent Practice](https://carejobs.now/jobs/360care/dental-hygienist-independent-practice?utm_source=github&utm_medium=dental-jobs-list) | Kansas City, KS |  | Dec 16 |
 | Benevis | [Traveling Dental Hygienist](https://carejobs.now/jobs/benevis/traveling-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Dundalk, MD | $40-$85/hr | Dec 16 |
 | Big Smiles | [Registered Dental Hygienist](https://carejobs.now/jobs/big-smiles/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Miami, FL |  | Dec 16 |
-| Catalyst Dental Allies | [Registered Dental Hygienist](https://carejobs.now/jobs/catalyst-dental-allies/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Ardmore, Norman and 13 more, OK |  | Dec 16 |
+| Catalyst Dental Allies | [Registered Dental Hygienist](https://carejobs.now/jobs/catalyst-dental-allies/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Ardmore, Watonga and 13 more, OK |  | Dec 16 |
 | Gold Coast Dental | [Dental Hygienist](https://carejobs.now/jobs/gold-coast-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | San Gabriel and Fullerton, CA | $55-$65/hr | Dec 16 |
 | HealthPartners | [Dental Hygienist](https://carejobs.now/jobs/healthpartners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | White Bear Lake, Bloomington and 3 more, MN | $45.07-$61.82/hr | Dec 16 |
 | HealthRIGHT 360 | [Registered Dental Hygienist - On-Call](https://carejobs.now/jobs/healthright-360/registered-dental-hygienist-on-call?utm_source=github&utm_medium=dental-jobs-list) | San Francisco, CA | $60.06-$76.44/hr | Dec 16 |
@@ -195,8 +213,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | North American Dental Group | [Dental Hygienist - PRN Hourly Temp](https://carejobs.now/jobs/north-american-dental-group/dental-hygienist-prn-hourly-temp?utm_source=github&utm_medium=dental-jobs-list) | Toledo, OH |  | Dec 12 |
 | Star Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/star-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Winter Park, St. Augustine and 3 more, FL |  | Dec 12 |
 | CentraCare | [Dental Hygienist](https://carejobs.now/jobs/centracare/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Willmar, MN | $39.57-$59.35/hr | Dec 11 |
-| Great Expressions Dental Centers | [Dental Hygienist - Temp](https://carejobs.now/jobs/great-expressions-dental-centers/dental-hygienist-temp?utm_source=github&utm_medium=dental-jobs-list) | Westland, MI |  | Dec 11 |
-| Guardian Dentistry Partners | [Dental Hygienist - $5,000 Sign On](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-5-000-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Opelika, AL | $33-$65/hr | Dec 11 |
 | North American Dental Group | [Dental Hygienist - FT or PT](https://carejobs.now/jobs/north-american-dental-group/dental-hygienist-ft-or-pt?utm_source=github&utm_medium=dental-jobs-list) | Frankfort and Lebanon, IN |  | Dec 11 |
 | North American Dental Group | [Dental Hygienist - Part time](https://carejobs.now/jobs/north-american-dental-group/dental-hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Milford, CT |  | Dec 11 |
 | North American Dental Group | [Dental Hygienist -15k sign on](https://carejobs.now/jobs/north-american-dental-group/dental-hygienist-15k-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Penn Yan, NY |  | Dec 11 |
@@ -204,7 +220,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | PrimeCare Medical | [Dental Hygienist](https://carejobs.now/jobs/primecare-medical/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Ebnesburg, PA | $25-$30/hr | Dec 11 |
 | Professional Care Dental Services | [Dental Hygienist](https://carejobs.now/jobs/professional-care-dental-services/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Troy, NY | $35-$40/hr | Dec 11 |
 | SGA Dental Partners | [Dental Hygienist - Dental Partners Vienna](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-dental-partners-vienna?utm_source=github&utm_medium=dental-jobs-list) | Vienna, GA |  | Dec 11 |
-| Triangle Family Dentistry | [Dental Hygienist - $10,000 signing bonus!](https://carejobs.now/jobs/triangle-family-dentistry/dental-hygienist-10-000-signing-bonus?utm_source=github&utm_medium=dental-jobs-list) | Morrisville, NC | $48-$55/hr | Dec 11 |
 | Affinity Dental Management | [Dental Hygienist - $2000 Sign-On Bonus](https://carejobs.now/jobs/affinity-dental-management/dental-hygienist-2000-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Cromwell and Simsbury, CT | $45-$55/hr | Dec 10 |
 | Affinity Dental Management | [Dental Hygienist - Full-time FT and Part-time PT](https://carejobs.now/jobs/affinity-dental-management/dental-hygienist-full-time-ft-and-part-time-pt?utm_source=github&utm_medium=dental-jobs-list) | Bronx, NY | $45-50/hour | Dec 10 |
 | Affinity Dental Management | [Dental Hygienist - PT Part-Time](https://carejobs.now/jobs/affinity-dental-management/dental-hygienist-pt-part-time?utm_source=github&utm_medium=dental-jobs-list) | Avon, CT | $40-45/hour | Dec 10 |
@@ -255,17 +270,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Presbyterian Medical Services | [Dental Hygienist](https://carejobs.now/jobs/presbyterian-medical-services/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Santa Fe, NM |  | Dec 2 |
 | The Valere Group | [Dental Hygienist](https://carejobs.now/jobs/the-valere-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Denver, CO |  | Dec 2 |
 | Apple Tree Dental | [PRN Licensed Dental Hygienist](https://carejobs.now/jobs/apple-tree-dental/prn-licensed-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | St. Paul, Mounds View and 3 more, MN | $42-$66/hr | Dec 1 |
-| DOCS Health | [Dental Hygienist](https://carejobs.now/jobs/docs-health/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Luke AFB, AZ |  | Dec 1 |
-| Lone Peak Dental Group | [Dental Hygienist Part Time](https://carejobs.now/jobs/lone-peak-dental-group/dental-hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Norcross, GA |  | Dec 1 |
-| Smile Brands | [Dental Hygienist- Travel](https://carejobs.now/jobs/smile-brands/dental-hygienist-travel?utm_source=github&utm_medium=dental-jobs-list) | Farmington and Minneapolis, MN |  | Dec 1 |
-| Advocate Health | [Industrial Hygienist, Senior](https://carejobs.now/jobs/advocate-health/industrial-hygienist-senior?utm_source=github&utm_medium=dental-jobs-list) | Macon, GA | $51.05-$76.6/hr | Nov 30 |
-| Elica Health Centers | [Registered Dental Hygienist](https://carejobs.now/jobs/elica-health-centers/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA | $55-$65/hr | Nov 30 |
-| Guardian Dentistry Partners | [Dental Hygienist - $8,000 Sign On](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-8-000-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Edison Township, NJ | $55-$58/hr | Nov 30 |
-| Missouri Ozarks Community Health | [DENTAL HYGIENIST - Houston, MO](https://carejobs.now/jobs/missouri-ozarks-community-health/dental-hygienist-houston-mo?utm_source=github&utm_medium=dental-jobs-list) | Houston, MO | $30-$40/hr | Nov 30 |
-| Mosaic Dental Collective | [Dental Hygienist - Leavenworth Dental](https://carejobs.now/jobs/mosaic-dental-collective/dental-hygienist-leavenworth-dental?utm_source=github&utm_medium=dental-jobs-list) | Leavenworth, WA | $51-$62 hr | Nov 30 |
-| Mosaic Dental Collective | [Dental Hygienist - Richard Weigand, DDS](https://carejobs.now/jobs/mosaic-dental-collective/dental-hygienist-richard-weigand-dds?utm_source=github&utm_medium=dental-jobs-list) | Spokane, WA | $51.35-$61.62 /hr | Nov 30 |
-| DOCS Health | [Dental Hygienist- Full Time](https://carejobs.now/jobs/docs-health/dental-hygienist-full-time?utm_source=github&utm_medium=dental-jobs-list) | Glendale, AZ |  | Nov 27 |
-| North Star Health | [Dental Hygienist](https://carejobs.now/jobs/north-star-health/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Brattleboro, VT | $45-$52/hr | Nov 26 |
-| SWLA Center for Health Services | [Dental Hygienist](https://carejobs.now/jobs/swla-center-for-health-services/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Crowley and Lafayette, LA |  | Nov 26 |
-| HealthDrive | [Dental Hygienist](https://carejobs.now/jobs/healthdrive/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Framingham, MA |  | Nov 25 |
-| HealthDrive | [Dental Hygienist (RDH)](https://carejobs.now/jobs/healthdrive/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Newton, MA |  | Nov 25 |

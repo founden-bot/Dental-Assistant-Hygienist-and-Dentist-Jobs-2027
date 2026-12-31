@@ -5,9 +5,9 @@ description: "Open dental assistant, dental hygienist and dentist jobs at NEW Co
 
 # NEW Community Clinic: dental assistant, dental hygienist and dentist jobs (2027)
 
-**6 open dental assistant, dental hygienist and dentist jobs at NEW Community Clinic on this list. Updated Dec 30, 2026.** [NEW Community Clinic on CareJobs.Now](https://carejobs.now/employers/new-community-clinic?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**6 open dental assistant, dental hygienist and dentist jobs at NEW Community Clinic on this list. Updated Dec 31, 2026.** [NEW Community Clinic on CareJobs.Now](https://carejobs.now/employers/new-community-clinic?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
