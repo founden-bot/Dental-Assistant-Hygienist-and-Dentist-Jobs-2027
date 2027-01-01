@@ -5,9 +5,9 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Dental
 
 # Dental Dreams: dental assistant, dental hygienist and dentist jobs (2027)
 
-**20 open dental assistant, dental hygienist and dentist jobs at Dental Dreams on this list. Updated Dec 31, 2026.** [Dental Dreams on CareJobs.Now](https://carejobs.now/employers/dental-dreams?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**19 open dental assistant, dental hygienist and dentist jobs at Dental Dreams on this list. Updated Jan 1, 2027.** [Dental Dreams on CareJobs.Now](https://carejobs.now/employers/dental-dreams?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -25,7 +25,6 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Dental
 | [Dental Assistant (Belair)](https://carejobs.now/jobs/dental-dreams/dental-assistant-belair?utm_source=github&utm_medium=dental-jobs-list) | Baltimore, MD | $18-$25/hr | Dec 11 |
 | [Dentist](https://carejobs.now/jobs/dental-dreams/dentist?utm_source=github&utm_medium=dental-jobs-list) | Santa Ana, Compton and 1 more, CA | $175,000-$350,000/yr | Dec 9 |
 | [Dental Assistant - (Rock Hill)](https://carejobs.now/jobs/dental-dreams/dental-assistant-rock-hill?utm_source=github&utm_medium=dental-jobs-list) | Rock Hill, SC | $16-$19/hr | Nov 24 |
-| [Dental Assistant (North Ave)](https://carejobs.now/jobs/dental-dreams/dental-assistant-north-ave?utm_source=github&utm_medium=dental-jobs-list) | Chicago, IL | $17.05-$18/hr | Nov 19 |
 | [Dental Assistant (Lawrence)](https://carejobs.now/jobs/dental-dreams/dental-assistant-lawrence?utm_source=github&utm_medium=dental-jobs-list) | Lawrence, MA | $22-$25/hr | Nov 17 |
 | [DANB Dental Assistant (Coors)](https://carejobs.now/jobs/dental-dreams/danb-dental-assistant-coors?utm_source=github&utm_medium=dental-jobs-list) | Albuquerque, NM | $20-$28/hr | Nov 16 |
 | [Dental Assistant (Edmondson)](https://carejobs.now/jobs/dental-dreams/dental-assistant-edmondson?utm_source=github&utm_medium=dental-jobs-list) | Baltimore, MD | $18-$25/hr | Nov 11 |

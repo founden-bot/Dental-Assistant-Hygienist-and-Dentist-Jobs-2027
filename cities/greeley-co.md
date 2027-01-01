@@ -5,17 +5,17 @@ description: "10 open dental assistant, dental hygienist and dentist jobs in Gre
 
 # Dental Assistant, Hygienist and Dentist Jobs in Greeley, CO (2027)
 
-**10 open dental assistant, dental hygienist and dentist jobs in Greeley, CO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Colorado: [dental assistants](https://carejobs.now/occupations/dental-assistant/colorado?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/colorado?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/colorado?utm_source=github&utm_medium=dental-jobs-list).
+**10 open dental assistant, dental hygienist and dentist jobs in Greeley, CO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Colorado: [dental assistants](https://carejobs.now/occupations/dental-assistant/colorado?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/colorado?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/colorado?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Colorado](../states/colorado.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 31 |
+| Hero Practice Services | [Orthodontic Assistant](https://carejobs.now/jobs/hero-practice-services/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | $17.50-$31/hr | Dec 31 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 30 |
-| Hero Practice Services | [Orthodontic Assistant](https://carejobs.now/jobs/hero-practice-services/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | $17.50-$31/hr | Dec 14 |
 | Sunrise Community Health | [Dental Assistant](https://carejobs.now/jobs/sunrise-community-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $19.11-$25.29/hr | Dec 7 |
 | Lone Peak Dental Group | [Dental Assistant Part Time](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-part-time?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 4 |
 | CorrHealth | [PT Dentist - in Fort Collins - Greeley, CO](https://carejobs.now/jobs/corrhealth/pt-dentist-in-fort-collins-greeley-co?utm_source=github&utm_medium=dental-jobs-list) | $120-$125/hr | Nov 16 |

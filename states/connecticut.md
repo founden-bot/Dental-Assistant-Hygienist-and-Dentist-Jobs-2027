@@ -7,7 +7,7 @@ description: "89 open dental assistant, dental hygienist and dentist jobs in Con
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,21 +17,22 @@ Jump to: [Dental assistants](#dental-assistants) (35), [Dental hygienists](#dent
 
 ## Dental assistants
 
-**35 open in Connecticut. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.88 and $28.00, with $27.00 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/connecticut?utm_source=github&utm_medium=dental-jobs-list).
+**35 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $24.00 and $28.00, with $27.00 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/connecticut?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Dental Assistant](https://carejobs.now/jobs/amergis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Danbury, CT |  | Jan 1 |
+| MAX Surgical Specialty Management | [Surgical Dental Assistant](https://carejobs.now/jobs/max-surgical-specialty-management/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | New Canaan, CT | $18-$36/hr | Dec 31 |
+| Archway Dental Partners | [Dental Assistant](https://carejobs.now/jobs/archway-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | West Hartford, Danbury and 8 more, CT | $20-$28/hr | Dec 31 |
+| Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Guilford and Stamford, CT | $19-$32/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Manchester, Glastonbury and 3 more, CT | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Aspen and Bristol, CT | $18-$38/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Killingly, CT | $13-$25/hr | Dec 31 |
+| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Newington, CT |  | Dec 31 |
 | 42 North Dental | [Dental Assistant](https://carejobs.now/jobs/42-north-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Torrington, East Hartford and 4 more, CT | $20-$35/hr | Dec 30 |
 | Talent4Health | [Travel Dental Assistant](https://carejobs.now/jobs/talent4health/travel-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Danbury, CT | $1,773 - $1,866/week | Dec 30 |
-| Amergis Healthcare Staffing | [Dental Assistant](https://carejobs.now/jobs/amergis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Danbury, CT |  | Dec 30 |
-| Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Stamford and Guilford, CT | $19-$32/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Manchester, Glastonbury and 3 more, CT | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Aspen and Bristol, CT | $18-$38/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Killingly, CT | $13-$25/hr | Dec 30 |
-| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Newington, CT |  | Dec 30 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Mansfield and Fairfield, CT |  | Dec 29 |
 | 42 North Dental | [Traveling Oral Surgery Dental Assistant](https://carejobs.now/jobs/42-north-dental/traveling-oral-surgery-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Newington, CT | $33 - $37/hour | Dec 29 |
-| MAX Surgical Specialty Management | [Surgical Dental Assistant](https://carejobs.now/jobs/max-surgical-specialty-management/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | New Canaan, CT | $18-$36/hr | Dec 22 |
 | North American Dental Group | [Dental Assistant](https://carejobs.now/jobs/north-american-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Ridgefield, Tolland and 2 more, CT |  | Dec 17 |
 | MB2 Dental | [Dental Assistant](https://carejobs.now/jobs/mb2-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Branford, West Haven and 2 more, CT |  | Dec 17 |
 | Dental Care Alliance | [Dental Assistant](https://carejobs.now/jobs/dental-care-alliance/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Fairfield and Bethel, CT |  | Dec 17 |
@@ -40,14 +41,13 @@ Jump to: [Dental assistants](#dental-assistants) (35), [Dental hygienists](#dent
 | DOCS Health | [Dental Assistant](https://carejobs.now/jobs/docs-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Niantic and Danbury, CT |  | Dec 15 |
 | Benevis | [Dental Assistant](https://carejobs.now/jobs/benevis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hartford, CT |  | Dec 15 |
 | Benevis | [Lead Dental Assistant](https://carejobs.now/jobs/benevis/lead-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | New Britain, CT |  | Dec 14 |
-| Southwest Community Health Center | [Dental Assistant](https://carejobs.now/jobs/southwest-community-health-center/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bridgeport, CT | $23.5/hr | Dec 14 |
+| Southwest Community Health Center | [Dental Assistant](https://carejobs.now/jobs/southwest-community-health-center/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bridgeport, CT | $23.5-$26/hr | Dec 14 |
 | Affinity Dental Management | [Dental Assistant](https://carejobs.now/jobs/affinity-dental-management/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Avon and East Haddam, CT | $20-$28/hr | Dec 10 |
 | Northwell Health | [Dental Assistant - FlexStaff Contract](https://carejobs.now/jobs/northwell-health/dental-assistant-flexstaff-contract?utm_source=github&utm_medium=dental-jobs-list) | Danbury, CT | $35/hr | Dec 3 |
 | Phaxis | [Dental Assistant - Contract Position! - Danbury, CT](https://carejobs.now/jobs/phaxis/dental-assistant-contract-position-danbury-ct?utm_source=github&utm_medium=dental-jobs-list) | Danbury, CT | $33 to $36 per hour | Dec 1 |
 | Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Trumbull, CT |  | Nov 25 |
-| Archway Dental Partners | [Dental Assistant](https://carejobs.now/jobs/archway-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Danbury, Hartford County and 7 more, CT | $20-$28/hr | Nov 24 |
 | 42 North Dental | [Traveling Orthodontic Dental Assistant](https://carejobs.now/jobs/42-north-dental/traveling-orthodontic-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bloomfield, CT | $20-$34/hr | Nov 10 |
-| Archway Dental Partners | [Pediatric Dental Assistant](https://carejobs.now/jobs/archway-dental-partners/pediatric-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Danbury, CT | $20-$25/hr | Oct 27 |
+| Archway Dental Partners | [Pediatric Dental Assistant](https://carejobs.now/jobs/archway-dental-partners/pediatric-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Danbury, CT | $20-$25/hr | Oct 28 |
 | Yale New Haven Health | [Dental Assistant](https://carejobs.now/jobs/yale-new-haven-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | New Haven, CT | $18.09-$36.62/hr | Oct 21 |
 | Dental Care Alliance | [Regional Dental Assistant](https://carejobs.now/jobs/dental-care-alliance/regional-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bethel, CT |  | Oct 19 |
 | UCFS Healthcare | [Lead Dental Assistant](https://carejobs.now/jobs/ucfs-healthcare/lead-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Norwich, CT | $53000-$55000/yr | Oct 16 |
@@ -56,14 +56,14 @@ Jump to: [Dental assistants](#dental-assistants) (35), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**17 open in Connecticut. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $47.38 and $50.38, with $50.00 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/connecticut?utm_source=github&utm_medium=dental-jobs-list).
+**17 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.38 and $50.38, with $50.00 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/connecticut?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Dental365 | [Dental Hygienist](https://carejobs.now/jobs/dental365/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Stamford, CT | $40-$65/hr | Dec 30 |
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Manchester and Mansfield, CT |  | Dec 30 |
+| Archway Dental Partners | [Dental Hygienist (RDH)](https://carejobs.now/jobs/archway-dental-partners/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Newtown, Branford and 6 more, CT | $45-$60/hr | Dec 31 |
+| Dental365 | [Dental Hygienist](https://carejobs.now/jobs/dental365/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Stamford, CT | $40-$65/hr | Dec 31 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Manchester and Mansfield, CT |  | Dec 31 |
 | 42 North Dental | [Dental Hygienist](https://carejobs.now/jobs/42-north-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | East Hartford, Ansonia and 7 more, CT |  | Dec 29 |
-| Archway Dental Partners | [Dental Hygienist (RDH)](https://carejobs.now/jobs/archway-dental-partners/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Branford, Wallingford and 5 more, CT | $45-$60/hr | Dec 17 |
 | Smile Brands | [Dental Hygienist](https://carejobs.now/jobs/smile-brands/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Bristol, Shelton and 1 more, CT |  | Dec 16 |
 | North American Dental Group | [Dental Hygienist - Part time](https://carejobs.now/jobs/north-american-dental-group/dental-hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Milford, CT |  | Dec 11 |
 | Affinity Dental Management | [Dental Hygienist - PT Part-Time](https://carejobs.now/jobs/affinity-dental-management/dental-hygienist-pt-part-time?utm_source=github&utm_medium=dental-jobs-list) | Avon, CT | $40-45/hour | Dec 10 |
@@ -71,19 +71,19 @@ Jump to: [Dental assistants](#dental-assistants) (35), [Dental hygienists](#dent
 | North American Dental Group | [Dental Hygienist - Full Time](https://carejobs.now/jobs/north-american-dental-group/dental-hygienist-full-time?utm_source=github&utm_medium=dental-jobs-list) | Northford, CT |  | Nov 13 |
 | Trinity Health | [Dental Hygienist FT Days](https://carejobs.now/jobs/trinity-health/dental-hygienist-ft-days?utm_source=github&utm_medium=dental-jobs-list) | Hartford, CT | $33.10 - $52.95 per hour | Oct 28 |
 | North American Dental Group | [Hygienist - Part Time](https://carejobs.now/jobs/north-american-dental-group/hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Ridgefield, CT |  | Oct 23 |
-| Archway Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/archway-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Danbury, West Hartford and 4 more, CT | $45-$56/hr | Oct 20 |
+| Archway Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/archway-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Danbury, Windsor Locks and 4 more, CT | $45-$56/hr | Oct 20 |
 | Archway Dental Partners | [Enfield -Dental Hygienist Opportunity/ Full-time or Part-time](https://carejobs.now/jobs/archway-dental-partners/enfield-dental-hygienist-opportunity-full-time-or-part-time?utm_source=github&utm_medium=dental-jobs-list) | Enfield, CT | $45-$55/hr | Oct 20 |
 | Southwest Community Health Center | [Dental Hygienist](https://carejobs.now/jobs/southwest-community-health-center/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Bridgeport, CT | $85000/yr | Oct 6 |
 | Affinity Dental Management | [Dental Hygienist - Temporary](https://carejobs.now/jobs/affinity-dental-management/dental-hygienist-temporary?utm_source=github&utm_medium=dental-jobs-list) | Cromwell, Simsbury and 2 more, CT | $35-$58/hr | Aug 17, 2023 |
 
 ## Dentists
 
-**37 open in Connecticut. Updated Dec 31, 2026.** The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/connecticut?utm_source=github&utm_medium=dental-jobs-list).
+**37 open in Connecticut. Updated Jan 1, 2027.** The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/connecticut?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Norwalk, Lisbon and 1 more, CT |  | Dec 30 |
-| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Hartford, Manchester and 2 more, CT |  | Dec 30 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Norwalk, Lisbon and 1 more, CT |  | Dec 31 |
+| Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Hartford, Glastonbury and 2 more, CT |  | Dec 30 |
 | Dental365 | [General Dentist](https://carejobs.now/jobs/dental365/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Guilford, CT | $150,000-$500,000/yr | Dec 28 |
 | Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | Newington, CT |  | Dec 28 |
 | The MedServ Group | [Part-Time Mobile Dentist](https://carejobs.now/jobs/the-medserv-group/part-time-mobile-dentist?utm_source=github&utm_medium=dental-jobs-list) | Redding, Cromwell and 9 more, CT | $125.00 per hour | Dec 18 |

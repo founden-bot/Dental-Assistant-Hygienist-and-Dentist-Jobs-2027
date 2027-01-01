@@ -1,13 +1,13 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in San Antonio, TX (2027)"
-description: "14 open dental assistant, dental hygienist and dentist jobs in San Antonio, Texas, with the pay each posting states. Updated every day."
+description: "13 open dental assistant, dental hygienist and dentist jobs in San Antonio, Texas, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in San Antonio, TX (2027)
 
-**14 open dental assistant, dental hygienist and dentist jobs in San Antonio, TX, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Texas: [dental assistants](https://carejobs.now/occupations/dental-assistant/texas?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/texas?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/texas?utm_source=github&utm_medium=dental-jobs-list).
+**13 open dental assistant, dental hygienist and dentist jobs in San Antonio, TX, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Texas: [dental assistants](https://carejobs.now/occupations/dental-assistant/texas?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/texas?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/texas?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Texas](../states/texas.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -21,7 +21,6 @@ description: "14 open dental assistant, dental hygienist and dentist jobs in San
 | Peak Dental Services | [Registered Dental Assistant (RDA)](https://carejobs.now/jobs/peak-dental-services/registered-dental-assistant-rda?utm_source=github&utm_medium=dental-jobs-list) | $20-$26/hr | Dec 17 |
 | Smile Brands | [Dental Assistant](https://carejobs.now/jobs/smile-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 16 |
 | DOCS Health | [Dental Assistant](https://carejobs.now/jobs/docs-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 15 |
-| MB2 Dental | [Orthodontic Assistant](https://carejobs.now/jobs/mb2-dental/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 12 |
 | Star Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/star-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 12 |
 | The Airway Dentists | [Dentist- San Antonio](https://carejobs.now/jobs/the-airway-dentists/dentist-san-antonio?utm_source=github&utm_medium=dental-jobs-list) | $125000-$400000/yr | Nov 19 |
 | UT Health San Antonio | [General Dentist (General Dentistry Practice)](https://carejobs.now/jobs/ut-health-san-antonio/general-dentist-general-dentistry-practice?utm_source=github&utm_medium=dental-jobs-list) |  | Nov 18 |

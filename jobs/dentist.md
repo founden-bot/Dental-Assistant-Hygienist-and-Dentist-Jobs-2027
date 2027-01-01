@@ -1,15 +1,15 @@
 ---
 title: "Dentist Jobs by State (2027)"
-description: "965 open jobs for dentists, by state, with the pay each posting states. Updated every day."
+description: "968 open jobs for dentists, by state, with the pay each posting states. Updated every day."
 ---
 
 # Dentist Jobs by State (2027)
 
-**965 open in 47 states. Updated Dec 31, 2026.** Half of the hourly pay in the postings is between $58.13 and $122.50, with $92.25 in the middle. [All of them, with filters](https://carejobs.now/occupations/dentist?utm_source=github&utm_medium=dental-jobs-list).
+**968 open in 47 states. Updated Jan 1, 2027.** Half of the hourly pay in the postings is between $58.13 and $122.50, with $92.25 in the middle. [All of them, with filters](https://carejobs.now/occupations/dentist?utm_source=github&utm_medium=dental-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Pay, state by state](https://carejobs.now/salaries/dentist?utm_source=github&utm_medium=dental-jobs-list) · [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -27,20 +27,20 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [Colorado](../states/colorado.md) | 35 |  |
 | [Connecticut](../states/connecticut.md) | 37 |  |
 | [Delaware](../states/delaware.md) | 5 |  |
-| [Florida](../states/florida.md) | 69 |  |
-| [Georgia](../states/georgia.md) | 61 |  |
+| [Florida](../states/florida.md) | 70 |  |
+| [Georgia](../states/georgia.md) | 60 |  |
 | [Idaho](../states/idaho.md) | 14 |  |
-| [Illinois](../states/illinois.md) | 38 |  |
+| [Illinois](../states/illinois.md) | 39 |  |
 | [Indiana](../states/indiana.md) | 34 |  |
 | [Iowa](../states/iowa.md) | 15 |  |
-| [Kansas](../states/kansas.md) | 26 |  |
+| [Kansas](../states/kansas.md) | 27 |  |
 | [Kentucky](../states/kentucky.md) | 24 |  |
 | [Louisiana](../states/louisiana.md) | 27 |  |
 | [Maine](../states/maine.md) | 7 |  |
 | [Maryland](../states/maryland.md) | 43 |  |
 | [Massachusetts](../states/massachusetts.md) | 45 |  |
 | [Michigan](../states/michigan.md) | 35 |  |
-| [Minnesota](../states/minnesota.md) | 31 | $79.50 to $95.00 |
+| [Minnesota](../states/minnesota.md) | 32 | $79.50 to $95.00 |
 | [Mississippi](../states/mississippi.md) | 30 |  |
 | [Missouri](../states/missouri.md) | 36 |  |
 | [Nebraska](../states/nebraska.md) | 8 |  |
@@ -51,21 +51,21 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [New York](../states/new-york.md) | 68 | $101.50 to $124.63 |
 | [North Carolina](../states/north-carolina.md) | 48 |  |
 | [North Dakota](../states/north-dakota.md) | 8 |  |
-| [Ohio](../states/ohio.md) | 54 |  |
-| [Oklahoma](../states/oklahoma.md) | 21 |  |
+| [Ohio](../states/ohio.md) | 53 |  |
+| [Oklahoma](../states/oklahoma.md) | 20 |  |
 | [Oregon](../states/oregon.md) | 19 |  |
 | [Pennsylvania](../states/pennsylvania.md) | 49 |  |
 | [Rhode Island](../states/rhode-island.md) | 8 |  |
 | [South Carolina](../states/south-carolina.md) | 37 |  |
 | [South Dakota](../states/south-dakota.md) | 5 |  |
-| [Tennessee](../states/tennessee.md) | 34 |  |
+| [Tennessee](../states/tennessee.md) | 33 |  |
 | [Texas](../states/texas.md) | 96 |  |
 | [Utah](../states/utah.md) | 16 |  |
 | [Vermont](../states/vermont.md) | 11 |  |
-| [Virginia](../states/virginia.md) | 38 |  |
+| [Virginia](../states/virginia.md) | 40 |  |
 | [Washington](../states/washington.md) | 31 |  |
 | [West Virginia](../states/west-virginia.md) | 8 |  |
-| [Wisconsin](../states/wisconsin.md) | 33 |  |
+| [Wisconsin](../states/wisconsin.md) | 34 |  |
 
 ## Jobs
 
@@ -74,8 +74,18 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mosaic Dental Collective | [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 15 |
+| The University of Kansas Health System | [Dentist](https://carejobs.now/jobs/the-university-of-kansas-health-system/dentist?utm_source=github&utm_medium=dental-jobs-list) | Westwood, KS |  | Jan 1 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, Dothan and 2 more, AL |  | Dec 31 |
+| Children's Dental FunZone | [Dentist](https://carejobs.now/jobs/childrens-dental-funzone/dentist?utm_source=github&utm_medium=dental-jobs-list) | Van Nuys, Colton and 5 more, CA | $900 - $1,200/day | Dec 31 |
+| Dental365 | [General Dentist (Part-Time)](https://carejobs.now/jobs/dental365/general-dentist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Brookline, MA | $150,000/year - $500,000/year | Dec 31 |
+| Dentologie | [Associate Dentist](https://carejobs.now/jobs/dentologie/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Chicago, IL |  | Dec 31 |
+| Dentologie | [General Dentist](https://carejobs.now/jobs/dentologie/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Chicago, IL |  | Dec 31 |
+| Excel Dental | [Associate Dentist- $900 a day- Experience required](https://carejobs.now/jobs/excel-dental/associate-dentist-900-a-day-experience-required?utm_source=github&utm_medium=dental-jobs-list) | Methuen, MA |  | Dec 31 |
+| Great Expressions Dental Centers | [Dentist](https://carejobs.now/jobs/great-expressions-dental-centers/dentist?utm_source=github&utm_medium=dental-jobs-list) | Port St. Lucie, Zephyrhills and 3 more, FL |  | Dec 31 |
+| Native Health | [Dentist - Temporary Full-time](https://carejobs.now/jobs/native-health/dentist-temporary-full-time?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, AZ |  | Dec 31 |
+| Sadler Health Center | [Dentist](https://carejobs.now/jobs/sadler-health-center/dentist?utm_source=github&utm_medium=dental-jobs-list) | Loysville, PA |  | Dec 31 |
+| UnitedHealth Group | [Dentist - Analytics Patient Safety Dental Consultant - Veterans Administration CCS - Remote](https://carejobs.now/jobs/unitedhealth-group/dentist-analytics-patient-safety-dental-consultant-veterans-administration-ccs-remote?utm_source=github&utm_medium=dental-jobs-list) | La Crosse, WI | $160,000 - $300,000/year | Dec 31 |
 | Amergis Healthcare Staffing | [Dentist](https://carejobs.now/jobs/amergis/dentist?utm_source=github&utm_medium=dental-jobs-list) | Delta and Cañon City, CO | $70-$150/hr | Dec 30 |
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, Dothan and 2 more, AL |  | Dec 30 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Auburn and Birmingham, AL |  | Dec 30 |
 | Astrya Global | [Locum Physician - Dentist](https://carejobs.now/jobs/astrya-global/locum-physician-dentist?utm_source=github&utm_medium=dental-jobs-list) | Imperial, CA |  | Dec 30 |
 | Community Health Care (Bridgeton, NJ) | [Dentist (Full Time)](https://carejobs.now/jobs/community-health-care-bridgeton-nj/dentist-full-time?utm_source=github&utm_medium=dental-jobs-list) | Bridgeton, NJ |  | Dec 30 |
@@ -111,8 +121,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Specialty Dental Brands | [Lead Surgical Assistant at Arizona Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/lead-surgical-assistant-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ | $25 - $29/hour | Dec 28 |
 | Specialty Dental Brands | [Patient Coordinator at Arizona Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/patient-coordinator-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | Oro Valley and Tucson, AZ | $18.50 - $20.50/hour | Dec 28 |
 | Aria Care Partners | [Mobile Dentist - Upcoming Opportunity](https://carejobs.now/jobs/aria-care-partners/mobile-dentist-upcoming-opportunity?utm_source=github&utm_medium=dental-jobs-list) | Overland Park, KS |  | Dec 24 |
-| Dentologie | [Associate Dentist](https://carejobs.now/jobs/dentologie/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Chicago, IL |  | Dec 24 |
-| Great Expressions Dental Centers | [Dentist](https://carejobs.now/jobs/great-expressions-dental-centers/dentist?utm_source=github&utm_medium=dental-jobs-list) | Port St. Lucie, Zephyrhills and 3 more, FL |  | Dec 24 |
 | Guardian Dentistry Partners | [General Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Haddonfield, NJ |  | Dec 24 |
 | Advantage Dental+ | [PRN Dentist](https://carejobs.now/jobs/advantage-dental/prn-dentist?utm_source=github&utm_medium=dental-jobs-list) | Gold Beach, OR |  | Dec 23 |
 | Gold Coast Dental | [Associate Dentist](https://carejobs.now/jobs/gold-coast-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Rancho Santa Margarita, Canoga Park and 7 more, CA |  | Dec 23 |
@@ -121,6 +129,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Triad Adult & Pediatric Medicine | [General Dentist (PRN)](https://carejobs.now/jobs/triad-adult-and-pediatric-medicine/general-dentist-prn?utm_source=github&utm_medium=dental-jobs-list) | High Point, NC |  | Dec 23 |
 | Wave Dental Professionals | [Dentist](https://carejobs.now/jobs/wave-dental-professionals/dentist?utm_source=github&utm_medium=dental-jobs-list) | Marietta, GA |  | Dec 23 |
 | btyDENTAL | [Associate Dentist](https://carejobs.now/jobs/btydental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Bellevue, University Place and 2 more, WA |  | Dec 23 |
+| Cell Staff | [Dentist - General & Specialized - Victoria, VA](https://carejobs.now/jobs/cell-staff/dentist-general-specialized-victoria-va?utm_source=github&utm_medium=dental-jobs-list) | Victoria, VA |  | Dec 22 |
 | Coast Dental | [General Dentist - Town 'n' Country](https://carejobs.now/jobs/coast-dental/general-dentist-town-n-country?utm_source=github&utm_medium=dental-jobs-list) | Tampa, FL |  | Dec 22 |
 | Cross Country Healthcare | [Locum Tenens Dentist - General Dentistry - Martinsville, VA](https://carejobs.now/jobs/cross-country-healthcare/locum-tenens-dentist-general-dentistry-martinsville-va?utm_source=github&utm_medium=dental-jobs-list) | Martinsville, VA |  | Dec 22 |
 | Cross Country Healthcare | [Locum Tenens Dentist - General Dentistry - St. Clairsville, OH](https://carejobs.now/jobs/cross-country-healthcare/locum-tenens-dentist-general-dentistry-st-clairsville-oh?utm_source=github&utm_medium=dental-jobs-list) | St. Clairsville, OH |  | Dec 22 |
@@ -129,12 +138,12 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | SEARHC | [Dentist - Juneau, AK](https://carejobs.now/jobs/searhc/dentist-juneau-ak?utm_source=github&utm_medium=dental-jobs-list) | Juneau, AK |  | Dec 22 |
 | Bedi Dental Group | [General Dentist - (Colchester, VT) - Colchester, VT](https://carejobs.now/jobs/bedi-dental-group/general-dentist-colchester-vt-colchester-vt?utm_source=github&utm_medium=dental-jobs-list) | Colchester, VT |  | Dec 21 |
 | Bedi Dental Group | [General Dentist - (Greater Boston, MA) - Natick, MA](https://carejobs.now/jobs/bedi-dental-group/general-dentist-greater-boston-ma-natick-ma?utm_source=github&utm_medium=dental-jobs-list) | Natick, MA |  | Dec 21 |
-| Excel Dental | [General Dentist - Experience Required](https://carejobs.now/jobs/excel-dental/general-dentist-experience-required?utm_source=github&utm_medium=dental-jobs-list) | Lowell, MA |  | Dec 21 |
 | Jefferson Dental & Orthodontics | [Traveling General Dentist - North Dallas](https://carejobs.now/jobs/jefferson-dental-and-orthodontics/traveling-general-dentist-north-dallas?utm_source=github&utm_medium=dental-jobs-list) | Carrollton, Irving and 3 more, TX | $180000-$500000/yr | Dec 21 |
 | Jefferson Dental & Orthodontics | [Traveling General Dentist - San Antonio, Texas](https://carejobs.now/jobs/jefferson-dental-and-orthodontics/traveling-general-dentist-san-antonio-texas?utm_source=github&utm_medium=dental-jobs-list) | San Antonio, TX | $180000-$500000/yr | Dec 21 |
 | Jefferson Dental & Orthodontics | [Traveling General Dentist - South Dallas](https://carejobs.now/jobs/jefferson-dental-and-orthodontics/traveling-general-dentist-south-dallas?utm_source=github&utm_medium=dental-jobs-list) | Dallas and Duncanville, TX | $180000-$500000/yr | Dec 21 |
 | MedSource Consultants | [Dentist](https://carejobs.now/jobs/medsource-consultants/dentist?utm_source=github&utm_medium=dental-jobs-list) | Kalamazoo, MI |  | Dec 21 |
 | Excel Dental | [General Dentist - $900 / Day](https://carejobs.now/jobs/excel-dental/general-dentist-900-day?utm_source=github&utm_medium=dental-jobs-list) | Methuen, MA |  | Dec 20 |
+| Optigy Group | [Dentist Opportunity in Alexandria, MN making over $260,000 - Alexandria, MN](https://carejobs.now/jobs/optigy-group/dentist-opportunity-in-alexandria-mn-making-over-260-000-alexandria-mn?utm_source=github&utm_medium=dental-jobs-list) | Alexandria, MN | $260,000/year | Dec 20 |
 | Coast Dental | [General Dentist - Alpharetta](https://carejobs.now/jobs/coast-dental/general-dentist-alpharetta?utm_source=github&utm_medium=dental-jobs-list) | Alpharetta, GA |  | Dec 18 |
 | Coast Dental | [General Dentist - Deltona (Monday & Friday)](https://carejobs.now/jobs/coast-dental/general-dentist-deltona-monday-friday?utm_source=github&utm_medium=dental-jobs-list) | Deltona, FL |  | Dec 18 |
 | Dentserv Dental Services | [Part-Time General Dentist – Correctional Facility](https://carejobs.now/jobs/dentserv-dental-services/part-time-general-dentist-correctional-facility?utm_source=github&utm_medium=dental-jobs-list) | Mayville, Little Valley and 1 more, NY | $150/hr | Dec 18 |
@@ -159,7 +168,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Sola Kids Dental | [General Dentist (Endodontic-Focused)](https://carejobs.now/jobs/sola-kids-dental/general-dentist-endodontic-focused?utm_source=github&utm_medium=dental-jobs-list) | Los Angeles, CA | $1,500 - $5,000/day | Dec 17 |
 | VitalCore Health Strategies | [Dentist (DMD, DDS)](https://carejobs.now/jobs/vitalcore-health-strategies/dentist-dmd-dds?utm_source=github&utm_medium=dental-jobs-list) | St. Joseph, MI |  | Dec 17 |
 | Western Dental | [General Dentist](https://carejobs.now/jobs/western-dental/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Vallejo, El Cerrito and 23 more, CA |  | Dec 17 |
-| Zeal Med | [Dentist - Gen/Ped - Acworth, GA](https://carejobs.now/jobs/zeal-med/dentist-gen-ped-acworth-ga?utm_source=github&utm_medium=dental-jobs-list) | Acworth, GA |  | Dec 17 |
 | Zeal Med | [Dentist - Oral and Maxillofacial Surgery - Louisville, KY](https://carejobs.now/jobs/zeal-med/dentist-oral-and-maxillofacial-surgery-louisville-ky?utm_source=github&utm_medium=dental-jobs-list) | Louisville, KY |  | Dec 17 |
 | Zeal Med | [Dentist - Oral and Maxillofacial Surgery - Paducah, KY](https://carejobs.now/jobs/zeal-med/dentist-oral-and-maxillofacial-surgery-paducah-ky?utm_source=github&utm_medium=dental-jobs-list) | Paducah, KY |  | Dec 17 |
 | AZ Cosmetic & Family Dentistry (Phoenix, AZ) | [Associate Dentist](https://carejobs.now/jobs/az-cosmetic-and-family-dentistry-phoenix-az/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, AZ |  | Dec 16 |
@@ -225,14 +233,14 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Seneca Nation Health System | [Staff Dentist](https://carejobs.now/jobs/seneca-nation-health-system/staff-dentist?utm_source=github&utm_medium=dental-jobs-list) | Salamanca, NY | $70/Hour | Dec 11 |
 | Smile Brands | [Oral Surgeon](https://carejobs.now/jobs/smile-brands/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Fresno and Alameda, CA |  | Dec 11 |
 | The Airway Dentists | [Dentist - Friendswood](https://carejobs.now/jobs/the-airway-dentists/dentist-friendswood?utm_source=github&utm_medium=dental-jobs-list) | Friendswood, TX | $125000-$400000/yr | Dec 11 |
-| VitalCore Health Strategies | [Dentist](https://carejobs.now/jobs/vitalcore-health-strategies/dentist?utm_source=github&utm_medium=dental-jobs-list) | El Dorado, Larned and 2 more, KS |  | Dec 11 |
+| VitalCore Health Strategies | [Dentist](https://carejobs.now/jobs/vitalcore-health-strategies/dentist?utm_source=github&utm_medium=dental-jobs-list) | El Dorado, Larned and 1 more, KS |  | Dec 11 |
 | Aizer Health | [General Dentist - Evening PT/FT](https://carejobs.now/jobs/aizer-health/general-dentist-evening-pt-ft?utm_source=github&utm_medium=dental-jobs-list) | Monroe, NY | $100-120 per hour | Dec 10 |
 | Benevis | [Traveling Associate Dentist](https://carejobs.now/jobs/benevis/traveling-associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Greenville, SC | $187000-$250000/yr | Dec 10 |
 | NaphCare | [Dentist - Full Time](https://carejobs.now/jobs/naphcare/dentist-full-time?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ |  | Dec 10 |
 | Premier Care Dental Management | [General Dentist](https://carejobs.now/jobs/premier-care-dental-management/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Westborough, MA | $150,000-$500,000/yr | Dec 10 |
 | Smile Brands | [Locum General Dentist](https://carejobs.now/jobs/smile-brands/locum-general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Little Rock and Fayetteville, AR |  | Dec 10 |
 | Western Dental | [Orthodontist](https://carejobs.now/jobs/western-dental/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Westerville, OH |  | Dec 10 |
-| Aspen Dental | [Oral Surgeon-DDS/DMD](https://carejobs.now/jobs/aspen-dental/oral-surgeon-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Fort Myers, Naples and 1 more, FL |  | Dec 9 |
+| Aspen Dental | [Oral Surgeon-DDS/DMD](https://carejobs.now/jobs/aspen-dental/oral-surgeon-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Fort Myers, FL |  | Dec 9 |
 | Aviva Health | [Dentist](https://carejobs.now/jobs/aviva-health/dentist?utm_source=github&utm_medium=dental-jobs-list) | Roseburg, OR | $175000-$225000/yr | Dec 9 |
 | Comprehensive Mobile Care | [Part-Time Dentist – McAllen, TX / Mission-Driven Senior Care](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-mcallen-tx-mission-driven-senior-care?utm_source=github&utm_medium=dental-jobs-list) | McAllen, TX |  | Dec 9 |
 | Dental Dreams | [Dentist](https://carejobs.now/jobs/dental-dreams/dentist?utm_source=github&utm_medium=dental-jobs-list) | Santa Ana, Compton and 1 more, CA | $175,000-$350,000/yr | Dec 9 |
@@ -265,11 +273,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Hero Practice Services | [Oral Surgeon](https://carejobs.now/jobs/hero-practice-services/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Wichita, Topeka and 1 more, KS |  | Dec 7 |
 | JWCH Institute (Wesley Health Centers) | [Dentist](https://carejobs.now/jobs/jwch-institute-wesley-health-centers/dentist?utm_source=github&utm_medium=dental-jobs-list) | Lancaster, CA | $171174-$184305/yr | Dec 7 |
 | Kids Dental Brands | [General Dentist](https://carejobs.now/jobs/kids-dental-brands/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, Tucson and 2 more, AZ |  | Dec 7 |
-| Lamoille Health Partners | [Dentist](https://carejobs.now/jobs/lamoille-health-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | Morrisville, VT | $170000-$180000/yr | Dec 7 |
-| Zeal Med | [Dentist - Gen/Ped - Lebanon, TN](https://carejobs.now/jobs/zeal-med/dentist-gen-ped-lebanon-tn?utm_source=github&utm_medium=dental-jobs-list) | Lebanon, TN |  | Dec 7 |
-| Zeal Med | [Dentist - Orthodontist - Bryan, OH](https://carejobs.now/jobs/zeal-med/dentist-orthodontist-bryan-oh?utm_source=github&utm_medium=dental-jobs-list) | Bryan, OH |  | Dec 7 |
-| Community Clinic (Northwest Arkansas) | [General Dentist (PRN)](https://carejobs.now/jobs/community-clinic-northwest-arkansas/general-dentist-prn?utm_source=github&utm_medium=dental-jobs-list) | Springdale, AR |  | Dec 6 |
-| Community Clinic (Northwest Arkansas) | [General Dentist (Part-Time)](https://carejobs.now/jobs/community-clinic-northwest-arkansas/general-dentist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Springdale, AR |  | Dec 6 |
-| Dental Care Alliance | [Oral & Maxillofacial Surgeon](https://carejobs.now/jobs/dental-care-alliance/oral-maxillofacial-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Little Rock, AR |  | Dec 5 |
-| NaphCare | [Dentist](https://carejobs.now/jobs/naphcare/dentist?utm_source=github&utm_medium=dental-jobs-list) | Atmore, Union Springs and 5 more, AL |  | Dec 5 |
-| Park Dental | [Dentist - Forest Lake](https://carejobs.now/jobs/park-dental/dentist-forest-lake?utm_source=github&utm_medium=dental-jobs-list) | Forest Lake, MN | $155,000 - $200,000/year | Dec 5 |

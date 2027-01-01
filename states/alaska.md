@@ -7,7 +7,7 @@ description: "24 open dental assistant, dental hygienist and dentist jobs in Ala
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Dental assistants](#dental-assistants) (9), [Dental hygienists](#denta
 
 ## Dental assistants
 
-**9 open in Alaska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $24.00 and $28.61, with $24.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/alaska?utm_source=github&utm_medium=dental-jobs-list).
+**9 open in Alaska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $24.00 and $28.61, with $24.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/alaska?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -33,7 +33,7 @@ Jump to: [Dental assistants](#dental-assistants) (9), [Dental hygienists](#denta
 
 ## Dental hygienists
 
-**5 open in Alaska. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/alaska?utm_source=github&utm_medium=dental-jobs-list).
+**5 open in Alaska. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/alaska?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ Jump to: [Dental assistants](#dental-assistants) (9), [Dental hygienists](#denta
 
 ## Dentists
 
-**10 open in Alaska. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/alaska?utm_source=github&utm_medium=dental-jobs-list).
+**10 open in Alaska. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/alaska?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

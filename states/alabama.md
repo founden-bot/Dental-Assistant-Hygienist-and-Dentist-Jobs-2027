@@ -1,37 +1,37 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Alabama (2027)"
-description: "63 open dental assistant, dental hygienist and dentist jobs in Alabama, at Guardian Dentistry Partners, Aspen Dental, Rock Dental Brands and others, with the pay each posting states. Updated every day."
+description: "62 open dental assistant, dental hygienist and dentist jobs in Alabama, at Guardian Dentistry Partners, Aspen Dental, Rock Dental Brands and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Alabama (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Montgomery](../cities/montgomery-al.md) (17), [Huntsville](../cities/huntsville-al.md) (7), [Birmingham](../cities/birmingham-al.md) (6), [Alabaster](../cities/alabaster-al.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (22), [Dental hygienists](#dental-hygienists) (10), [Dentists](#dentists) (31)
+Jump to: [Dental assistants](#dental-assistants) (21), [Dental hygienists](#dental-hygienists) (10), [Dentists](#dentists) (31)
 
 ## Dental assistants
 
-**22 open in Alabama. Updated Dec 31, 2026.** The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/alabama?utm_source=github&utm_medium=dental-jobs-list).
+**21 open in Alabama. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/alabama?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 29 |
 | Aria Care Partners | [Traveling Dental Assistant – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dental-assistant-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Huntsville, AL |  | Oct 20 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Opelika, AL | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Phenix City, AL | $13-$25/hr | Dec 30 |
+| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Midfield, AL |  | Jan 1 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Opelika, AL | $15-$43/hr | Dec 31 |
+| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Opelika, Foley and 1 more, AL |  | Dec 31 |
 | Aspen Dental | [Dental Assistant - Expanded Functions](https://carejobs.now/jobs/aspen-dental/dental-assistant-expanded-functions?utm_source=github&utm_medium=dental-jobs-list) | Foley, AL | $16-$40/hr | Dec 30 |
-| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Opelika, Foley and 1 more, AL |  | Dec 30 |
-| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Midfield, AL |  | Dec 29 |
 | HighFive Healthcare | [Dental Assistant](https://carejobs.now/jobs/highfive-healthcare/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Vestavia Hills, AL |  | Dec 28 |
 | Rock Dental Brands | [Orthodontic Assistant - Birmingham Orthodontics](https://carejobs.now/jobs/rock-dental-brands/orthodontic-assistant-birmingham-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Hoover and Trussville, AL |  | Dec 28 |
 | Vitana Pediatric & Orthodontic Partners | [Orthodontic Dental Assistant](https://carejobs.now/jobs/vitana-pediatric-and-orthodontic-partners/orthodontic-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 23 |
 | Vitana Pediatric & Orthodontic Partners | [Dental Assistant](https://carejobs.now/jobs/vitana-pediatric-and-orthodontic-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 23 |
+| Aspen Dental | [Dental Assistant - Oral Surgery](https://carejobs.now/jobs/aspen-dental/dental-assistant-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | Phenix City, AL | $16-$39/hr | Dec 23 |
 | NaphCare | [Dental Assistant](https://carejobs.now/jobs/naphcare/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Atmore, Wetumpka and 1 more, AL |  | Dec 17 |
 | Affordable Dentures & Implants | [Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Cullman, Mobile and 2 more, AL |  | Dec 8 |
 | Huntsville Hospital Health System | [CLN Oral Surgery Dental Assistant](https://carejobs.now/jobs/hh-health-system/cln-oral-surgery-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Huntsville, AL |  | Nov 26 |
@@ -45,28 +45,28 @@ Jump to: [Dental assistants](#dental-assistants) (22), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**10 open in Alabama. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/alabama?utm_source=github&utm_medium=dental-jobs-list).
+**10 open in Alabama. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/alabama?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Foley, AL |  | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Foley, AL |  | Dec 31 |
 | Rock Dental Brands | [Dental Hygienist - Alabaster Smiles](https://carejobs.now/jobs/rock-dental-brands/dental-hygienist-alabaster-smiles?utm_source=github&utm_medium=dental-jobs-list) | Alabaster, AL |  | Dec 30 |
 | Guardian Dentistry Partners | [Dental Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 22 |
 | MB2 Dental | [Registered Dental Hygienist](https://carejobs.now/jobs/mb2-dental/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Huntsville, AL |  | Dec 17 |
 | Aligned Dental Partners | [Registered Dental Hygienist - Alabaster, AL](https://carejobs.now/jobs/aligned-dental-partners/registered-dental-hygienist-alabaster-al?utm_source=github&utm_medium=dental-jobs-list) | Alabaster, AL |  | Dec 17 |
 | Rock Dental Brands | [Part-Time Hygienist - Alabaster Smiles](https://carejobs.now/jobs/rock-dental-brands/part-time-hygienist-alabaster-smiles?utm_source=github&utm_medium=dental-jobs-list) | Alabaster, AL |  | Dec 9 |
 | Advantage Dental+ | [Dental Hygienist](https://carejobs.now/jobs/advantage-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Nov 17 |
-| Guardian Dentistry Partners | [Dental Hygienist - $5,000 Sign On](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-5-000-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Opelika, AL | $33-$65/hr | Nov 6 |
+| Guardian Dentistry Partners | [Dental Hygienist - $5,000 Sign On](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-5-000-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Opelika, AL | $33-$65/hr | Oct 23 |
 | Guardian Dentistry Partners | [Dental Hygienist - $5000 Sign On](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-5000-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL | $30/hr | Oct 19 |
 | Singing River Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/singing-river-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Madison, AL |  | Aug 27 |
 
 ## Dentists
 
-**31 open in Alabama. Updated Dec 31, 2026.** The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/alabama?utm_source=github&utm_medium=dental-jobs-list).
+**31 open in Alabama. Updated Jan 1, 2027.** The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/alabama?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, Dothan and 2 more, AL |  | Dec 30 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, Dothan and 2 more, AL |  | Dec 31 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Auburn and Birmingham, AL |  | Dec 30 |
 | Lumio Dental | [General Dentist](https://carejobs.now/jobs/lumio-dental/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL | $250000-$350000/yr | Dec 28 |
 | Lumio Dental | [Post-Grad Mentorship Opportunity for Dentists](https://carejobs.now/jobs/lumio-dental/post-grad-mentorship-opportunity-for-dentists?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL | $250000-$350000/yr | Dec 28 |

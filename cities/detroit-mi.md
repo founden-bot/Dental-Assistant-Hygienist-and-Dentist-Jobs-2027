@@ -5,9 +5,9 @@ description: "11 open dental assistant, dental hygienist and dentist jobs in Det
 
 # Dental Assistant, Hygienist and Dentist Jobs in Detroit, MI (2027)
 
-**11 open dental assistant, dental hygienist and dentist jobs in Detroit, MI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Michigan: [dental assistants](https://carejobs.now/occupations/dental-assistant/michigan?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/michigan?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/michigan?utm_source=github&utm_medium=dental-jobs-list).
+**11 open dental assistant, dental hygienist and dentist jobs in Detroit, MI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Michigan: [dental assistants](https://carejobs.now/occupations/dental-assistant/michigan?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/michigan?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/michigan?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Michigan](../states/michigan.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 

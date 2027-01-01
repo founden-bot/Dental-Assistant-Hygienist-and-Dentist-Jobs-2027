@@ -1,19 +1,18 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Madison, WI (2027)"
-description: "15 open dental assistant, dental hygienist and dentist jobs in Madison, Wisconsin, with the pay each posting states. Updated every day."
+description: "14 open dental assistant, dental hygienist and dentist jobs in Madison, Wisconsin, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Madison, WI (2027)
 
-**15 open dental assistant, dental hygienist and dentist jobs in Madison, WI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Wisconsin: [dental assistants](https://carejobs.now/occupations/dental-assistant/wisconsin?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/wisconsin?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/wisconsin?utm_source=github&utm_medium=dental-jobs-list).
+**14 open dental assistant, dental hygienist and dentist jobs in Madison, WI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Wisconsin: [dental assistants](https://carejobs.now/occupations/dental-assistant/wisconsin?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/wisconsin?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/wisconsin?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Wisconsin](../states/wisconsin.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 30 |
 | Orthodontic Experts | [Orthodontic Assistant (Madison)](https://carejobs.now/jobs/orthodontic-experts/orthodontic-assistant-madison?utm_source=github&utm_medium=dental-jobs-list) | $20-$26/hr | Dec 11 |
 | Affordable Dentures & Implants | [Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 8 |
 | Mercy Dental Group | [Dental Hygienist](https://carejobs.now/jobs/mercy-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | $45-$75/hr | Dec 7 |

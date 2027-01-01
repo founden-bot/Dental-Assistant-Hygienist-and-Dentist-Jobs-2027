@@ -1,30 +1,31 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Wisconsin (2027)"
-description: "100 open dental assistant, dental hygienist and dentist jobs in Wisconsin, at Aspen Dental, Ascendent Health Partners, Dental Health Associates of Madison and others, with the pay each posting states. Updated every day."
+description: "101 open dental assistant, dental hygienist and dentist jobs in Wisconsin, at Aspen Dental, Ascendent Health Partners, Dental Health Associates of Madison and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Wisconsin (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Madison](../cities/madison-wi.md) (15), [Milwaukee](../cities/milwaukee-wi.md) (14), [Appleton](../cities/appleton-wi.md) (7), [Green Bay](../cities/green-bay-wi.md) (6), [Oshkosh](../cities/oshkosh-wi.md) (5)
+By city: [Milwaukee](../cities/milwaukee-wi.md) (15), [Madison](../cities/madison-wi.md) (14), [Appleton](../cities/appleton-wi.md) (7), [Green Bay](../cities/green-bay-wi.md) (6), [Oshkosh](../cities/oshkosh-wi.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (36), [Dental hygienists](#dental-hygienists) (31), [Dentists](#dentists) (33)
+Jump to: [Dental assistants](#dental-assistants) (36), [Dental hygienists](#dental-hygienists) (31), [Dentists](#dentists) (34)
 
 ## Dental assistants
 
-**36 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.38 and $24.04, with $23.00 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/wisconsin?utm_source=github&utm_medium=dental-jobs-list).
+**36 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.38 and $24.04, with $23.00 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/wisconsin?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Oconomowoc, WI | $19-$26/hr | Dec 24 |
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Oconomowoc, WI | $19-$26/hr | Dec 31 |
+| Rivertown Dental | [Dental Assistant](https://carejobs.now/jobs/rivertown-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Arcadia, WI | $20/hour | Oct 8 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | West Allis, Racine and 2 more, WI | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | West Allis, Brookfield and 7 more, WI | $13-$25/hr | Dec 31 |
 | Familia Dental & Vivid Smiles | [Dental Assistant](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Milwaukee, Racine and 1 more, WI |  | Dec 30 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | West Allis, Racine and 2 more, WI | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | West Allis, Brookfield and 7 more, WI | $13-$25/hr | Dec 30 |
 | Progressive Community Health Centers | [Dental Assistant - Milwaukee, WI](https://carejobs.now/jobs/progressive-community-health-centers/dental-assistant-milwaukee-wi?utm_source=github&utm_medium=dental-jobs-list) | Milwaukee, WI |  | Dec 30 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Milwaukee and Mequon, WI |  | Dec 29 |
 | Ascendent Health Partners | [Dental Assistant - Burlington](https://carejobs.now/jobs/ascendent-health-partners/dental-assistant-burlington?utm_source=github&utm_medium=dental-jobs-list) | Burlington, WI | $22-$25/hr | Dec 29 |
@@ -46,7 +47,6 @@ Jump to: [Dental assistants](#dental-assistants) (36), [Dental hygienists](#dent
 | Dental Health Associates of Madison | [Ortho Dental Assistant](https://carejobs.now/jobs/dental-health-associates-of-madison/ortho-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Madison, WI | $20+ / hour | Nov 5 |
 | Familia Dental & Vivid Smiles | [Dental Assistant - No Experience Required](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/dental-assistant-no-experience-required?utm_source=github&utm_medium=dental-jobs-list) | Madison, WI |  | Oct 26 |
 | Ascension | [Dental Assistant](https://carejobs.now/jobs/ascension/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Milwaukee, WI | $20.22-$28.18/hr | Oct 15 |
-| Rivertown Dental | [Dental Assistant](https://carejobs.now/jobs/rivertown-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Arcadia, WI | $20/hour | Oct 8 |
 | NEW Community Clinic | [Certified Dental Assistant - Sturgeon Bay (full-time or part-time) - Sturgeon Bay, WI](https://carejobs.now/jobs/new-community-clinic/certified-dental-assistant-sturgeon-bay-full-time-or-part-time-sturgeon-bay-wi?utm_source=github&utm_medium=dental-jobs-list) | Sturgeon Bay, WI | $24-$29/hr | Sep 15 |
 | SGA Dental Partners | [Dental Assistant - General Application - All Locations](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-general-application-all-locations?utm_source=github&utm_medium=dental-jobs-list) | Madison, WI |  | Sep 10 |
 | Children's Wisconsin | [Dental Assistant - Full Time](https://carejobs.now/jobs/childrens-wisconsin/dental-assistant-full-time?utm_source=github&utm_medium=dental-jobs-list) | Milwaukee, WI |  | Aug 18 |
@@ -56,16 +56,16 @@ Jump to: [Dental assistants](#dental-assistants) (36), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**31 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $49.75 and $53.75, with $50.00 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/wisconsin?utm_source=github&utm_medium=dental-jobs-list).
+**31 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.75 and $53.75, with $50.00 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/wisconsin?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Oconomowoc, Kenosha and 1 more, WI | $38-$61/hr | Dec 30 |
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Madison, Waukesha and 2 more, WI |  | Dec 30 |
+| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Oconomowoc, Kenosha and 1 more, WI | $38-$61/hr | Dec 31 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Racine, Pleasant Prairie and 4 more, WI |  | Dec 31 |
 | Aligned Dental Partners | [Registered Dental Hygienist (RDH) - Appleton, WI](https://carejobs.now/jobs/aligned-dental-partners/registered-dental-hygienist-rdh-appleton-wi?utm_source=github&utm_medium=dental-jobs-list) | Appleton, WI |  | Dec 18 |
 | Smile Brands | [Dental Hygienist](https://carejobs.now/jobs/smile-brands/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Evansville, Oconomowoc and 23 more, WI |  | Dec 16 |
 | Premier Dentist Partners | [Registered Dental Hygienist](https://carejobs.now/jobs/premier-dentist-partners/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Glendale, WI |  | Dec 15 |
-| Affordable Dentures & Implants | [Dental Hygienist (Part-Time)](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Glendale, Brown Deer and 16 more, WI | $60.00/Hourly | Dec 14 |
+| Affordable Dentures & Implants | [Dental Hygienist (Part-Time)](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Milwaukee, Glendale and 16 more, WI | $60.00/Hourly | Dec 14 |
 | Dental Care Alliance | [Dental Hygienist](https://carejobs.now/jobs/dental-care-alliance/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | West Bend, Greendale and 7 more, WI |  | Dec 12 |
 | Cherry Tree Dental | [Dental Hygienist](https://carejobs.now/jobs/cherry-tree-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Wisconsin Rapids, Green Bay and 1 more, WI |  | Dec 8 |
 | Mercy Dental Group | [Dental Hygienist](https://carejobs.now/jobs/mercy-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Madison, Evansville and 1 more, WI | $45-$75/hr | Dec 7 |
@@ -91,12 +91,13 @@ Jump to: [Dental assistants](#dental-assistants) (36), [Dental hygienists](#dent
 
 ## Dentists
 
-**33 open in Wisconsin. Updated Dec 31, 2026.** The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/wisconsin?utm_source=github&utm_medium=dental-jobs-list).
+**34 open in Wisconsin. Updated Jan 1, 2027.** The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/wisconsin?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Ashwaubenon, West Allis and 2 more, WI |  | Dec 31 |
+| UnitedHealth Group | [Dentist - Analytics Patient Safety Dental Consultant - Veterans Administration CCS - Remote](https://carejobs.now/jobs/unitedhealth-group/dentist-analytics-patient-safety-dental-consultant-veterans-administration-ccs-remote?utm_source=github&utm_medium=dental-jobs-list) | La Crosse, WI | $160,000 - $300,000/year | Dec 31 |
 | Astrya Global | [Locum Physician - Dentist](https://carejobs.now/jobs/astrya-global/locum-physician-dentist?utm_source=github&utm_medium=dental-jobs-list) | Milwaukee, WI |  | Dec 30 |
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Ashwaubenon, West Allis and 2 more, WI |  | Dec 30 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Manitowoc, Milwaukee and 3 more, WI |  | Dec 30 |
 | HealthDrive | [Dentist](https://carejobs.now/jobs/healthdrive/dentist?utm_source=github&utm_medium=dental-jobs-list) | Green Bay and Fond du Lac, WI |  | Dec 17 |
 | Aligned Dental Partners | [Full-time Associate Dentist - Beloit, WI](https://carejobs.now/jobs/aligned-dental-partners/full-time-associate-dentist-beloit-wi?utm_source=github&utm_medium=dental-jobs-list) | Beloit, WI |  | Dec 17 |
@@ -112,7 +113,7 @@ Jump to: [Dental assistants](#dental-assistants) (36), [Dental hygienists](#dent
 | Elite Dental Partners | [Dentist Up to $30,000 Sign-On Bonus](https://carejobs.now/jobs/elite-dental-partners/dentist-up-to-30-000-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Glendale, WI | $180,000-$360,000/yr | Nov 10 |
 | Dental Health Associates of Madison | [General Dentist – Locally Owned in Madison, Independent Group Practice](https://carejobs.now/jobs/dental-health-associates-of-madison/general-dentist-locally-owned-in-madison-independent-group-practice?utm_source=github&utm_medium=dental-jobs-list) | Madison, WI |  | Nov 5 |
 | Dental Care Alliance | [Dentist-Greendale, WI](https://carejobs.now/jobs/dental-care-alliance/dentist-greendale-wi?utm_source=github&utm_medium=dental-jobs-list) | Greendale, WI | $200k - $300k/year | Nov 4 |
-| Cherry Tree Dental | [General Dentist](https://carejobs.now/jobs/cherry-tree-dental/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Wausau and Stevens Point, WI |  | Oct 29 |
+| Cherry Tree Dental | [General Dentist](https://carejobs.now/jobs/cherry-tree-dental/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Stevens Point and Wausau, WI |  | Oct 29 |
 | Cherry Tree Dental | [Oral and Maxillofacial Surgeon](https://carejobs.now/jobs/cherry-tree-dental/oral-and-maxillofacial-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Wausau and La Crosse, WI |  | Oct 29 |
 | Ascendent Health Partners | [General Dentist - Green Bay](https://carejobs.now/jobs/ascendent-health-partners/general-dentist-green-bay?utm_source=github&utm_medium=dental-jobs-list) | Green Bay, WI | $120,000-$190,000/yr | Oct 28 |
 | Ascendent Health Partners | [General Dentist - Madison Area](https://carejobs.now/jobs/ascendent-health-partners/general-dentist-madison-area?utm_source=github&utm_medium=dental-jobs-list) | Madison, WI | $150000-$190000/yr | Oct 28 |

@@ -7,33 +7,33 @@ description: "146 open dental assistant, dental hygienist and dentist jobs in No
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Asheville](../cities/asheville-nc.md) (14), [Raleigh](../cities/raleigh-nc.md) (9), [Cary](../cities/cary-nc.md) (8), [Winston-Salem](../cities/winston-salem-nc.md) (8), [Charlotte](../cities/charlotte-nc.md) (7), [Greensboro](../cities/greensboro-nc.md) (6), [Greenville](../cities/greenville-nc.md) (6), [Hendersonville](../cities/hendersonville-nc.md) (5), [Morganton](../cities/morganton-nc.md) (5)
+By city: [Asheville](../cities/asheville-nc.md) (14), [Cary](../cities/cary-nc.md) (8), [Raleigh](../cities/raleigh-nc.md) (8), [Winston-Salem](../cities/winston-salem-nc.md) (8), [Charlotte](../cities/charlotte-nc.md) (7), [Greensboro](../cities/greensboro-nc.md) (7), [Greenville](../cities/greenville-nc.md) (6), [Hendersonville](../cities/hendersonville-nc.md) (5), [Morganton](../cities/morganton-nc.md) (5)
 
 Jump to: [Dental assistants](#dental-assistants) (58), [Dental hygienists](#dental-hygienists) (40), [Dentists](#dentists) (48)
 
 ## Dental assistants
 
-**58 open in North Carolina. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.82 and $27.50, with $25.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/north-carolina?utm_source=github&utm_medium=dental-jobs-list).
+**58 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.82 and $27.50, with $25.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/north-carolina?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Morganton, Arden and 10 more, NC | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Fuquay-Varina and Charlotte, NC | $18-$38/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Gastonia and Roanoke Rapids, NC | $13-$25/hr | Dec 30 |
-| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Charlotte, Rocky Mount and 2 more, NC |  | Dec 30 |
+| Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Winston-Salem, NC | $13-$26/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Elizabeth City, Morganton and 11 more, NC | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Fuquay-Varina and Charlotte, NC | $18-$38/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Gastonia and Roanoke Rapids, NC | $13-$25/hr | Dec 31 |
+| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Charlotte, Rocky Mount and 2 more, NC |  | Dec 31 |
+| Riccobene Associates Family Dentistry | [Dental Assistant](https://carejobs.now/jobs/riccobene-associates-family-dentistry/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Benson, Leland and 7 more, NC |  | Dec 31 |
 | Riccobene Associates Family Dentistry | [Dental Assistant II](https://carejobs.now/jobs/riccobene-associates-family-dentistry/dental-assistant-ii?utm_source=github&utm_medium=dental-jobs-list) | Concord, High Point and 2 more, NC |  | Dec 30 |
-| Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Winston-Salem, NC | $13-$25/hr | Dec 29 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Durham, NC |  | Dec 29 |
 | Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Gastonia, NC | $22-$30/hr | Dec 28 |
 | Riccobene Associates Family Dentistry | [Ortho Dental Assistant](https://carejobs.now/jobs/riccobene-associates-family-dentistry/ortho-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Garner and Cary, NC |  | Dec 28 |
 | VitalCore Health Strategies | [Dental Assistant](https://carejobs.now/jobs/vitalcore-health-strategies/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Charlotte, NC |  | Dec 23 |
 | Southeast Dental Partners | [Dental Assistant](https://carejobs.now/jobs/southeast-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Winston-Salem, Wingate and 5 more, NC |  | Dec 22 |
 | Carolina's Dentist | [Dental Assistant II](https://carejobs.now/jobs/carolinas-dentist/dental-assistant-ii?utm_source=github&utm_medium=dental-jobs-list) | Raeford, Cary and 1 more, NC | $22-$28/hr | Dec 21 |
-| Riccobene Associates Family Dentistry | [Dental Assistant](https://carejobs.now/jobs/riccobene-associates-family-dentistry/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Leland, Raleigh and 6 more, NC |  | Dec 21 |
 | Inspira Dental Care | [Endodontic Dental Assistant](https://carejobs.now/jobs/inspira-dental-care/endodontic-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Winston-Salem, NC |  | Dec 17 |
 | Southeast Dental Partners | [Endodontic Dental Assistant](https://carejobs.now/jobs/southeast-dental-partners/endodontic-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Winston-Salem, NC |  | Dec 17 |
 | Western Dental | [Dental Assistant](https://carejobs.now/jobs/western-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Greensboro and Durham, NC |  | Dec 17 |
@@ -64,14 +64,14 @@ Jump to: [Dental assistants](#dental-assistants) (58), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**40 open in North Carolina. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $40.00 and $55.00, with $50.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/north-carolina?utm_source=github&utm_medium=dental-jobs-list).
+**40 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.00 and $55.00, with $50.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/north-carolina?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | High Point, Burlington and 2 more, NC |  | Dec 31 |
+| Riccobene Associates Family Dentistry | [Registered Dental Hygienist](https://carejobs.now/jobs/riccobene-associates-family-dentistry/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Clayton, Goldsboro and 11 more, NC |  | Dec 31 |
 | Triangle Family Dentistry | [Dental Hygienist - $10,000 signing bonus!](https://carejobs.now/jobs/triangle-family-dentistry/dental-hygienist-10-000-signing-bonus?utm_source=github&utm_medium=dental-jobs-list) | Morrisville, NC | $55-60/hour | Dec 30 |
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | High Point, Burlington and 2 more, NC |  | Dec 30 |
 | Guardian Dentistry Partners | [Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/hygienist?utm_source=github&utm_medium=dental-jobs-list) | Greensboro, NC |  | Dec 29 |
-| Riccobene Associates Family Dentistry | [Registered Dental Hygienist](https://carejobs.now/jobs/riccobene-associates-family-dentistry/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Goldsboro, Apex and 10 more, NC |  | Dec 28 |
 | Southeast Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/southeast-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Winston-Salem, Harrisburg and 5 more, NC |  | Dec 23 |
 | Aspen Dental | [Dental Hygienist (RDH) - Float](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-float?utm_source=github&utm_medium=dental-jobs-list) | Wake Forest, NC |  | Dec 23 |
 | Guardian Dentistry Partners | [Dental Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Charlotte, Waxhaw and 3 more, NC |  | Dec 22 |
@@ -107,14 +107,14 @@ Jump to: [Dental assistants](#dental-assistants) (58), [Dental hygienists](#dent
 
 ## Dentists
 
-**48 open in North Carolina. Updated Dec 31, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/north-carolina?utm_source=github&utm_medium=dental-jobs-list).
+**48 open in North Carolina. Updated Jan 1, 2027.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/north-carolina?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Wilkesboro, Morganton and 6 more, NC |  | Dec 31 |
 | Kids Dental Brands | [Dentist Anesthesiologist](https://carejobs.now/jobs/kids-dental-brands/dentist-anesthesiologist?utm_source=github&utm_medium=dental-jobs-list) | Greensboro, Wilmington and 1 more, NC |  | Dec 30 |
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Wilkesboro, Morganton and 6 more, NC |  | Dec 30 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Morganton, Elizabeth City and 8 more, NC |  | Dec 30 |
-| Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | Gastonia, Mount Holly and 1 more, NC |  | Dec 28 |
+| Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | Greensboro, Gastonia and 1 more, NC |  | Dec 28 |
 | Triad Adult & Pediatric Medicine | [General Dentist (PRN)](https://carejobs.now/jobs/triad-adult-and-pediatric-medicine/general-dentist-prn?utm_source=github&utm_medium=dental-jobs-list) | High Point, NC |  | Dec 23 |
 | The MedServ Group | [Part-Time Mobile Dentist](https://carejobs.now/jobs/the-medserv-group/part-time-mobile-dentist?utm_source=github&utm_medium=dental-jobs-list) | Hendersonville, Denver and 8 more, NC | $125.00 per hour | Dec 18 |
 | Smile Programs | [Dentist](https://carejobs.now/jobs/smile-programs/dentist?utm_source=github&utm_medium=dental-jobs-list) | Greenville, Fayetteville and 1 more, NC |  | Dec 17 |
@@ -123,7 +123,7 @@ Jump to: [Dental assistants](#dental-assistants) (58), [Dental hygienists](#dent
 | Aspen Dental | [Oral Surgeon-DDS/DMD](https://carejobs.now/jobs/aspen-dental/oral-surgeon-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Garner, NC |  | Dec 9 |
 | Kids Dental Brands | [General Dentist](https://carejobs.now/jobs/kids-dental-brands/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Burlington, Greenville and 4 more, NC |  | Dec 7 |
 | NaphCare | [Dentist](https://carejobs.now/jobs/naphcare/dentist?utm_source=github&utm_medium=dental-jobs-list) | Winston-Salem, NC |  | Dec 5 |
-| Riccobene Associates Family Dentistry | [General Dentist](https://carejobs.now/jobs/riccobene-associates-family-dentistry/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Rocky Mount, Raleigh and 7 more, NC |  | Dec 2 |
+| Riccobene Associates Family Dentistry | [General Dentist](https://carejobs.now/jobs/riccobene-associates-family-dentistry/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Rocky Mount, Raleigh and 6 more, NC |  | Dec 2 |
 | Specialty1 Partners | [Oral Surgeon Opening](https://carejobs.now/jobs/specialty1-partners/oral-surgeon-opening?utm_source=github&utm_medium=dental-jobs-list) | Asheboro, NC |  | Nov 30 |
 | Aria Care Partners | [Traveling Dentist – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dentist-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Charlotte, Wilmington and 2 more, NC |  | Nov 19 |
 | FirstHealth of the Carolinas | [Full-Time Dentist for Non-Profit in Southern Pines, NC](https://carejobs.now/jobs/firsthealth-of-the-carolinas/full-time-dentist-for-non-profit-in-southern-pines-nc?utm_source=github&utm_medium=dental-jobs-list) | Southern Pines, NC |  | Nov 16 |

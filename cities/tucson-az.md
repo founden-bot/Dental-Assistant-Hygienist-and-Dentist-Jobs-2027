@@ -1,19 +1,20 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Tucson, AZ (2027)"
-description: "21 open dental assistant, dental hygienist and dentist jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
+description: "22 open dental assistant, dental hygienist and dentist jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Tucson, AZ (2027)
 
-**21 open dental assistant, dental hygienist and dentist jobs in Tucson, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arizona: [dental assistants](https://carejobs.now/occupations/dental-assistant/arizona?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/arizona?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/arizona?utm_source=github&utm_medium=dental-jobs-list).
+**22 open dental assistant, dental hygienist and dentist jobs in Tucson, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [dental assistants](https://carejobs.now/occupations/dental-assistant/arizona?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/arizona?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/arizona?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Arizona](../states/arizona.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$43/hr | Dec 30 |
+| DOCS Health | [AAFES - Dental Assistant](https://carejobs.now/jobs/docs-health/aafes-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Jan 1 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$43/hr | Dec 31 |
 | Specialty Dental Brands | [Surgical Assistant at Arizona Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/surgical-assistant-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | $19 - $23/hour | Dec 30 |
 | Specialty Dental Brands | [Lead Surgical Assistant at Arizona Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/lead-surgical-assistant-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | $25 - $29/hour | Dec 28 |
 | Specialty Dental Brands | [Patient Coordinator at Arizona Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/patient-coordinator-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | $18.50 - $20.50/hour | Dec 28 |

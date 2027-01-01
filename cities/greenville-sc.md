@@ -5,17 +5,17 @@ description: "18 open dental assistant, dental hygienist and dentist jobs in Gre
 
 # Dental Assistant, Hygienist and Dentist Jobs in Greenville, SC (2027)
 
-**18 open dental assistant, dental hygienist and dentist jobs in Greenville, SC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in South Carolina: [dental assistants](https://carejobs.now/occupations/dental-assistant/south-carolina?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/south-carolina?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/south-carolina?utm_source=github&utm_medium=dental-jobs-list).
+**18 open dental assistant, dental hygienist and dentist jobs in Greenville, SC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in South Carolina: [dental assistants](https://carejobs.now/occupations/dental-assistant/south-carolina?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/south-carolina?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/south-carolina?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in South Carolina](../states/south-carolina.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Riccobene Associates Family Dentistry | [Registered Dental Hygienist](https://carejobs.now/jobs/riccobene-associates-family-dentistry/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 31 |
 | Flagship Specialty Partners | [Oral Surgery Assistant II](https://carejobs.now/jobs/flagship-specialty-partners/oral-surgery-assistant-ii?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 29 |
 | Family Dental Health | [Dental Assistant/Business Associate - Greenville, SC](https://carejobs.now/jobs/family-dental-health/dental-assistant-business-associate-greenville-sc?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 28 |
-| Riccobene Associates Family Dentistry | [Registered Dental Hygienist](https://carejobs.now/jobs/riccobene-associates-family-dentistry/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 28 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 17 |
 | 360care | [Dental Hygienist Independent Practice](https://carejobs.now/jobs/360care/dental-hygienist-independent-practice?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 16 |
 | Union Dental Group | [Orthodontic Assistant](https://carejobs.now/jobs/union-dental-group/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | $16-$25/hr | Dec 15 |

@@ -5,9 +5,9 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Lumio 
 
 # Lumio Dental: dental assistant, dental hygienist and dentist jobs (2027)
 
-**30 open dental assistant, dental hygienist and dentist jobs at Lumio Dental on this list. Updated Dec 31, 2026.** [Lumio Dental on CareJobs.Now](https://carejobs.now/employers/lumio-dental?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**30 open dental assistant, dental hygienist and dentist jobs at Lumio Dental on this list. Updated Jan 1, 2027.** [Lumio Dental on CareJobs.Now](https://carejobs.now/employers/lumio-dental?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -21,7 +21,7 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Lumio 
 | [General Dentist](https://carejobs.now/jobs/lumio-dental/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL | $250000-$350000/yr | Dec 28 |
 | [Michel Dental - General Dentist](https://carejobs.now/jobs/lumio-dental/michel-dental-general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Topeka, KS | $250000-$350000/yr | Dec 28 |
 | [Post-Grad Mentorship Opportunity for Dentists](https://carejobs.now/jobs/lumio-dental/post-grad-mentorship-opportunity-for-dentists?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL | $250000-$350000/yr | Dec 28 |
-| [River Dental - Dental Assistant](https://carejobs.now/jobs/lumio-dental/river-dental-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Farmington and Bella Vista, AR |  | Dec 28 |
+| [River Dental - Dental Assistant](https://carejobs.now/jobs/lumio-dental/river-dental-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Farmington, AR |  | Dec 28 |
 | [River Dental Rogers - Registered Dental Hygienist](https://carejobs.now/jobs/lumio-dental/river-dental-rogers-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Rogers, AR | $96000-$105000/yr | Dec 28 |
 | [River Dental Siloam Springs - Registered Dental Hygienist](https://carejobs.now/jobs/lumio-dental/river-dental-siloam-springs-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Siloam Springs, AR | $45-$48/hr | Dec 28 |
 | [River Dental Springdale - Registered Dental Hygienist](https://carejobs.now/jobs/lumio-dental/river-dental-springdale-registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Springdale, AR | $96000-$105000/yr | Dec 28 |

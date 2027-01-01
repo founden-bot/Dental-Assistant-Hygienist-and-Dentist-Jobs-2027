@@ -5,15 +5,15 @@ description: "11 open dental assistant, dental hygienist and dentist jobs in Spr
 
 # Dental Assistant, Hygienist and Dentist Jobs in Springfield, MO (2027)
 
-**11 open dental assistant, dental hygienist and dentist jobs in Springfield, MO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Missouri: [dental assistants](https://carejobs.now/occupations/dental-assistant/missouri?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/missouri?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/missouri?utm_source=github&utm_medium=dental-jobs-list).
+**11 open dental assistant, dental hygienist and dentist jobs in Springfield, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Missouri: [dental assistants](https://carejobs.now/occupations/dental-assistant/missouri?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/missouri?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/missouri?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Missouri](../states/missouri.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $13-$25/hr | Dec 29 |
+| Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $13-$26/hr | Dec 31 |
 | Lumio Dental | [Post-Grad Mentorship Opportunity for Dentists](https://carejobs.now/jobs/lumio-dental/post-grad-mentorship-opportunity-for-dentists?utm_source=github&utm_medium=dental-jobs-list) | $250000-$350000/yr | Dec 28 |
 | Jordan Valley Health | [Lead, Dental Assistant](https://carejobs.now/jobs/jordan-valley-health/lead-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 16 |
 | Affordable Dentures & Implants | [Expanded Functions Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/expanded-functions-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 8 |

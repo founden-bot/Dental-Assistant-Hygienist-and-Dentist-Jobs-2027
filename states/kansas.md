@@ -1,29 +1,29 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Kansas (2027)"
-description: "56 open dental assistant, dental hygienist and dentist jobs in Kansas, at SGA Dental Partners, Aspen Dental, Benevis and others, with the pay each posting states. Updated every day."
+description: "57 open dental assistant, dental hygienist and dentist jobs in Kansas, at SGA Dental Partners, Aspen Dental, Benevis and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Kansas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Wichita](../cities/wichita-ks.md) (13), [Topeka](../cities/topeka-ks.md) (11), [Kansas City](../cities/kansas-city-ks.md) (9), [Overland Park](../cities/overland-park-ks.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (22), [Dental hygienists](#dental-hygienists) (8), [Dentists](#dentists) (26)
+Jump to: [Dental assistants](#dental-assistants) (22), [Dental hygienists](#dental-hygienists) (8), [Dentists](#dentists) (27)
 
 ## Dental assistants
 
-**22 open in Kansas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.92 and $23.75, with $20.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/kansas?utm_source=github&utm_medium=dental-jobs-list).
+**22 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.92 and $23.75, with $20.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/kansas?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Hero Practice Services | [Dental Assistant](https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Wichita, Kansas City and 1 more, KS | $15-$28/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Overland Park, Lawrence and 2 more, KS | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Overland Park, Lawrence and 1 more, KS | $13-$25/hr | Dec 30 |
+| Hero Practice Services | [Dental Assistant](https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Wichita, Kansas City and 1 more, KS | $15-$28/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Overland Park, Lawrence and 2 more, KS | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Overland Park, Lawrence and 1 more, KS | $13-$25/hr | Dec 31 |
 | Lumio Dental | [Emerald Dental - Dental Assistant](https://carejobs.now/jobs/lumio-dental/emerald-dental-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Topeka, KS |  | Dec 29 |
 | Lumio Dental | [Dental Assistant - Palmer Dental Group](https://carejobs.now/jobs/lumio-dental/dental-assistant-palmer-dental-group?utm_source=github&utm_medium=dental-jobs-list) | Haysville, KS |  | Dec 23 |
 | VitalCore Health Strategies | [Dental Assistant](https://carejobs.now/jobs/vitalcore-health-strategies/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Topeka and Larned, KS |  | Dec 23 |
@@ -46,7 +46,7 @@ Jump to: [Dental assistants](#dental-assistants) (22), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**8 open in Kansas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/kansas?utm_source=github&utm_medium=dental-jobs-list).
+**8 open in Kansas. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/kansas?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -61,11 +61,12 @@ Jump to: [Dental assistants](#dental-assistants) (22), [Dental hygienists](#dent
 
 ## Dentists
 
-**26 open in Kansas. Updated Dec 31, 2026.** The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/kansas?utm_source=github&utm_medium=dental-jobs-list).
+**27 open in Kansas. Updated Jan 1, 2027.** The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/kansas?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Hutchinson and Manhattan, KS |  | Dec 30 |
+| The University of Kansas Health System | [Dentist](https://carejobs.now/jobs/the-university-of-kansas-health-system/dentist?utm_source=github&utm_medium=dental-jobs-list) | Westwood, KS |  | Jan 1 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Hutchinson and Manhattan, KS |  | Dec 31 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Hutchinson and Kansas City, KS |  | Dec 30 |
 | Lumio Dental | [Michel Dental - General Dentist](https://carejobs.now/jobs/lumio-dental/michel-dental-general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Topeka, KS | $250000-$350000/yr | Dec 28 |
 | Lumio Dental | [Emerald Dental - General Dentist](https://carejobs.now/jobs/lumio-dental/emerald-dental-general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Topeka, KS | $250000-$350000/yr | Dec 28 |
@@ -76,7 +77,7 @@ Jump to: [Dental assistants](#dental-assistants) (22), [Dental hygienists](#dent
 | SGA Dental Partners | [Dentist - Lawrence Dental Center](https://carejobs.now/jobs/sga-dental-partners/dentist-lawrence-dental-center?utm_source=github&utm_medium=dental-jobs-list) | Lawrence, KS |  | Dec 17 |
 | 360care | [Dentist](https://carejobs.now/jobs/360care/dentist?utm_source=github&utm_medium=dental-jobs-list) | Chanute, Kansas City and 1 more, KS |  | Dec 12 |
 | Benevis | [Dentist](https://carejobs.now/jobs/benevis/dentist?utm_source=github&utm_medium=dental-jobs-list) | Wichita, KS | $180,123-$587,194/yr | Dec 11 |
-| VitalCore Health Strategies | [Dentist](https://carejobs.now/jobs/vitalcore-health-strategies/dentist?utm_source=github&utm_medium=dental-jobs-list) | El Dorado, Larned and 2 more, KS |  | Dec 11 |
+| VitalCore Health Strategies | [Dentist](https://carejobs.now/jobs/vitalcore-health-strategies/dentist?utm_source=github&utm_medium=dental-jobs-list) | El Dorado, Larned and 1 more, KS |  | Dec 11 |
 | Wellpath | [Dentist Hourly](https://carejobs.now/jobs/wellpath/dentist-hourly?utm_source=github&utm_medium=dental-jobs-list) | Kansas City, KS |  | Dec 8 |
 | Hero Practice Services | [Oral Surgeon](https://carejobs.now/jobs/hero-practice-services/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Wichita, Topeka and 1 more, KS |  | Dec 7 |
 | Benevis | [Orthodontist](https://carejobs.now/jobs/benevis/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Wichita, KS |  | Dec 3 |

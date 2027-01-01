@@ -5,15 +5,15 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Guardi
 
 # Guardian Dentistry Partners: dental assistant, dental hygienist and dentist jobs (2027)
 
-**22 open dental assistant, dental hygienist and dentist jobs at Guardian Dentistry Partners on this list. Updated Dec 31, 2026.** [Guardian Dentistry Partners on CareJobs.Now](https://carejobs.now/employers/guardian-dentistry-partners?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**22 open dental assistant, dental hygienist and dentist jobs at Guardian Dentistry Partners on this list. Updated Jan 1, 2027.** [Guardian Dentistry Partners on CareJobs.Now](https://carejobs.now/employers/guardian-dentistry-partners?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Opelika, Foley and 1 more, AL |  | Dec 30 |
+| [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Opelika, Foley and 1 more, AL |  | Dec 31 |
 | [Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/hygienist?utm_source=github&utm_medium=dental-jobs-list) | St. Petersburg and Tamarac, FL |  | Dec 29 |
 | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, Prattville and 1 more, AL |  | Dec 28 |
 | [EFDA/ Expanded Functions Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/efda-expanded-functions-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Philadelphia, PA |  | Dec 28 |
@@ -24,7 +24,7 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Guardi
 | [Dentist- $15,000 Sign On Bonus](https://carejobs.now/jobs/guardian-dentistry-partners/dentist-15-000-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Allentown, PA |  | Dec 3 |
 | [Dental Hygienist - $8,000 Sign On](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-8-000-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Edison Township, NJ | $55-$58/hr | Nov 30 |
 | [Dentist, $50,000 Signing Bonus](https://carejobs.now/jobs/guardian-dentistry-partners/dentist-50-000-signing-bonus?utm_source=github&utm_medium=dental-jobs-list) | Lenoir, NC |  | Nov 10 |
-| [Dental Hygienist - $5,000 Sign On](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-5-000-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Opelika, AL | $33-$65/hr | Nov 6 |
+| [Dental Hygienist - $5,000 Sign On](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-5-000-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Opelika, AL | $33-$65/hr | Oct 23 |
 | [PT Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/pt-dentist?utm_source=github&utm_medium=dental-jobs-list) | Hillsborough Township, NJ |  | Oct 23 |
 | [Dental Hygienist - $5000 Sign On](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-5000-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL | $30/hr | Oct 19 |
 | [Dentist, $25,000 Signing Bonus](https://carejobs.now/jobs/guardian-dentistry-partners/dentist-25-000-signing-bonus?utm_source=github&utm_medium=dental-jobs-list) | Florence, SC |  | Oct 19 |

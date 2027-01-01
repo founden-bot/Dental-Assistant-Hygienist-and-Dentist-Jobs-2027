@@ -7,7 +7,7 @@ description: "112 open dental assistant, dental hygienist and dentist jobs in Mi
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,18 +17,19 @@ Jump to: [Dental assistants](#dental-assistants) (44), [Dental hygienists](#dent
 
 ## Dental assistants
 
-**44 open in Michigan. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.50 and $23.00, with $19.00 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/michigan?utm_source=github&utm_medium=dental-jobs-list).
+**44 open in Michigan. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.50 and $23.00, with $19.00 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/michigan?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Southfield, MI | $19-$26/hr | Dec 24 |
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Southfield, MI | $19-$26/hr | Dec 31 |
+| Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Shelby Township, Monroe and 7 more, MI |  | Dec 31 |
+| Great Expressions Dental Centers | [Traveling Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/traveling-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Wayne and Ann Arbor, MI |  | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lake Orion, Adrian and 4 more, MI | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Benton Harbor, Royal Oak and 4 more, MI | $13-$25/hr | Dec 31 |
+| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Plymouth, MI |  | Dec 31 |
 | Dental Dreams | [Dental Assistant (Battle Creek)](https://carejobs.now/jobs/dental-dreams/dental-assistant-battle-creek?utm_source=github&utm_medium=dental-jobs-list) | Battle Creek, MI | $15-$21/hr | Dec 30 |
 | Dental Dreams | [Dental Assistant (Ypsilanti)](https://carejobs.now/jobs/dental-dreams/dental-assistant-ypsilanti?utm_source=github&utm_medium=dental-jobs-list) | Ypsilanti, MI | $15-$20/hr | Dec 30 |
 | Dental Dreams | [Dental Assistant - (Eastpointe)](https://carejobs.now/jobs/dental-dreams/dental-assistant-eastpointe?utm_source=github&utm_medium=dental-jobs-list) | Detroit, MI | $15-$20/hr | Dec 30 |
-| Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Shelby Township, Monroe and 7 more, MI |  | Dec 30 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lake Orion, Adrian and 4 more, MI | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Benton Harbor, Royal Oak and 4 more, MI | $13-$25/hr | Dec 30 |
-| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Plymouth, MI |  | Dec 30 |
 | btyDENTAL | [Dental Assistant](https://carejobs.now/jobs/btydental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | New Haven, MI | $19-$29/hr | Dec 29 |
 | Seva Dental Team | [Dental Assistant](https://carejobs.now/jobs/seva-dental-team/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Grandville and Livonia, MI |  | Dec 28 |
 | Wave Dental Professionals | [Dental Assistant](https://carejobs.now/jobs/wave-dental-professionals/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Dearborn Heights, MI |  | Dec 23 |
@@ -49,7 +50,6 @@ Jump to: [Dental assistants](#dental-assistants) (44), [Dental hygienists](#dent
 | Affordable Dentures & Implants | [Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Harrison Township, Roseville and 5 more, MI |  | Dec 8 |
 | Smile Programs | [Dental Assistant](https://carejobs.now/jobs/smile-programs/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Kalamazoo, MI |  | Dec 8 |
 | Wave Dental Professionals | [Dental Assistant - Periodontics](https://carejobs.now/jobs/wave-dental-professionals/dental-assistant-periodontics?utm_source=github&utm_medium=dental-jobs-list) | Dearborn Heights, MI | $20-$26/hour | Dec 6 |
-| Great Expressions Dental Centers | [Periodontics/Endo Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/periodontics-endo-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Livonia, MI |  | Dec 3 |
 | ProSmile | [Dental Assistant](https://carejobs.now/jobs/prosmile/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Jackson, MI | $17-$22/hr | Dec 1 |
 | Smile Doctors | [Pediatric Dental Assistant](https://carejobs.now/jobs/smile-doctors/pediatric-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Novi, MI |  | Nov 30 |
 | Family Health Care | [Dental Assistant I](https://carejobs.now/jobs/family-health-care/dental-assistant-i?utm_source=github&utm_medium=dental-jobs-list) | White Cloud and Grant, MI | $17.00 per hr | Nov 25 |
@@ -61,13 +61,13 @@ Jump to: [Dental assistants](#dental-assistants) (44), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**33 open in Michigan. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.13 and $52.00, with $51.50 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/michigan?utm_source=github&utm_medium=dental-jobs-list).
+**33 open in Michigan. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.13 and $52.00, with $51.50 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/michigan?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Southfield, MI | $38-$61/hr | Dec 30 |
+| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Southfield, MI | $38-$61/hr | Dec 31 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Monroe, Grandville and 1 more, MI |  | Dec 31 |
 | Great Expressions Dental Centers | [Dental Hygienist - Temp](https://carejobs.now/jobs/great-expressions-dental-centers/dental-hygienist-temp?utm_source=github&utm_medium=dental-jobs-list) | Monroe and Westland, MI |  | Dec 30 |
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Monroe, Grandville and 1 more, MI |  | Dec 30 |
 | Great Expressions Dental Centers | [Dental Hygienist](https://carejobs.now/jobs/great-expressions-dental-centers/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Wayne, Waterford Township and 4 more, MI |  | Dec 28 |
 | Aspen Dental | [Dental Hygienist](https://carejobs.now/jobs/aspen-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Cadillac, Flint and 4 more, MI |  | Dec 24 |
 | Aspen Dental | [Dental Hygienist (RDH) - Float](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-float?utm_source=github&utm_medium=dental-jobs-list) | Bay City, MI |  | Dec 23 |
@@ -97,16 +97,16 @@ Jump to: [Dental assistants](#dental-assistants) (44), [Dental hygienists](#dent
 
 ## Dentists
 
-**35 open in Michigan. Updated Dec 31, 2026.** The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/michigan?utm_source=github&utm_medium=dental-jobs-list).
+**35 open in Michigan. Updated Jan 1, 2027.** The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/michigan?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Sterling Heights, Allen Park and 7 more, MI |  | Dec 30 |
+| Great Expressions Dental Centers | [Dentist](https://carejobs.now/jobs/great-expressions-dental-centers/dentist?utm_source=github&utm_medium=dental-jobs-list) | Livonia, MI |  | Dec 31 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Sterling Heights, Allen Park and 7 more, MI |  | Dec 31 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Grand Rapids, Midland and 4 more, MI |  | Dec 30 |
 | Comprehensive Mobile Care | [Part-Time Dentist / Outpatient Clinic Setting](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting?utm_source=github&utm_medium=dental-jobs-list) | Kalamazoo and Grand Rapids, MI |  | Dec 29 |
 | Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | Southfield, Southgate and 1 more, MI |  | Dec 28 |
 | ProSmile | [General Dentist](https://carejobs.now/jobs/prosmile/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Kalamazoo and Wyoming, MI |  | Dec 28 |
-| Great Expressions Dental Centers | [Dentist](https://carejobs.now/jobs/great-expressions-dental-centers/dentist?utm_source=github&utm_medium=dental-jobs-list) | Livonia, MI |  | Dec 24 |
 | MedSource Consultants | [Dentist](https://carejobs.now/jobs/medsource-consultants/dentist?utm_source=github&utm_medium=dental-jobs-list) | Kalamazoo, MI |  | Dec 21 |
 | VitalCore Health Strategies | [Dentist (DMD, DDS)](https://carejobs.now/jobs/vitalcore-health-strategies/dentist-dmd-dds?utm_source=github&utm_medium=dental-jobs-list) | St. Joseph, MI |  | Dec 17 |
 | HealthDrive | [Dentist](https://carejobs.now/jobs/healthdrive/dentist?utm_source=github&utm_medium=dental-jobs-list) | Grand Rapids, MI |  | Dec 17 |

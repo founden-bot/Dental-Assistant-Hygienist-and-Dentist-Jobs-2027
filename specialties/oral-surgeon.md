@@ -5,9 +5,9 @@ description: "70 open jobs whose title says oral surgeon, with the place and the
 
 # Oral Surgeon Jobs (2027)
 
-**70 open jobs on this list whose title names this work, in 37 states. Updated Dec 31, 2026.**
+**70 open jobs on this list whose title names this work, in 37 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Oral surgeon jobs, all of them with filters](https://carejobs.now/occupations/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) · [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -30,7 +30,7 @@ description: "70 open jobs whose title says oral surgeon, with the place and the
 | Huntsville Hospital Health System | [CLN Clinic Assistant Oral Maxillofacial Surgeon - PRN - First Shift](https://carejobs.now/jobs/hh-health-system/cln-clinic-assistant-oral-maxillofacial-surgeon-prn-first-shift?utm_source=github&utm_medium=dental-jobs-list) | Huntsville, AL |  | Dec 12 |
 | Sage Dental | [Oral Surgeon](https://carejobs.now/jobs/sage-dental/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Ormond Beach, FL |  | Dec 11 |
 | Smile Brands | [Oral Surgeon](https://carejobs.now/jobs/smile-brands/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Fresno and Alameda, CA |  | Dec 11 |
-| Aspen Dental | [Oral Surgeon-DDS/DMD](https://carejobs.now/jobs/aspen-dental/oral-surgeon-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Fort Myers, Naples and 1 more, FL |  | Dec 9 |
+| Aspen Dental | [Oral Surgeon-DDS/DMD](https://carejobs.now/jobs/aspen-dental/oral-surgeon-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Fort Myers, FL |  | Dec 9 |
 | Aspen Dental | [Oral Surgeon](https://carejobs.now/jobs/aspen-dental/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH | $650,000/year | Dec 8 |
 | MB2 Dental | [Oral Surgeon](https://carejobs.now/jobs/mb2-dental/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Columbus, IN |  | Dec 8 |
 | Hero Practice Services | [Oral Surgeon](https://carejobs.now/jobs/hero-practice-services/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Wichita, Topeka and 1 more, KS |  | Dec 7 |

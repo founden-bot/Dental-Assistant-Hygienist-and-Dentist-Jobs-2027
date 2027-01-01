@@ -5,15 +5,15 @@ description: "9 open dental assistant, dental hygienist and dentist jobs in Yaki
 
 # Dental Assistant, Hygienist and Dentist Jobs in Yakima, WA (2027)
 
-**9 open dental assistant, dental hygienist and dentist jobs in Yakima, WA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Washington: [dental assistants](https://carejobs.now/occupations/dental-assistant/washington?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/washington?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/washington?utm_source=github&utm_medium=dental-jobs-list).
+**9 open dental assistant, dental hygienist and dentist jobs in Yakima, WA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Washington: [dental assistants](https://carejobs.now/occupations/dental-assistant/washington?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/washington?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/washington?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Washington](../states/washington.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$43/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$43/hr | Dec 31 |
 | Willamette Dental Group | [Dental Hygienist](https://carejobs.now/jobs/willamette-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | $45-$75/hr | Dec 30 |
 | Yakima Neighborhood Health Services | [Dental Assistant - Yakima, WA](https://carejobs.now/jobs/yakima-neighborhood-health-services/dental-assistant-yakima-wa?utm_source=github&utm_medium=dental-jobs-list) | $23-$25/hr | Dec 30 |
 | Yakima Neighborhood Health Services | [Dental Hygienist - Yakima, WA](https://carejobs.now/jobs/yakima-neighborhood-health-services/dental-hygienist-yakima-wa?utm_source=github&utm_medium=dental-jobs-list) | $48-$50/hr | Dec 30 |

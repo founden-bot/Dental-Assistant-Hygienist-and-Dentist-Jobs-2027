@@ -7,7 +7,7 @@ description: "62 open dental assistant, dental hygienist and dentist jobs in New
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,13 +17,13 @@ Jump to: [Dental assistants](#dental-assistants) (30), [Dental hygienists](#dent
 
 ## Dental assistants
 
-**30 open in New Mexico. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.75 and $25.75, with $24.00 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/new-mexico?utm_source=github&utm_medium=dental-jobs-list).
+**30 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.75 and $25.75, with $24.00 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/new-mexico?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Hero Practice Services | [Dental Assistant](https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Albuquerque, NM | $15-$28/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Santa Fe and Albuquerque, NM | $15-$43/hr | Dec 31 |
 | Familia Dental & Vivid Smiles | [Dental Assistant](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Española, Carlsbad and 1 more, NM |  | Dec 30 |
-| Hero Practice Services | [Dental Assistant](https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Albuquerque, NM | $15-$28/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Santa Fe and Albuquerque, NM | $15-$43/hr | Dec 30 |
 | Aspen Dental | [Dental Assistant - Expanded Functions](https://carejobs.now/jobs/aspen-dental/dental-assistant-expanded-functions?utm_source=github&utm_medium=dental-jobs-list) | Albuquerque, NM | $16-$40/hr | Dec 30 |
 | Presbyterian Medical Services | [Dental Assistant II](https://carejobs.now/jobs/presbyterian-medical-services/dental-assistant-ii?utm_source=github&utm_medium=dental-jobs-list) | Santa Fe, Loving and 1 more, NM |  | Dec 21 |
 | Presbyterian Medical Services | [Dental Assistant III](https://carejobs.now/jobs/presbyterian-medical-services/dental-assistant-iii?utm_source=github&utm_medium=dental-jobs-list) | Santa Fe, NM |  | Dec 21 |
@@ -52,7 +52,7 @@ Jump to: [Dental assistants](#dental-assistants) (30), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**10 open in New Mexico. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/new-mexico?utm_source=github&utm_medium=dental-jobs-list).
+**10 open in New Mexico. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/new-mexico?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -69,11 +69,11 @@ Jump to: [Dental assistants](#dental-assistants) (30), [Dental hygienists](#dent
 
 ## Dentists
 
-**22 open in New Mexico. Updated Dec 31, 2026.** The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/new-mexico?utm_source=github&utm_medium=dental-jobs-list).
+**22 open in New Mexico. Updated Jan 1, 2027.** The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/new-mexico?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Albuquerque, NM |  | Dec 30 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Albuquerque, NM |  | Dec 31 |
 | First Choice Community Healthcare | [Dentist](https://carejobs.now/jobs/first-choice-community-healthcare/dentist?utm_source=github&utm_medium=dental-jobs-list) | Albuquerque, NM |  | Dec 29 |
 | Western Dental | [General Dentist](https://carejobs.now/jobs/western-dental/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Rio Rancho, NM |  | Dec 17 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | Albuquerque, Roswell and 1 more, NM |  | Dec 17 |
@@ -83,9 +83,9 @@ Jump to: [Dental assistants](#dental-assistants) (30), [Dental hygienists](#dent
 | La Clinica de Familia | [Dentist (04-05)](https://carejobs.now/jobs/la-clinica-de-familia/dentist-04-05?utm_source=github&utm_medium=dental-jobs-list) | Anthony, NM |  | Oct 29 |
 | Familia Dental & Vivid Smiles | [General Dentist – Hobbs, NM](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/general-dentist-hobbs-nm?utm_source=github&utm_medium=dental-jobs-list) | Hobbs, NM | $250000-$500000/yr | Oct 20 |
 | Familia Dental & Vivid Smiles | [General Dentist - Roswell, NM](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/general-dentist-roswell-nm?utm_source=github&utm_medium=dental-jobs-list) | Roswell, NM | $250000-$500000/yr | Oct 20 |
+| Familia Dental & Vivid Smiles | [Orthodontist – Hobbs, NM](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/orthodontist-hobbs-nm?utm_source=github&utm_medium=dental-jobs-list) | Hobbs, NM | $400000-$500000/yr | Oct 20 |
 | DOCS Health | [RHRP - Oral Surgeon](https://carejobs.now/jobs/docs-health/rhrp-oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Albuquerque, NM |  | Oct 20 |
 | La Clinica de Familia | [Dentist (26-05)](https://carejobs.now/jobs/la-clinica-de-familia/dentist-26-05?utm_source=github&utm_medium=dental-jobs-list) | Las Cruces, NM | $164800/yr | Oct 20 |
-| Familia Dental & Vivid Smiles | [General Dentist – Carlsbad, NM](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/general-dentist-carlsbad-nm?utm_source=github&utm_medium=dental-jobs-list) | Carlsbad, NM | $250000-$500000/yr | Oct 16 |
 | Las Clinicas Del Norte | [Dentist- El Rito - El Rito, NM](https://carejobs.now/jobs/las-clinicas-del-norte/dentist-el-rito-el-rito-nm?utm_source=github&utm_medium=dental-jobs-list) | El Rito, NM | $160000-$200000/yr | Oct 1 |
 | El Centro Family Health | [Dentist - Las Vegas, NM](https://carejobs.now/jobs/el-centro-family-health/dentist-las-vegas-nm?utm_source=github&utm_medium=dental-jobs-list) | Las Vegas, NM |  | Sep 28 |
 | DOCS Health | [RHRP - Dentist](https://carejobs.now/jobs/docs-health/rhrp-dentist?utm_source=github&utm_medium=dental-jobs-list) | Carlsbad, NM |  | Apr 24 |

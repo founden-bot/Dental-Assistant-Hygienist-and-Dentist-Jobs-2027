@@ -1,31 +1,34 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Washington (2027)"
-description: "120 open dental assistant, dental hygienist and dentist jobs in Washington, at Mosaic Dental Collective, Willamette Dental Group, Sea Mar Community Health Centers and others, with the pay each posting states. Updated every day."
+description: "121 open dental assistant, dental hygienist and dentist jobs in Washington, at Mosaic Dental Collective, Willamette Dental Group, Sea Mar Community Health Centers and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Washington (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Seattle](../cities/seattle-wa.md) (16), [Yakima](../cities/yakima-wa.md) (9), [Bellevue](../cities/bellevue-wa.md) (8), [Tacoma](../cities/tacoma-wa.md) (5), [Tumwater](../cities/tumwater-wa.md) (5), [Vancouver](../cities/vancouver-wa.md) (5)
+By city: [Seattle](../cities/seattle-wa.md) (17), [Yakima](../cities/yakima-wa.md) (9), [Bellevue](../cities/bellevue-wa.md) (8), [Tacoma](../cities/tacoma-wa.md) (5), [Tumwater](../cities/tumwater-wa.md) (5), [Vancouver](../cities/vancouver-wa.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (62), [Dental hygienists](#dental-hygienists) (27), [Dentists](#dentists) (31)
+Jump to: [Dental assistants](#dental-assistants) (63), [Dental hygienists](#dental-hygienists) (27), [Dentists](#dentists) (31)
 
 ## Dental assistants
 
-**62 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $24.40 and $29.96, with $26.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/washington?utm_source=github&utm_medium=dental-jobs-list).
+**63 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $24.40 and $29.48, with $25.91 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/washington?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Dental Assistant](https://carejobs.now/jobs/amergis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Shoreline and Clallam Bay, WA |  | Jan 1 |
+| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Tacoma, WA |  | Jan 1 |
+| Lone Peak Dental Group | [Dental Assistant Registered/Certified](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-registered-certified?utm_source=github&utm_medium=dental-jobs-list) | Tacoma, WA |  | Jan 1 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Yakima, Puyallup and 1 more, WA | $15-$43/hr | Dec 31 |
+| Dentologie | [Dental Assistant](https://carejobs.now/jobs/dentologie/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Seattle, WA | $18-$32/hr | Dec 31 |
+| UW Medicine | [Dental Assistant 1](https://carejobs.now/jobs/uw-medicine/dental-assistant-1?utm_source=github&utm_medium=dental-jobs-list) | Seattle, WA | $44,556.00/year | Dec 31 |
 | Yakima Neighborhood Health Services | [Dental Assistant - Yakima, WA](https://carejobs.now/jobs/yakima-neighborhood-health-services/dental-assistant-yakima-wa?utm_source=github&utm_medium=dental-jobs-list) | Yakima, WA | $23-$25/hr | Dec 30 |
-| Amergis Healthcare Staffing | [Dental Assistant](https://carejobs.now/jobs/amergis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Clallam Bay, WA |  | Dec 30 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Yakima, Puyallup and 1 more, WA | $15-$43/hr | Dec 30 |
 | Mosaic Dental Collective | [Registered Dental Assistant - Dr. Richard Weigand, DDS - Spokane](https://carejobs.now/jobs/mosaic-dental-collective/registered-dental-assistant-dr-richard-weigand-dds-spokane?utm_source=github&utm_medium=dental-jobs-list) | Spokane, WA | $21-$25.34 hr | Dec 30 |
-| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Tacoma, WA |  | Dec 29 |
 | btyDENTAL | [Dental Assistant](https://carejobs.now/jobs/btydental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Redmond, Seattle and 5 more, WA | $19-$29/hr | Dec 29 |
 | Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Spokane Valley and Vancouver, WA | $22-$30/hr | Dec 28 |
 | Willamette Dental Group | [On-Call Dental Assistant](https://carejobs.now/jobs/willamette-dental-group/on-call-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Olympia, WA | $33.18-$47.82/hr | Dec 22 |
@@ -38,18 +41,16 @@ Jump to: [Dental assistants](#dental-assistants) (62), [Dental hygienists](#dent
 | MB2 Dental | [Dental Assistant](https://carejobs.now/jobs/mb2-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bellevue and Kennewick, WA |  | Dec 17 |
 | MB2 Dental | [Registered Dental Assistant](https://carejobs.now/jobs/mb2-dental/registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Shelton and Port Angeles, WA |  | Dec 17 |
 | Lone Peak Dental Group | [Dental Assistant Registered/Certified Part Time](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-registered-certified-part-time?utm_source=github&utm_medium=dental-jobs-list) | Tumwater, WA |  | Dec 17 |
-| Dentologie | [Dental Assistant](https://carejobs.now/jobs/dentologie/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Seattle, WA | $25-$32/hr | Dec 17 |
 | Smile Brands | [Dental Assistant](https://carejobs.now/jobs/smile-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bonney Lake, WA |  | Dec 16 |
 | Smile Brands | [Dental Assistant (with RDA)](https://carejobs.now/jobs/smile-brands/dental-assistant-with-rda?utm_source=github&utm_medium=dental-jobs-list) | Seattle, Olympia and 1 more, WA |  | Dec 16 |
 | Comprehensive Mobile Care | [$30+/hr Part Time Dental Assistant / $500 Sign On Bonus](https://carejobs.now/jobs/comprehensive-mobile-care/30-hr-part-time-dental-assistant-500-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Seattle, WA | $30+/hr | Dec 15 |
 | DOCS Health | [Dental Assistant](https://carejobs.now/jobs/docs-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Tacoma, Seattle and 1 more, WA |  | Dec 15 |
 | Mosaic Dental Collective | [Registered Dental Assistant - Bellevue Dental Care](https://carejobs.now/jobs/mosaic-dental-collective/registered-dental-assistant-bellevue-dental-care?utm_source=github&utm_medium=dental-jobs-list) | Bellevue, WA | $28.15-$32.38 hr | Dec 14 |
 | Wellpath | [Dental Assistant PRN](https://carejobs.now/jobs/wellpath/dental-assistant-prn?utm_source=github&utm_medium=dental-jobs-list) | Vancouver, WA |  | Dec 12 |
-| Lone Peak Dental Group | [Dental Assistant - Registered/Certified](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-registered-certified?utm_source=github&utm_medium=dental-jobs-list) | Tacoma, WA |  | Dec 12 |
 | Unity Care NW | [Dental Assistant](https://carejobs.now/jobs/unity-care-nw/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bellingham, WA | $26.31-$30.91/hr | Dec 8 |
 | Affordable Dentures & Implants | [Dental Assistant - Olympia](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant-olympia?utm_source=github&utm_medium=dental-jobs-list) | Olympia, WA | $24-$27/hr | Nov 26 |
 | Sea Mar Community Health Centers | [Dental Assistant I](https://carejobs.now/jobs/sea-mar-community-health-centers/dental-assistant-i?utm_source=github&utm_medium=dental-jobs-list) | Ocean Shores, Vancouver and 3 more, WA |  | Nov 23 |
-| Comprehensive Mobile Care | [$30+/hr Full Time Dental Assistant / $500 Sign On Bonus](https://carejobs.now/jobs/comprehensive-mobile-care/30-hr-full-time-dental-assistant-500-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Seattle, WA | $30+/hr | Nov 9 |
+| Comprehensive Mobile Care | [$30+/hr Full Time Dental Assistant / $500 Sign On Bonus](https://carejobs.now/jobs/comprehensive-mobile-care/30-hr-full-time-dental-assistant-500-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Seattle, WA | $29+/hr | Nov 9 |
 | Avanta Dental | [FT Dental Assistant](https://carejobs.now/jobs/avanta-dental/ft-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Yakima, WA |  | Oct 29 |
 | Smile Brands | [Dental Assistant - New Grads Welcome](https://carejobs.now/jobs/smile-brands/dental-assistant-new-grads-welcome?utm_source=github&utm_medium=dental-jobs-list) | Bellevue, WA | $22-$28/hr | Oct 21 |
 | Sea Mar Community Health Centers | [Dental Assistant 1](https://carejobs.now/jobs/sea-mar-community-health-centers/dental-assistant-1?utm_source=github&utm_medium=dental-jobs-list) | Vancouver, WA | $22.34 per hour | Oct 14 |
@@ -60,17 +61,16 @@ Jump to: [Dental assistants](#dental-assistants) (62), [Dental hygienists](#dent
 | Cowlitz Family Health Center | [Dental Assistant - On Call](https://carejobs.now/jobs/cowlitz-family-health-center/dental-assistant-on-call?utm_source=github&utm_medium=dental-jobs-list) | Longview, WA | $23.62-$25.44/hr | Jul 29 |
 | Sea Mar Community Health Centers | [Dental Assistant II](https://carejobs.now/jobs/sea-mar-community-health-centers/dental-assistant-ii?utm_source=github&utm_medium=dental-jobs-list) | Marysville, Vashon and 6 more, WA |  | Jul 6 |
 | btyDENTAL | [Experienced Dental Assistant](https://carejobs.now/jobs/btydental/experienced-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Arlington and Lynnwood, WA | $23-$29/hr | Jun 29 |
-| DOCS Health | [Dental Assistants! Serve Those Who Serve: Join Our Mission in Military Health Readiness.](https://carejobs.now/jobs/docs-health/dental-assistants-serve-those-who-serve-join-our-mission-in-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | Cheney and Spokane Valley, WA |  | Apr 28 |
 
 ## Dental hygienists
 
-**27 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $57.00 and $74.50, with $61.50 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/washington?utm_source=github&utm_medium=dental-jobs-list).
+**27 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $57.00 and $74.50, with $61.50 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/washington?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Dental Hygienist](https://carejobs.now/jobs/amergis/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Aberdeen, WA |  | Jan 1 |
 | Yakima Neighborhood Health Services | [Dental Hygienist - Yakima, WA](https://carejobs.now/jobs/yakima-neighborhood-health-services/dental-hygienist-yakima-wa?utm_source=github&utm_medium=dental-jobs-list) | Yakima, WA | $48-$50/hr | Dec 30 |
 | Willamette Dental Group | [Dental Hygienist](https://carejobs.now/jobs/willamette-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Richland, Yakima and 3 more, WA | $45-$75/hr | Dec 30 |
-| Amergis Healthcare Staffing | [Dental Hygienist](https://carejobs.now/jobs/amergis/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Aberdeen, WA |  | Dec 30 |
 | MB2 Dental | [Registered Dental Hygienist](https://carejobs.now/jobs/mb2-dental/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Shelton and Seattle, WA |  | Dec 17 |
 | Smile Brands | [Dental Hygienist](https://carejobs.now/jobs/smile-brands/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Spokane Valley, Silverdale and 9 more, WA |  | Dec 16 |
 | Big Smiles | [Registered Dental Hygienist](https://carejobs.now/jobs/big-smiles/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Snohomish and Spokane, WA |  | Dec 16 |
@@ -90,11 +90,11 @@ Jump to: [Dental assistants](#dental-assistants) (62), [Dental hygienists](#dent
 
 ## Dentists
 
-**31 open in Washington. Updated Dec 31, 2026.** The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/washington?utm_source=github&utm_medium=dental-jobs-list).
+**31 open in Washington. Updated Jan 1, 2027.** The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/washington?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Dentologie | [Associate Dentist](https://carejobs.now/jobs/dentologie/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Seattle, WA |  | Dec 24 |
+| Dentologie | [Associate Dentist](https://carejobs.now/jobs/dentologie/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Seattle, WA |  | Dec 31 |
 | btyDENTAL | [Associate Dentist](https://carejobs.now/jobs/btydental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Bellevue, University Place and 2 more, WA |  | Dec 23 |
 | Lone Peak Dental Group | [Dentist](https://carejobs.now/jobs/lone-peak-dental-group/dentist?utm_source=github&utm_medium=dental-jobs-list) | Washington |  | Dec 16 |
 | Lone Peak Dental Group | [Orthodontist](https://carejobs.now/jobs/lone-peak-dental-group/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Aberdeen, WA |  | Dec 14 |

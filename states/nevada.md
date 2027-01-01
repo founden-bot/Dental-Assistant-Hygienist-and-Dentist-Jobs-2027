@@ -7,7 +7,7 @@ description: "47 open dental assistant, dental hygienist and dentist jobs in Nev
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,12 +17,12 @@ Jump to: [Dental assistants](#dental-assistants) (25), [Dental hygienists](#dent
 
 ## Dental assistants
 
-**25 open in Nevada. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.25 and $26.00, with $22.48 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/nevada?utm_source=github&utm_medium=dental-jobs-list).
+**25 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.25 and $26.00, with $22.48 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/nevada?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Carson City, NV |  | Jan 1 |
 | Bluetree Practice Services | [Dental Assistant](https://carejobs.now/jobs/bluetree-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Fallon and Fernley, NV | $15-$20/hr | Dec 30 |
-| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Carson City, NV |  | Dec 29 |
 | btyDENTAL | [Dental Assistant](https://carejobs.now/jobs/btydental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Las Vegas, NV | $19-$29/hr | Dec 29 |
 | Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Reno, NV | $22-$30/hr | Dec 28 |
 | Aspen Dental | [Dental Assistant - Oral Surgery](https://carejobs.now/jobs/aspen-dental/dental-assistant-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | Carson City, NV | $16-$39/hr | Dec 23 |
@@ -46,11 +46,11 @@ Jump to: [Dental assistants](#dental-assistants) (25), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**10 open in Nevada. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/nevada?utm_source=github&utm_medium=dental-jobs-list).
+**10 open in Nevada. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/nevada?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Pahrump, NV |  | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Pahrump, NV |  | Dec 31 |
 | Primecare Benefits | [Contract Registered Dental Hygienist (RDH) - Las Vegas, NV](https://carejobs.now/jobs/primecare-benefits/contract-registered-dental-hygienist-rdh-las-vegas-nv?utm_source=github&utm_medium=dental-jobs-list) | Las Vegas, NV |  | Dec 23 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Henderson and Reno, NV |  | Dec 17 |
 | Bluetree Practice Services | [Registered Dental Hygienist (RDH) Full or Part Time](https://carejobs.now/jobs/bluetree-practice-services/registered-dental-hygienist-rdh-full-or-part-time?utm_source=github&utm_medium=dental-jobs-list) | Fallon, NV | $48.00- 52.00 per hour | Dec 10 |
@@ -63,11 +63,11 @@ Jump to: [Dental assistants](#dental-assistants) (25), [Dental hygienists](#dent
 
 ## Dentists
 
-**12 open in Nevada. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/nevada?utm_source=github&utm_medium=dental-jobs-list).
+**12 open in Nevada. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/nevada?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Las Vegas, NV |  | Dec 30 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Las Vegas, NV |  | Dec 31 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Reno and Carson City, NV |  | Dec 30 |
 | Primecare Benefits | [Full Time General Dentist - Las Vegas, NV](https://carejobs.now/jobs/primecare-benefits/full-time-general-dentist-las-vegas-nv?utm_source=github&utm_medium=dental-jobs-list) | Las Vegas, NV |  | Dec 23 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | Las Vegas, NV |  | Dec 17 |

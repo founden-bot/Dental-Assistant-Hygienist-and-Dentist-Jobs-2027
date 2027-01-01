@@ -5,9 +5,9 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Smile 
 
 # Smile Brands: dental assistant, dental hygienist and dentist jobs (2027)
 
-**22 open dental assistant, dental hygienist and dentist jobs at Smile Brands on this list. Updated Dec 31, 2026.** [Smile Brands on CareJobs.Now](https://carejobs.now/employers/smile-brands?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**21 open dental assistant, dental hygienist and dentist jobs at Smile Brands on this list. Updated Jan 1, 2027.** [Smile Brands on CareJobs.Now](https://carejobs.now/employers/smile-brands?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -19,7 +19,6 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Smile 
 | [Oral Surgeon](https://carejobs.now/jobs/smile-brands/oral-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Fresno and Alameda, CA |  | Dec 11 |
 | [Locum General Dentist](https://carejobs.now/jobs/smile-brands/locum-general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Little Rock and Fayetteville, AR |  | Dec 10 |
 | [Dental Assistant (with EFDA)](https://carejobs.now/jobs/smile-brands/dental-assistant-with-efda?utm_source=github&utm_medium=dental-jobs-list) | Shamokin Dam, PA | $25 - $32/hr | Dec 9 |
-| [Dental Assistant- Oral Surgery](https://carejobs.now/jobs/smile-brands/dental-assistant-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | Tampa, FL | $25-$27/hr | Dec 8 |
 | [Dental Hygienist- Travel](https://carejobs.now/jobs/smile-brands/dental-hygienist-travel?utm_source=github&utm_medium=dental-jobs-list) | Farmington and Minneapolis, MN |  | Dec 1 |
 | [Dental Hygienist-traveling](https://carejobs.now/jobs/smile-brands/dental-hygienist-traveling?utm_source=github&utm_medium=dental-jobs-list) | Oshkosh and Manitowoc, WI | $55-$65/hr | Nov 24 |
 | [General Dentist](https://carejobs.now/jobs/smile-brands/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Chandler, Green Valley and 1 more, AZ |  | Nov 21 |

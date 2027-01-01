@@ -7,7 +7,7 @@ description: "113 open dental assistant, dental hygienist and dentist jobs in Co
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,12 +17,13 @@ Jump to: [Dental assistants](#dental-assistants) (52), [Dental hygienists](#dent
 
 ## Dental assistants
 
-**52 open in Colorado. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $24.06 and $27.51, with $26.03 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/colorado?utm_source=github&utm_medium=dental-jobs-list).
+**52 open in Colorado. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $24.06 and $27.51, with $26.03 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/colorado?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Hero Practice Services | [Dental Assistant](https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Colorado Springs, CO | $15-$28/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lakewood, Brighton and 3 more, CO | $15-$43/hr | Dec 30 |
+| Hero Practice Services | [Dental Assistant](https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Colorado Springs, CO | $15-$28/hr | Dec 31 |
+| Hero Practice Services | [Orthodontic Assistant](https://carejobs.now/jobs/hero-practice-services/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Greeley and Commerce City, CO | $17.50-$31/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lakewood, Brighton and 3 more, CO | $15-$43/hr | Dec 31 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Colorado Springs, CO |  | Dec 29 |
 | Salud Family Health | [Dental Assistant Lead](https://carejobs.now/jobs/salud-family-health/dental-assistant-lead?utm_source=github&utm_medium=dental-jobs-list) | Estes Park, CO | $22 - $27.5/hour | Dec 29 |
 | Salud Family Health | [Dental Assistant](https://carejobs.now/jobs/salud-family-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Fort Morgan and Sterling, CO | $21 - $26.5/hour | Dec 29 |
@@ -41,7 +42,6 @@ Jump to: [Dental assistants](#dental-assistants) (52), [Dental hygienists](#dent
 | DOCS Health | [Dental Assistant](https://carejobs.now/jobs/docs-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Denver, Lakewood and 2 more, CO |  | Dec 15 |
 | American Dental Companies | [Dental Assistant - Colorado Springs, CO](https://carejobs.now/jobs/american-dental-companies/dental-assistant-colorado-springs-co?utm_source=github&utm_medium=dental-jobs-list) | Colorado Springs, CO | $23-$26/hr | Dec 15 |
 | Hero Practice Services | [Dental Assistant EDDA](https://carejobs.now/jobs/hero-practice-services/dental-assistant-edda?utm_source=github&utm_medium=dental-jobs-list) | Aurora, Colorado Springs and 1 more, CO | $20-$31/hr | Dec 14 |
-| Hero Practice Services | [Orthodontic Assistant](https://carejobs.now/jobs/hero-practice-services/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Greeley and Commerce City, CO | $17.50-$31/hr | Dec 14 |
 | Mountain Family Health Centers | [Dental Assistant Float](https://carejobs.now/jobs/mountain-family-health-centers/dental-assistant-float?utm_source=github&utm_medium=dental-jobs-list) | Glenwood Springs, CO | $21.19-$23.54/hr | Dec 10 |
 | Affordable Dentures & Implants | [Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Wheat Ridge and Denver, CO |  | Dec 8 |
 | Sunrise Community Health | [Dental Assistant](https://carejobs.now/jobs/sunrise-community-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Greeley and Loveland, CO | $19.11-$25.29/hr | Dec 7 |
@@ -64,11 +64,11 @@ Jump to: [Dental assistants](#dental-assistants) (52), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**26 open in Colorado. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $53.88 and $61.38, with $59.00 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/colorado?utm_source=github&utm_medium=dental-jobs-list).
+**26 open in Colorado. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $53.88 and $61.38, with $59.00 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/colorado?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Greeley, Colorado Springs and 1 more, CO |  | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Greeley, Colorado Springs and 1 more, CO |  | Dec 31 |
 | Salud Family Health | [Dental Hygienist - with Benefits](https://carejobs.now/jobs/salud-family-health/dental-hygienist-with-benefits?utm_source=github&utm_medium=dental-jobs-list) | Frederick, Commerce City and 2 more, CO | $86,000-$99,100/yr | Dec 29 |
 | WSI Healthcare Personnel | [Dental Hygienist - Sterling, CO](https://carejobs.now/jobs/wsi-healthcare-personnel/dental-hygienist-sterling-co?utm_source=github&utm_medium=dental-jobs-list) | Sterling, CO | $40-$82/hr | Dec 28 |
 | Denver Health | [Dental Hygienist, Medical-Dental Integration and Patient Services- Eastside Dental Clinic](https://carejobs.now/jobs/denver-health/dental-hygienist-medical-dental-integration-and-patient-services-eastside-dental-clinic?utm_source=github&utm_medium=dental-jobs-list) | Denver, CO | $80,000.00 - $120,000.00 / yr | Dec 21 |
@@ -91,12 +91,12 @@ Jump to: [Dental assistants](#dental-assistants) (52), [Dental hygienists](#dent
 
 ## Dentists
 
-**35 open in Colorado. Updated Dec 31, 2026.** The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/colorado?utm_source=github&utm_medium=dental-jobs-list).
+**35 open in Colorado. Updated Jan 1, 2027.** The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/colorado?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Loveland, CO |  | Dec 31 |
 | Amergis Healthcare Staffing | [Dentist](https://carejobs.now/jobs/amergis/dentist?utm_source=github&utm_medium=dental-jobs-list) | Delta and Cañon City, CO | $70-$150/hr | Dec 30 |
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Loveland, CO |  | Dec 30 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Greeley, CO |  | Dec 30 |
 | Comprehensive Mobile Care | [Part-Time Dentist / Outpatient Clinic Setting](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting?utm_source=github&utm_medium=dental-jobs-list) | Montrose, CO |  | Dec 29 |
 | Western Dental | [General Dentist](https://carejobs.now/jobs/western-dental/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Denver, Castle Rock and 1 more, CO |  | Dec 17 |

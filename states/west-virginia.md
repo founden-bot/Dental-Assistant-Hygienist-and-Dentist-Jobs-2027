@@ -7,7 +7,7 @@ description: "18 open dental assistant, dental hygienist and dentist jobs in Wes
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,12 +17,12 @@ Jump to: [Dental assistants](#dental-assistants) (10), [Dentists](#dentists) (8)
 
 ## Dental assistants
 
-**10 open in West Virginia. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/west-virginia?utm_source=github&utm_medium=dental-jobs-list).
+**10 open in West Virginia. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/west-virginia?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Charleston, Morgantown and 1 more, WV | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Martinsburg and Morgantown, WV | $13-$25/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Charleston, Morgantown and 1 more, WV | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Morgantown, WV | $13-$25/hr | Dec 31 |
 | Aspen Dental | [Dental Assistant - Expanded Functions](https://carejobs.now/jobs/aspen-dental/dental-assistant-expanded-functions?utm_source=github&utm_medium=dental-jobs-list) | Martinsburg, WV | $16-$40/hr | Dec 30 |
 | MB2 Dental | [Dental Assistant](https://carejobs.now/jobs/mb2-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Charleston, WV |  | Dec 17 |
 | Dental Care Alliance | [Dental Assistant](https://carejobs.now/jobs/dental-care-alliance/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Parksburg, WV |  | Dec 17 |
@@ -34,11 +34,11 @@ Jump to: [Dental assistants](#dental-assistants) (10), [Dentists](#dentists) (8)
 
 ## Dentists
 
-**8 open in West Virginia. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/west-virginia?utm_source=github&utm_medium=dental-jobs-list).
+**8 open in West Virginia. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/west-virginia?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Morgantown, WV |  | Dec 30 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Morgantown, WV |  | Dec 31 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Barboursville and Wheeling, WV |  | Dec 30 |
 | Smile Programs | [Dentist](https://carejobs.now/jobs/smile-programs/dentist?utm_source=github&utm_medium=dental-jobs-list) | Petersburg, WV |  | Dec 17 |
 | Shared Practices Group | [Lead Restorative Dentist (Smile Specialist): Full-Arch Implant Practice](https://carejobs.now/jobs/shared-practices-group/lead-restorative-dentist-smile-specialist-full-arch-implant-practice?utm_source=github&utm_medium=dental-jobs-list) | Morgantown, WV | $200000-$500000/yr | Dec 16 |

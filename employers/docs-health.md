@@ -5,18 +5,18 @@ description: "Open dental assistant, dental hygienist and dentist jobs at DOCS H
 
 # DOCS Health: dental assistant, dental hygienist and dentist jobs (2027)
 
-**31 open dental assistant, dental hygienist and dentist jobs at DOCS Health on this list. Updated Dec 31, 2026.** [DOCS Health on CareJobs.Now](https://carejobs.now/employers/docs-health?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**31 open dental assistant, dental hygienist and dentist jobs at DOCS Health on this list. Updated Jan 1, 2027.** [DOCS Health on CareJobs.Now](https://carejobs.now/employers/docs-health?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [AAFES - Dental Assistant](https://carejobs.now/jobs/docs-health/aafes-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ |  | Jan 1 |
 | [General Dentist](https://carejobs.now/jobs/docs-health/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Edwardsville, IL |  | Dec 28 |
 | [Dental Assistant](https://carejobs.now/jobs/docs-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Anchorage, Fairbanks and 1 more, AK |  | Dec 15 |
 | [Dental Assistant IMMEDIATE OPENINGS- JOIN OUR TEAM TODAY!](https://carejobs.now/jobs/docs-health/dental-assistant-immediate-openings-join-our-team-today?utm_source=github&utm_medium=dental-jobs-list) | Boyds, MD |  | Dec 4 |
-| [AAFES - Dental Assistant](https://carejobs.now/jobs/docs-health/aafes-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Ft Gordon and Fort Stewart, GA |  | Dec 1 |
 | [Dental Hygienist](https://carejobs.now/jobs/docs-health/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Luke AFB, AZ |  | Dec 1 |
 | [Dental Assistant - Full Time](https://carejobs.now/jobs/docs-health/dental-assistant-full-time?utm_source=github&utm_medium=dental-jobs-list) | Ft Gordon, GA |  | Nov 27 |
 | [Dental Hygienist- Full Time](https://carejobs.now/jobs/docs-health/dental-hygienist-full-time?utm_source=github&utm_medium=dental-jobs-list) | Glendale, AZ |  | Nov 27 |

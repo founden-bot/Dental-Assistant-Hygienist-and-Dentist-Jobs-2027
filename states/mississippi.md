@@ -7,7 +7,7 @@ description: "55 open dental assistant, dental hygienist and dentist jobs in Mis
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,12 +17,12 @@ Jump to: [Dental assistants](#dental-assistants) (14), [Dental hygienists](#dent
 
 ## Dental assistants
 
-**14 open in Mississippi. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.13 and $27.88, with $24.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/mississippi?utm_source=github&utm_medium=dental-jobs-list).
+**14 open in Mississippi. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.25 and $27.88, with $24.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/mississippi?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hattiesburg, MS | $15-$43/hr | Dec 30 |
-| Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Gulfport, Meridian and 2 more, MS | $13-$25/hr | Dec 29 |
+| Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Gulfport, Meridian and 2 more, MS | $13-$26/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hattiesburg, MS | $15-$43/hr | Dec 31 |
 | VitalCore Health Strategies | [Dental Assistant](https://carejobs.now/jobs/vitalcore-health-strategies/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Holly Springs, MS |  | Dec 23 |
 | Aspen Dental | [Dental Assistant - Oral Surgery](https://carejobs.now/jobs/aspen-dental/dental-assistant-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | Clinton, Pascagoula and 2 more, MS | $16-$39/hr | Dec 23 |
 | SGA Dental Partners | [Dental Assistant - Dental Group of Magee](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-dental-group-of-magee?utm_source=github&utm_medium=dental-jobs-list) | Magee, MS |  | Dec 17 |
@@ -38,7 +38,7 @@ Jump to: [Dental assistants](#dental-assistants) (14), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**11 open in Mississippi. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.88 and $63.13, with $57.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/mississippi?utm_source=github&utm_medium=dental-jobs-list).
+**11 open in Mississippi. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.88 and $63.13, with $57.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/mississippi?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ Jump to: [Dental assistants](#dental-assistants) (14), [Dental hygienists](#dent
 
 ## Dentists
 
-**30 open in Mississippi. Updated Dec 31, 2026.** The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/mississippi?utm_source=github&utm_medium=dental-jobs-list).
+**30 open in Mississippi. Updated Jan 1, 2027.** The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/mississippi?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

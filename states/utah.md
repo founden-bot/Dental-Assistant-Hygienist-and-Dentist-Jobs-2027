@@ -7,7 +7,7 @@ description: "56 open dental assistant, dental hygienist and dentist jobs in Uta
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,12 +17,12 @@ Jump to: [Dental assistants](#dental-assistants) (30), [Dental hygienists](#dent
 
 ## Dental assistants
 
-**30 open in Utah. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.00 and $22.00, with $20.00 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/utah?utm_source=github&utm_medium=dental-jobs-list).
+**30 open in Utah. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.00 and $22.00, with $20.00 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/utah?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | American Fork and Taylorsville, UT | $15-$43/hr | Dec 31 |
 | Specialty Dental Brands | [Orthodontic Assistant at Fairbanks Orthodontics](https://carejobs.now/jobs/specialty-dental-brands/orthodontic-assistant-at-fairbanks-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Lehi, UT |  | Dec 30 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | American Fork and Taylorsville, UT | $15-$43/hr | Dec 30 |
 | Aspen Dental | [Dental Assistant - Oral Surgery](https://carejobs.now/jobs/aspen-dental/dental-assistant-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | West Valley City, UT | $16-$39/hr | Dec 23 |
 | Specialty Dental Brands | [Orthodontic Assistant at Broadbent Orthodontics](https://carejobs.now/jobs/specialty-dental-brands/orthodontic-assistant-at-broadbent-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | North Ogden, UT |  | Dec 18 |
 | SGA Dental Partners | [Dental Assistant - TPT - Oquirrh Mountain Dental](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-tpt-oquirrh-mountain-dental?utm_source=github&utm_medium=dental-jobs-list) | South Jordan, UT |  | Dec 18 |
@@ -44,11 +44,11 @@ Jump to: [Dental assistants](#dental-assistants) (30), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**10 open in Utah. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $42.75 and $46.63, with $43.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/utah?utm_source=github&utm_medium=dental-jobs-list).
+**10 open in Utah. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $42.75 and $46.63, with $43.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/utah?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | West Bountiful and Riverdale, UT |  | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | West Bountiful and Riverdale, UT |  | Dec 31 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Salt Lake City and Orem, UT |  | Dec 17 |
 | Smile Brands | [Dental Hygienist](https://carejobs.now/jobs/smile-brands/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Salt Lake City, UT |  | Dec 16 |
 | Accelerate Dental | [Registered Dental Hygienist](https://carejobs.now/jobs/accelerate-dental/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Taylorsville, UT | $35-$50/hr | Dec 4 |
@@ -61,11 +61,11 @@ Jump to: [Dental assistants](#dental-assistants) (30), [Dental hygienists](#dent
 
 ## Dentists
 
-**16 open in Utah. Updated Dec 31, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/utah?utm_source=github&utm_medium=dental-jobs-list).
+**16 open in Utah. Updated Jan 1, 2027.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/utah?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Riverdale, UT |  | Dec 30 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Riverdale, UT |  | Dec 31 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Taylorsville, UT |  | Dec 30 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | Provo and Salt Lake City, UT |  | Dec 17 |
 | Accelerate Dental | [Associate Dentist- Mentorship & Partnership](https://carejobs.now/jobs/accelerate-dental/associate-dentist-mentorship-partnership?utm_source=github&utm_medium=dental-jobs-list) | Kamas and Farmington, UT |  | Dec 17 |
@@ -75,8 +75,8 @@ Jump to: [Dental assistants](#dental-assistants) (30), [Dental hygienists](#dent
 | American Dental Companies | [Associate Dentist - American Fork, UT](https://carejobs.now/jobs/american-dental-companies/associate-dentist-american-fork-ut?utm_source=github&utm_medium=dental-jobs-list) | American Fork, UT |  | Nov 10 |
 | Accelerate Dental | [Associate Dentist – Path to Ownership](https://carejobs.now/jobs/accelerate-dental/associate-dentist-path-to-ownership?utm_source=github&utm_medium=dental-jobs-list) | St. George, UT | $100000-$300000/yr | Nov 5 |
 | Accelerate Dental | [Associate Dentist – Experienced Doctor with Ownership Potential](https://carejobs.now/jobs/accelerate-dental/associate-dentist-experienced-doctor-with-ownership-potential?utm_source=github&utm_medium=dental-jobs-list) | Stansbury Park, UT | $100000-$300000/yr | Nov 3 |
+| SGA Dental Partners | [Dentist - Heritage Dental Associates](https://carejobs.now/jobs/sga-dental-partners/dentist-heritage-dental-associates?utm_source=github&utm_medium=dental-jobs-list) | Syracuse, UT | $850/day | Oct 19 |
 | American Dental Companies | [Associate Dentist - Herriman Hills Dental - Riverton, UT](https://carejobs.now/jobs/american-dental-companies/associate-dentist-herriman-hills-dental-riverton-ut?utm_source=github&utm_medium=dental-jobs-list) | Riverton, UT |  | Sep 22 |
-| SGA Dental Partners | [Dentist - Heritage Dental Associates](https://carejobs.now/jobs/sga-dental-partners/dentist-heritage-dental-associates?utm_source=github&utm_medium=dental-jobs-list) | Syracuse, UT |  | Sep 21 |
 | SGA Dental Partners | [Dentist - Comfort Dental of Clinton](https://carejobs.now/jobs/sga-dental-partners/dentist-comfort-dental-of-clinton?utm_source=github&utm_medium=dental-jobs-list) | Clinton, UT |  | Aug 11 |
 | DOCS Health | [RHRP - Dentist](https://carejobs.now/jobs/docs-health/rhrp-dentist?utm_source=github&utm_medium=dental-jobs-list) | Ogden, UT |  | Apr 24 |
 

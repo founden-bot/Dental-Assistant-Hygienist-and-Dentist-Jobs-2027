@@ -7,7 +7,7 @@ description: "57 open dental assistant, dental hygienist and dentist jobs in Lou
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,11 +17,11 @@ Jump to: [Dental assistants](#dental-assistants) (18), [Dental hygienists](#dent
 
 ## Dental assistants
 
-**18 open in Louisiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.88 and $26.50, with $21.00 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/louisiana?utm_source=github&utm_medium=dental-jobs-list).
+**18 open in Louisiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.88 and $26.50, with $21.00 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/louisiana?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hammond, Slidell and 2 more, LA | $15-$43/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hammond, Slidell and 2 more, LA | $15-$43/hr | Dec 31 |
 | Aspen Dental | [Dental Assistant - Expanded Functions](https://carejobs.now/jobs/aspen-dental/dental-assistant-expanded-functions?utm_source=github&utm_medium=dental-jobs-list) | Lake Charles, New Iberia and 2 more, LA | $16-$40/hr | Dec 30 |
 | Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Slidell, LA | $22-$30/hr | Dec 28 |
 | MB2 Dental | [Dental Assistant](https://carejobs.now/jobs/mb2-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Metairie, LA |  | Dec 17 |
@@ -40,11 +40,11 @@ Jump to: [Dental assistants](#dental-assistants) (18), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**12 open in Louisiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $36.00 and $51.50, with $47.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/louisiana?utm_source=github&utm_medium=dental-jobs-list).
+**12 open in Louisiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $36.00 and $51.50, with $47.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/louisiana?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Baton Rouge, Lafayette and 2 more, LA |  | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Baton Rouge, Lafayette and 2 more, LA |  | Dec 31 |
 | SGA Dental Partners | [Dental Hygienist - Miss Lou Ferriday](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-miss-lou-ferriday?utm_source=github&utm_medium=dental-jobs-list) | Ferriday, LA | $35 - 37 / hr | Dec 22 |
 | SGA Dental Partners | [Dental Hygienist - PT - Outshine Family Dental - Mandeville](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-pt-outshine-family-dental-mandeville?utm_source=github&utm_medium=dental-jobs-list) | Mandeville, LA | $35 / hr | Dec 22 |
 | Vitana Pediatric & Orthodontic Partners | [Dental Hygienist](https://carejobs.now/jobs/vitana-pediatric-and-orthodontic-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Bossier City, LA | $35-$60/hr | Dec 21 |
@@ -59,7 +59,7 @@ Jump to: [Dental assistants](#dental-assistants) (18), [Dental hygienists](#dent
 
 ## Dentists
 
-**27 open in Louisiana. Updated Dec 31, 2026.** The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/louisiana?utm_source=github&utm_medium=dental-jobs-list).
+**27 open in Louisiana. Updated Jan 1, 2027.** The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/louisiana?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

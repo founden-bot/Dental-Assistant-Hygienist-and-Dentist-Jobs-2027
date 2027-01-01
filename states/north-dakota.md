@@ -7,7 +7,7 @@ description: "13 open dental assistant, dental hygienist and dentist jobs in Nor
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Dental assistants](#dental-assistants) (5), [Dentists](#dentists) (8)
 
 ## Dental assistants
 
-**5 open in North Dakota. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/north-dakota?utm_source=github&utm_medium=dental-jobs-list).
+**5 open in North Dakota. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/north-dakota?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -29,11 +29,11 @@ Jump to: [Dental assistants](#dental-assistants) (5), [Dentists](#dentists) (8)
 
 ## Dentists
 
-**8 open in North Dakota. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/north-dakota?utm_source=github&utm_medium=dental-jobs-list).
+**8 open in North Dakota. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/north-dakota?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Minot, Grand Forks and 1 more, ND |  | Dec 30 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Minot, Grand Forks and 1 more, ND |  | Dec 31 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Minot, ND |  | Dec 30 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | Fargo, ND |  | Dec 17 |
 | Aria Care Partners | [Traveling Dentist – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dentist-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Dickinson, Bismarck and 1 more, ND |  | Nov 19 |

@@ -5,15 +5,15 @@ description: "7 open dental assistant, dental hygienist and dentist jobs in Chat
 
 # Dental Assistant, Hygienist and Dentist Jobs in Chattanooga, TN (2027)
 
-**7 open dental assistant, dental hygienist and dentist jobs in Chattanooga, TN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Tennessee: [dental assistants](https://carejobs.now/occupations/dental-assistant/tennessee?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/tennessee?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/tennessee?utm_source=github&utm_medium=dental-jobs-list).
+**7 open dental assistant, dental hygienist and dentist jobs in Chattanooga, TN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Tennessee: [dental assistants](https://carejobs.now/occupations/dental-assistant/tennessee?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/tennessee?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/tennessee?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Tennessee](../states/tennessee.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$43/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$43/hr | Dec 31 |
 | Mid America Health | [Dental Assistant](https://carejobs.now/jobs/mid-america-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $19-$27/hr | Dec 22 |
 | 360care | [Dental Hygienist Independent Practice](https://carejobs.now/jobs/360care/dental-hygienist-independent-practice?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 16 |
 | Star Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/star-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 12 |

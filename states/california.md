@@ -1,30 +1,32 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in California (2027)"
-description: "331 open dental assistant, dental hygienist and dentist jobs in California, at West Coast Dental, Western Dental, Aspen Dental and others, with the pay each posting states. Updated every day."
+description: "330 open dental assistant, dental hygienist and dentist jobs in California, at West Coast Dental, Western Dental, Aspen Dental and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in California (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Los Angeles](../cities/los-angeles-ca.md) (14), [Sacramento](../cities/sacramento-ca.md) (8), [Stockton](../cities/stockton-ca.md) (7), [San Diego](../cities/san-diego-ca.md) (5)
+By city: [Los Angeles](../cities/los-angeles-ca.md) (13), [Sacramento](../cities/sacramento-ca.md) (8), [Stockton](../cities/stockton-ca.md) (7), [San Diego](../cities/san-diego-ca.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (185), [Dental hygienists](#dental-hygienists) (42), [Dentists](#dentists) (104)
+Jump to: [Dental assistants](#dental-assistants) (184), [Dental hygienists](#dental-hygienists) (42), [Dentists](#dentists) (104)
 
 ## Dental assistants
 
-**185 open in California. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $24.25 and $30.36, with $27.23 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/california?utm_source=github&utm_medium=dental-jobs-list).
+**184 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $24.19 and $30.38, with $27.23 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/california?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Dental Assistant](https://carejobs.now/jobs/amergis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lodi and Sunnyvale, CA |  | Dec 30 |
-| Hero Practice Services | [Dental Assistant](https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Van Nuys, CA | $15-$28/hr | Dec 30 |
+| Amergis Healthcare Staffing | [Dental Assistant](https://carejobs.now/jobs/amergis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lodi, CA |  | Jan 1 |
+| DOCS Health | [AAFES - Dental Assistant](https://carejobs.now/jobs/docs-health/aafes-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Travis AFB, CA |  | Jan 1 |
+| Hero Practice Services | [Dental Assistant](https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Van Nuys, CA | $15-$28/hr | Dec 31 |
+| Hero Practice Services | [Orthodontic Assistant](https://carejobs.now/jobs/hero-practice-services/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Glendale, CA | $17.50-$31/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Modesto, Citrus Heights and 4 more, CA | $15-$43/hr | Dec 31 |
 | Omni Family Health | [Dental Assistant](https://carejobs.now/jobs/omni-family-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Wasco, CA | $22.5-$26.44/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Citrus Heights, Chico and 3 more, CA | $15-$43/hr | Dec 30 |
 | Aspen Dental | [Dental Assistant - Expanded Functions](https://carejobs.now/jobs/aspen-dental/dental-assistant-expanded-functions?utm_source=github&utm_medium=dental-jobs-list) | Stockton, CA | $16-$40/hr | Dec 30 |
 | Family Health Centers of San Diego | [Dental Assistant, Float](https://carejobs.now/jobs/family-health-centers-of-san-diego/dental-assistant-float?utm_source=github&utm_medium=dental-jobs-list) | San Diego, CA | $26.00 - $30.12/hour | Dec 30 |
 | West Coast Dental | [Dental Assistant](https://carejobs.now/jobs/west-coast-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Riverside, Hemet and 6 more, CA | $19-$24/hr | Dec 29 |
@@ -59,17 +61,15 @@ Jump to: [Dental assistants](#dental-assistants) (185), [Dental hygienists](#den
 | Choice Healthcare Services | [Registered Dental Assistant](https://carejobs.now/jobs/choice-healthcare-services/registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Vacaville, Stockton and 4 more, CA | $17.64-$29/hr | Dec 16 |
 | DOCS Health | [Dental Assistant](https://carejobs.now/jobs/docs-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Carlsbad, Stockton and 7 more, CA |  | Dec 15 |
 | TrueCare | [Registered Dental Assistant](https://carejobs.now/jobs/truecare/registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Ramona and Moreno Valley, CA | $27.83-$33.4/hr | Dec 15 |
-| Omni Family Health | [Registered Dental Assistant](https://carejobs.now/jobs/omni-family-health/registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bakersfield, Shafter and 1 more, CA | $23-$27.03/hr | Dec 14 |
-| Hero Practice Services | [Orthodontic Assistant](https://carejobs.now/jobs/hero-practice-services/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Glendale, CA | $17.50-$31/hr | Dec 14 |
 
 ## Dental hygienists
 
-**42 open in California. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $52.50 and $67.50, with $60.33 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/california?utm_source=github&utm_medium=dental-jobs-list).
+**42 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $52.50 and $67.50, with $60.33 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/california?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Visalia, CA |  | Dec 31 |
 | American Dental Companies | [Dental Hygienist - South Lake Tahoe, CA](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-south-lake-tahoe-ca?utm_source=github&utm_medium=dental-jobs-list) | South Lake Tahoe, CA | $65-$70/hr | Dec 30 |
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Visalia, CA |  | Dec 30 |
 | West Coast Dental | [RDH - Hygienist](https://carejobs.now/jobs/west-coast-dental/rdh-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Los Angeles, Pomona and 7 more, CA | $50-$85/hr | Dec 29 |
 | Kentuckiana Smile Partners | [Full-time Registered Dental Hygienist - Sacramento, CA](https://carejobs.now/jobs/kentuckiana-smile-partners/full-time-registered-dental-hygienist-sacramento-ca?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 21 |
 | Aligned Dental Partners | [Part-Time (Tues & Thurs) Registered Dental Hygienist - Walnut Creek, CA](https://carejobs.now/jobs/aligned-dental-partners/part-time-tues-thurs-registered-dental-hygienist-walnut-creek-ca?utm_source=github&utm_medium=dental-jobs-list) | Walnut Creek, CA |  | Dec 18 |
@@ -109,14 +109,15 @@ Jump to: [Dental assistants](#dental-assistants) (185), [Dental hygienists](#den
 
 ## Dentists
 
-**104 open in California. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $83.89 and $104.84, with $92.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/california?utm_source=github&utm_medium=dental-jobs-list).
+**104 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $83.89 and $104.84, with $92.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/california?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mosaic Dental Collective | [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 15 |
+| Children's Dental FunZone | [Dentist](https://carejobs.now/jobs/childrens-dental-funzone/dentist?utm_source=github&utm_medium=dental-jobs-list) | Van Nuys, Colton and 5 more, CA | $900 - $1,200/day | Dec 31 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Hollister, CA |  | Dec 31 |
 | Astrya Global | [Locum Physician - Dentist](https://carejobs.now/jobs/astrya-global/locum-physician-dentist?utm_source=github&utm_medium=dental-jobs-list) | Imperial, CA |  | Dec 30 |
 | West Coast Dental | [Orthodontist](https://carejobs.now/jobs/west-coast-dental/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Torrance and Menifee, CA | $150,000-$400,000/yr | Dec 30 |
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Hollister, CA |  | Dec 30 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Lompoc, CA |  | Dec 30 |
 | West Coast Dental | [Associate Dentist](https://carejobs.now/jobs/west-coast-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Los Angeles, Pomona and 8 more, CA | $150,000-$400,000/yr | Dec 29 |
 | Comprehensive Mobile Care | [Part-Time Dentist (DDS/DMD) – Victorville, CA / High Desert / $900/Visit](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-dds-dmd-victorville-ca-high-desert-900-visit?utm_source=github&utm_medium=dental-jobs-list) | Los Angeles, CA |  | Dec 29 |
@@ -152,5 +153,4 @@ Jump to: [Dental assistants](#dental-assistants) (185), [Dental hygienists](#den
 | Dental Views | [Associate Dentist](https://carejobs.now/jobs/dental-views/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Riverside, Murrieta and 2 more, CA |  | Nov 11 |
 | La Clinica de La Raza | [Dentist I (Temporary 0.4 FTE)](https://carejobs.now/jobs/la-clinica-de-la-raza/dentist-i-temporary-0-4-fte?utm_source=github&utm_medium=dental-jobs-list) | Union City, CA | $83.89/hr | Nov 11 |
 | Alameda Health System | [Staff Dentist](https://carejobs.now/jobs/alameda-health-system/staff-dentist?utm_source=github&utm_medium=dental-jobs-list) | Oakland, CA | $72.35-$120.58/hr | Nov 10 |
-| Comprehensive Community Health Centers | [Dentist (Part-Time/Full-Time)](https://carejobs.now/jobs/comprehensive-community-health-centers/dentist-part-time-full-time?utm_source=github&utm_medium=dental-jobs-list) | Los Angeles, CA | $72-$81/hr | Nov 9 |
 

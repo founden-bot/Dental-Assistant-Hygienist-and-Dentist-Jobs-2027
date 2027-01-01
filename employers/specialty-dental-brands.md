@@ -5,9 +5,9 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Specia
 
 # Specialty Dental Brands: dental assistant, dental hygienist and dentist jobs (2027)
 
-**42 open dental assistant, dental hygienist and dentist jobs at Specialty Dental Brands on this list. Updated Dec 31, 2026.** [Specialty Dental Brands on CareJobs.Now](https://carejobs.now/employers/specialty-dental-brands?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**41 open dental assistant, dental hygienist and dentist jobs at Specialty Dental Brands on this list. Updated Jan 1, 2027.** [Specialty Dental Brands on CareJobs.Now](https://carejobs.now/employers/specialty-dental-brands?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -50,7 +50,6 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Specia
 | [Orthodontic Assistant at H2 Orthodontics](https://carejobs.now/jobs/specialty-dental-brands/orthodontic-assistant-at-h2-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Kalispell, MT |  | Oct 1 |
 | [Dental Assistant at Anthem Pediatric Dentistry](https://carejobs.now/jobs/specialty-dental-brands/dental-assistant-at-anthem-pediatric-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Henderson, NV | $19 - $23/hour | Sep 30 |
 | [Professional Relations Coordinator at Associated Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/professional-relations-coordinator-at-associated-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | Coon Rapids, MN | $28-$32 hourly | Sep 25 |
-| [General Dentist Opportunity / Pediatric-Focused Practice](https://carejobs.now/jobs/specialty-dental-brands/general-dentist-opportunity-pediatric-focused-practice?utm_source=github&utm_medium=dental-jobs-list) | Oklahoma City, OK |  | Sep 21 |
 | [Orthodontic Assistant at Meyer Dana Orthodontics](https://carejobs.now/jobs/specialty-dental-brands/orthodontic-assistant-at-meyer-dana-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Rapid City, SD |  | Sep 18 |
 | [Orthodontic Assistant at Caggiano Orthodontics](https://carejobs.now/jobs/specialty-dental-brands/orthodontic-assistant-at-caggiano-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Parsippany, NJ |  | Sep 8 |
 | [Orthodontic Assistant at Rhode Island Children's Dentistry & Orthodontics](https://carejobs.now/jobs/specialty-dental-brands/orthodontic-assistant-at-rhode-island-children-s-dentistry-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | East Greenwich, RI | $21 - $26/hour | Sep 8 |

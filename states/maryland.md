@@ -1,35 +1,37 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Maryland (2027)"
-description: "103 open dental assistant, dental hygienist and dentist jobs in Maryland, at Benevis, Hero Practice Services, Laurel Dental Office and others, with the pay each posting states. Updated every day."
+description: "104 open dental assistant, dental hygienist and dentist jobs in Maryland, at Benevis, Hero Practice Services, Laurel Dental Office and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Maryland (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Baltimore](../cities/baltimore-md.md) (25), [Frederick](../cities/frederick-md.md) (8), [Bel Air](../cities/bel-air-md.md) (6), [Laurel](../cities/laurel-md.md) (5)
+By city: [Baltimore](../cities/baltimore-md.md) (25), [Frederick](../cities/frederick-md.md) (8), [Bel Air](../cities/bel-air-md.md) (6), [Gaithersburg](../cities/gaithersburg-md.md) (5), [Laurel](../cities/laurel-md.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dental-hygienists) (17), [Dentists](#dentists) (43)
+Jump to: [Dental assistants](#dental-assistants) (44), [Dental hygienists](#dental-hygienists) (17), [Dentists](#dentists) (43)
 
 ## Dental assistants
 
-**43 open in Maryland. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.75 and $27.00, with $25.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/maryland?utm_source=github&utm_medium=dental-jobs-list).
+**44 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.88 and $27.00, with $25.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/maryland?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Hero Practice Services | [Dental Assistant](https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Baltimore, MD | $15-$28/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Gaithersburg, Abingdon and 6 more, MD | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Frederick, Hagerstown and 1 more, MD | $18-$38/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Halethorpe and Towson, MD | $13-$25/hr | Dec 30 |
-| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bethesda and Silver Spring, MD |  | Dec 30 |
+| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Baltimore, MD |  | Jan 1 |
+| Hero Practice Services | [Dental Assistant](https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Baltimore, MD | $15-$28/hr | Dec 31 |
+| Hero Practice Services | [Orthodontic Assistant](https://carejobs.now/jobs/hero-practice-services/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Baltimore, MD | $17.50-$31/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Gaithersburg, Abingdon and 6 more, MD | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Frederick, Hagerstown and 1 more, MD | $18-$38/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Halethorpe and Towson, MD | $13-$25/hr | Dec 31 |
+| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Bethesda and Silver Spring, MD |  | Dec 31 |
+| The Smilist | [Dental Assistant](https://carejobs.now/jobs/the-smilist/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Middletown, MD | $20-$33/hr | Dec 31 |
+| The Smilist | [Dental Assistant - Sign On Bonus](https://carejobs.now/jobs/the-smilist/dental-assistant-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Frederick, MD | $24.00-$27.00 per hour | Dec 31 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Annapolis, MD |  | Dec 29 |
-| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Baltimore, MD |  | Dec 29 |
-| The Smilist | [Dental Assistant](https://carejobs.now/jobs/the-smilist/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Middletown, MD | $20-$33/hr | Dec 28 |
-| ProSmile | [Dental Assistant w/ X-Ray](https://carejobs.now/jobs/prosmile/dental-assistant-w-x-ray?utm_source=github&utm_medium=dental-jobs-list) | Lexington Park, MD | $20-$28/hr | Dec 24 |
+| ProSmile | [Dental Assistant w/ X-Ray](https://carejobs.now/jobs/prosmile/dental-assistant-w-x-ray?utm_source=github&utm_medium=dental-jobs-list) | Lexington Park, MD | $22-$28/hr | Dec 24 |
 | MB2 Dental | [Dental Assistant](https://carejobs.now/jobs/mb2-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Waldorf and Bel Air, MD |  | Dec 17 |
 | Dental Care Alliance | [Dental Assistant](https://carejobs.now/jobs/dental-care-alliance/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Frederick, Glen Burnie and 2 more, MD |  | Dec 17 |
 | Smile Brands | [Dental Assistant (with RDA)](https://carejobs.now/jobs/smile-brands/dental-assistant-with-rda?utm_source=github&utm_medium=dental-jobs-list) | Frederick, MD |  | Dec 16 |
@@ -44,7 +46,6 @@ Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dent
 | Affordable Dentures & Implants | [Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Towson and Jessup, MD |  | Dec 8 |
 | DOCS Health | [Dental Assistant IMMEDIATE OPENINGS- JOIN OUR TEAM TODAY!](https://carejobs.now/jobs/docs-health/dental-assistant-immediate-openings-join-our-team-today?utm_source=github&utm_medium=dental-jobs-list) | Boyds, MD |  | Dec 4 |
 | Lone Peak Dental Group | [Dental Assistant Part Time](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-part-time?utm_source=github&utm_medium=dental-jobs-list) | Lanham, MD |  | Dec 4 |
-| The Smilist | [Dental Assistant - Sign On Bonus](https://carejobs.now/jobs/the-smilist/dental-assistant-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Frederick, MD | $24.00-$27.00 per hour | Dec 2 |
 | Comprehensive Mobile Care | [Part Time Dental Assistant / No weekends!](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dental-assistant-no-weekends?utm_source=github&utm_medium=dental-jobs-list) | Baltimore, MD | $26-$28+ per hour | Nov 30 |
 | Smile Doctors | [Orthodontic Assistant](https://carejobs.now/jobs/smile-doctors/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Pasadena, MD |  | Nov 25 |
 | Benevis | [Orthodontic Assistant - Friday Only](https://carejobs.now/jobs/benevis/orthodontic-assistant-friday-only?utm_source=github&utm_medium=dental-jobs-list) | District Heights, MD | $25-$32/hr | Nov 20 |
@@ -54,7 +55,6 @@ Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dent
 | DOCS Health | [Corrections - Dental Assistant](https://carejobs.now/jobs/docs-health/corrections-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Rockville, MD | $21-$23/hr | Nov 17 |
 | Specialty Dental Brands | [Dental Assistant at Columbia Oral Surgery](https://carejobs.now/jobs/specialty-dental-brands/dental-assistant-at-columbia-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | Columbia, MD | $26 - $28/hour | Nov 13 |
 | Dental Dreams | [Dental Assistant (Edmondson)](https://carejobs.now/jobs/dental-dreams/dental-assistant-edmondson?utm_source=github&utm_medium=dental-jobs-list) | Baltimore, MD | $18-$25/hr | Nov 11 |
-| Hero Practice Services | [Orthodontic Assistant (Part-Time)](https://carejobs.now/jobs/hero-practice-services/orthodontic-assistant-part-time?utm_source=github&utm_medium=dental-jobs-list) | Baltimore, MD | $18-$28/hr | Nov 4 |
 | Family Healthcare of Hagerstown | [Dental Assistant I / Dental Assistant II (CDA/QDA)](https://carejobs.now/jobs/family-healthcare-of-hagerstown/dental-assistant-i-dental-assistant-ii-cda-qda?utm_source=github&utm_medium=dental-jobs-list) | Hagerstown, MD | $22.05-$30.87/hr | Nov 3 |
 | Laurel Dental Office | [Expanded Functions Dental Assistant](https://carejobs.now/jobs/laurel-dental-office/expanded-functions-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Laurel, MD |  | Oct 29 |
 | ProSmile | [Expanded Function Dental Assistant](https://carejobs.now/jobs/prosmile/expanded-function-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lexington Park, MD | $28-$32/hr | Oct 23 |
@@ -64,13 +64,12 @@ Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**17 open in Maryland. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $59.00 and $65.00, with $62.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/maryland?utm_source=github&utm_medium=dental-jobs-list).
+**17 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $59.00 and $65.00, with $62.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/maryland?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Gaithersburg and Dundalk, MD |  | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Gaithersburg and Dundalk, MD |  | Dec 31 |
 | Guardian Dentistry Partners | [Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/hygienist?utm_source=github&utm_medium=dental-jobs-list) | Gaithersburg, MD |  | Dec 29 |
-| ProSmile | [Registered Dental Hygienist](https://carejobs.now/jobs/prosmile/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Charlotte Hall, MD | $52-$66/hr | Dec 28 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Baltimore and Bel Air, MD |  | Dec 17 |
 | MB2 Dental | [Registered Dental Hygienist](https://carejobs.now/jobs/mb2-dental/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Waldorf, MD |  | Dec 17 |
 | Smile Brands | [Dental Hygienist](https://carejobs.now/jobs/smile-brands/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Waldorf, MD |  | Dec 16 |
@@ -84,15 +83,16 @@ Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dent
 | Benevis | [Dental Hygienist (RDH)](https://carejobs.now/jobs/benevis/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Baltimore and District Heights, MD | $45-$85/hr | Nov 17 |
 | Laurel Dental Office | [Dental Hygienist](https://carejobs.now/jobs/laurel-dental-office/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Ellicott City, MD |  | Oct 29 |
 | Laurel Dental Office | [Registered Dental Hygienist (PT or FT) - LAUREL, MD](https://carejobs.now/jobs/laurel-dental-office/registered-dental-hygienist-pt-or-ft-laurel-md?utm_source=github&utm_medium=dental-jobs-list) | Laurel, MD |  | Oct 29 |
+| ProSmile | [Registered Dental Hygienist](https://carejobs.now/jobs/prosmile/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Charlotte Hall, MD | $52-$66/hr | Oct 29 |
 | CCI Health Services | [Dental Hygienist](https://carejobs.now/jobs/cci-health-services/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Silver Spring, MD | $110000-$120000/yr | May 27 |
 
 ## Dentists
 
-**43 open in Maryland. Updated Dec 31, 2026.** The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/maryland?utm_source=github&utm_medium=dental-jobs-list).
+**43 open in Maryland. Updated Jan 1, 2027.** The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/maryland?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Salisbury, MD |  | Dec 30 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Gaithersburg and Salisbury, MD |  | Dec 31 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Dundalk, Owings Mills and 2 more, MD |  | Dec 30 |
 | Comprehensive Mobile Care | [Part-Time Dentist / Outpatient Clinic Setting](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting?utm_source=github&utm_medium=dental-jobs-list) | Prince Frederick, MD |  | Dec 29 |
 | Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | Rockville, MD |  | Dec 28 |

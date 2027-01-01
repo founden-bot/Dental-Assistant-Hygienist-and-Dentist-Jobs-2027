@@ -1,33 +1,36 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Ohio (2027)"
-description: "161 open dental assistant, dental hygienist and dentist jobs in Ohio, at Aspen Dental, Lone Peak Dental Group, Nationwide Children's Hospital and others, with the pay each posting states. Updated every day."
+description: "163 open dental assistant, dental hygienist and dentist jobs in Ohio, at Aspen Dental, Lone Peak Dental Group, Nationwide Children's Hospital and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Ohio (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Columbus](../cities/columbus-oh.md) (19), [Cincinnati](../cities/cincinnati-oh.md) (7), [Cleveland](../cities/cleveland-oh.md) (7), [Akron](../cities/akron-oh.md) (6), [Toledo](../cities/toledo-oh.md) (6)
+By city: [Columbus](../cities/columbus-oh.md) (19), [Cincinnati](../cities/cincinnati-oh.md) (8), [Cleveland](../cities/cleveland-oh.md) (7), [Akron](../cities/akron-oh.md) (6), [Toledo](../cities/toledo-oh.md) (6)
 
-Jump to: [Dental assistants](#dental-assistants) (68), [Dental hygienists](#dental-hygienists) (39), [Dentists](#dentists) (54)
+Jump to: [Dental assistants](#dental-assistants) (71), [Dental hygienists](#dental-hygienists) (39), [Dentists](#dentists) (53)
 
 ## Dental assistants
 
-**68 open in Ohio. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.50 and $30.13, with $26.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/ohio?utm_source=github&utm_medium=dental-jobs-list).
+**71 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.50 and $29.38, with $25.92 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/ohio?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Oberlin, OH | $19-$26/hr | Dec 24 |
+| Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Oberlin, OH | $19-$26/hr | Dec 31 |
+| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lyndhurst, OH |  | Jan 1 |
+| Lone Peak Dental Group | [Dental Assistant Registered/Certified](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-registered-certified?utm_source=github&utm_medium=dental-jobs-list) | Lyndhurst, OH |  | Jan 1 |
+| Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Springfield, OH | $13-$26/hr | Dec 31 |
+| Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Kettering, Toledo and 1 more, OH | $19-$32/hr | Dec 31 |
+| Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Akron, OH |  | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Middletown, Cincinnati and 10 more, OH | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Brooklyn, Macedonia and 3 more, OH | $18-$38/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Boardman Township, Zanesville and 8 more, OH | $13-$25/hr | Dec 31 |
 | UC Health (Cincinnati) | [Dental Assistant, Full Time, First Shift](https://carejobs.now/jobs/uc-health-cincinnati/dental-assistant-full-time-first-shift?utm_source=github&utm_medium=dental-jobs-list) | Cincinnati, OH |  | Dec 30 |
-| Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Kettering, Toledo and 1 more, OH | $19-$32/hr | Dec 30 |
-| Great Expressions Dental Centers | [Dental Assistant](https://carejobs.now/jobs/great-expressions-dental-centers/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Akron, OH |  | Dec 30 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Middletown, Macedonia and 11 more, OH | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Brooklyn, Macedonia and 3 more, OH | $18-$38/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Boardman Township, Zanesville and 9 more, OH | $13-$25/hr | Dec 30 |
 | Elite Dental Partners | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/elite-dental-partners/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH | $25-$34/hr | Dec 29 |
 | OrthoSynetics | [Orthodontic Assistant](https://carejobs.now/jobs/orthosynetics/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) | Niles and Highland Heights, OH |  | Dec 28 |
 | Seva Dental Team | [Dental Assistant](https://carejobs.now/jobs/seva-dental-team/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Middletown, Toledo and 1 more, OH |  | Dec 28 |
@@ -36,41 +39,39 @@ Jump to: [Dental assistants](#dental-assistants) (68), [Dental hygienists](#dent
 | Lone Peak Dental Group | [TEMP Dental Assistant III FT (EDDA/EFDA)](https://carejobs.now/jobs/lone-peak-dental-group/temp-dental-assistant-iii-ft-edda-efda?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH |  | Dec 23 |
 | DiMichaelangelo Family Dentistry | [Dental Assistant - Springfield, OH](https://carejobs.now/jobs/dimichaelangelo-family-dentistry/dental-assistant-springfield-oh?utm_source=github&utm_medium=dental-jobs-list) | Springfield, OH | $18-$25/hr | Dec 23 |
 | Mid America Health | [Dental Assistant](https://carejobs.now/jobs/mid-america-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Marion and Lebanon, OH | $19-$27/hr | Dec 22 |
-| Lone Peak Dental Group | [Orthodontic Assistant Part Time](https://carejobs.now/jobs/lone-peak-dental-group/orthodontic-assistant-part-time?utm_source=github&utm_medium=dental-jobs-list) | Middleburg Heights, OH |  | Dec 18 |
 | Nationwide Children's Hospital | [Dental Assistant - EFDA](https://carejobs.now/jobs/nationwide-childrens-hospital/dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH |  | Dec 18 |
 | University Otolaryngologists | [Dental Assistant - Oral Pathology](https://carejobs.now/jobs/university-otolaryngologists/dental-assistant-oral-pathology?utm_source=github&utm_medium=dental-jobs-list) | Westerville, OH |  | Dec 17 |
 | North American Dental Group | [Dental Assistant](https://carejobs.now/jobs/north-american-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Pickerington, Oregon and 7 more, OH |  | Dec 17 |
 | Western Dental | [Dental Assistant](https://carejobs.now/jobs/western-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Avon, Strongsville and 2 more, OH |  | Dec 17 |
 | Smile Brands | [Dental Assistant](https://carejobs.now/jobs/smile-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lorain, Cleveland and 1 more, OH |  | Dec 16 |
 | Smile Brands | [Dental Assistant (with RDA)](https://carejobs.now/jobs/smile-brands/dental-assistant-with-rda?utm_source=github&utm_medium=dental-jobs-list) | Parma Heights and Westerville, OH |  | Dec 16 |
-| Lone Peak Dental Group | [Dental Assistant I Full-Time](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-i-full-time?utm_source=github&utm_medium=dental-jobs-list) | Middleburg Heights, OH |  | Dec 16 |
 | Premier Dentist Partners | [Dental Assistant](https://carejobs.now/jobs/premier-dentist-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Westlake, OH |  | Dec 16 |
 | DOCS Health | [Dental Assistant](https://carejobs.now/jobs/docs-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Columbus and Cleveland, OH |  | Dec 15 |
 | 360care | [Mobile Dental Assistant](https://carejobs.now/jobs/360care/mobile-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Canton, Perrysburg and 2 more, OH |  | Dec 15 |
 | DiMichaelangelo Family Dentistry | [Dental Assistant - Westerville, OH](https://carejobs.now/jobs/dimichaelangelo-family-dentistry/dental-assistant-westerville-oh?utm_source=github&utm_medium=dental-jobs-list) | Westerville, OH | $18-$25/hr | Dec 14 |
 | Seva Dental Team | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/seva-dental-team/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Fairfield and Willoughby, OH |  | Dec 14 |
+| Nationwide Children's Hospital | [Dental Assistant II- Dental Clinic](https://carejobs.now/jobs/nationwide-childrens-hospital/dental-assistant-ii-dental-clinic?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH |  | Dec 12 |
 | North American Dental Group | [EFDA](https://carejobs.now/jobs/north-american-dental-group/efda?utm_source=github&utm_medium=dental-jobs-list) | Napoleon, Bowling Green and 4 more, OH |  | Dec 11 |
+| Dental Excellence Group | [Dental Assistant](https://carejobs.now/jobs/dental-excellence-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Maumee, OH | $18.4-$23/hr | Dec 11 |
 | Ridgeview | [Dietitian (RDA)](https://carejobs.now/jobs/ridgeview/dietitian-rda?utm_source=github&utm_medium=dental-jobs-list) | Middle Point, OH |  | Dec 11 |
-| Dental Excellence Group | [Dental Assistant](https://carejobs.now/jobs/dental-excellence-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Maumee, OH | $18.4-$23/hr | Dec 10 |
 | Chord Specialty Dental Partners | [Pediatric Dental Assistant (x-ray certified) / Clover Kids](https://carejobs.now/jobs/chord-specialty-dental-partners/pediatric-dental-assistant-x-ray-certified-clover-kids?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH | $19-$22.03/hr | Dec 10 |
-| Nationwide Children's Hospital | [Dental Assistant II- Dental Clinic](https://carejobs.now/jobs/nationwide-childrens-hospital/dental-assistant-ii-dental-clinic?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH |  | Dec 10 |
 | SGA Dental Partners | [Dental Assistant - Michael C. Toms Implant Dentistry & Periodontics](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-michael-c-toms-implant-dentistry-periodontics?utm_source=github&utm_medium=dental-jobs-list) | Cincinnati, OH | $21 - 24 / hr | Dec 10 |
 | Affordable Dentures & Implants | [Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Mentor, OH |  | Dec 8 |
 | Smile Programs | [Dental Assistant](https://carejobs.now/jobs/smile-programs/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Columbus, Cleveland and 1 more, OH |  | Dec 8 |
 | DiMichaelangelo Family Dentistry | [Dental Assistant - Sunbury, OH](https://carejobs.now/jobs/dimichaelangelo-family-dentistry/dental-assistant-sunbury-oh?utm_source=github&utm_medium=dental-jobs-list) | Sunbury, OH | $18-$25/hr | Dec 7 |
-| Nationwide Children's Hospital | [School Health Dental Assistant](https://carejobs.now/jobs/nationwide-childrens-hospital/school-health-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH |  | Dec 4 |
+| Nationwide Children's Hospital | [School Health Dental Assistant](https://carejobs.now/jobs/nationwide-childrens-hospital/school-health-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH | $20.96 - $31.70/hour | Dec 5 |
 | Smile Programs | [Expanded Functions Dental Assistant (EFDA)](https://carejobs.now/jobs/smile-programs/expanded-functions-dental-assistant-efda?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH | $33-35/hour | Dec 2 |
-| Mercy Health (Ohio and Kentucky) | [Dental Assistant - St. Elizabeth Youngstown Medical Office Building](https://carejobs.now/jobs/mercy-health-ohio-kentucky/dental-assistant-st-elizabeth-youngstown-medical-office-building?utm_source=github&utm_medium=dental-jobs-list) | Youngstown, OH |  | Nov 30 |
 
 ## Dental hygienists
 
-**39 open in Ohio. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $49.00 and $52.25, with $51.50 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/ohio?utm_source=github&utm_medium=dental-jobs-list).
+**39 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.00 and $52.25, with $51.50 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/ohio?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Dental365 | [Dental Hygienist](https://carejobs.now/jobs/dental365/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Woodville, Alliance and 1 more, OH | $40-$65/hr | Dec 30 |
-| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Maumee, West Chester Township and 2 more, OH | $38-$61/hr | Dec 30 |
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Cincinnati, Dayton and 17 more, OH |  | Dec 30 |
+| Lone Peak Dental Group | [Dental Hygienist](https://carejobs.now/jobs/lone-peak-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Lyndhurst, OH |  | Jan 1 |
+| Elite Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/elite-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Maumee, West Chester Township and 2 more, OH | $38-$61/hr | Dec 31 |
+| Dental365 | [Dental Hygienist](https://carejobs.now/jobs/dental365/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Woodville, Alliance and 1 more, OH | $40-$65/hr | Dec 31 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Cincinnati, Dayton and 17 more, OH |  | Dec 31 |
 | Dental365 | [Dental Hygienist (Welcoming Bonus)](https://carejobs.now/jobs/dental365/dental-hygienist-welcoming-bonus?utm_source=github&utm_medium=dental-jobs-list) | Powell, Oregon and 2 more, OH | $44-$60/hr | Dec 29 |
 | Great Expressions Dental Centers | [Dental Hygienist](https://carejobs.now/jobs/great-expressions-dental-centers/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Dublin and Bucyrus, OH |  | Dec 28 |
 | Aspen Dental | [Dental Hygienist (RDH) - Float](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-float?utm_source=github&utm_medium=dental-jobs-list) | Stow, OH |  | Dec 23 |
@@ -87,7 +88,6 @@ Jump to: [Dental assistants](#dental-assistants) (68), [Dental hygienists](#dent
 | Smile Programs | [Registered Dental Hygienist](https://carejobs.now/jobs/smile-programs/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Dayton, Columbus and 1 more, OH |  | Dec 10 |
 | University Hospitals | [Dental Hygienist](https://carejobs.now/jobs/university-hospitals/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Cleveland, OH |  | Dec 7 |
 | Cleveland Clinic | [Dental Hygienist](https://carejobs.now/jobs/cleveland-clinic/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Canton, OH |  | Dec 2 |
-| Lone Peak Dental Group | [Dental Hygienist Part Time](https://carejobs.now/jobs/lone-peak-dental-group/dental-hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Lyndhurst, OH |  | Dec 1 |
 | Chord Specialty Dental Partners | [Pediatric Dental Hygienist / $1,000 Sign-On Bonus / Clover Kids / Columbus, OH /](https://carejobs.now/jobs/chord-specialty-dental-partners/pediatric-dental-hygienist-1-000-sign-on-bonus-clover-kids-columbus-oh?utm_source=github&utm_medium=dental-jobs-list) | Columbus, OH | $40-$43/hr | Nov 19 |
 | Akron Children's | [Dental Hygienist - Celeste Myers Dental Clinic](https://carejobs.now/jobs/akron-childrens/dental-hygienist-celeste-myers-dental-clinic?utm_source=github&utm_medium=dental-jobs-list) | Akron, OH |  | Nov 18 |
 | Specialty1 Partners | [Periodontist Practice - Registered Dental Hygienist (RDH)](https://carejobs.now/jobs/specialty1-partners/periodontist-practice-registered-dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Lyndhurst, OH |  | Nov 5 |
@@ -105,17 +105,17 @@ Jump to: [Dental assistants](#dental-assistants) (68), [Dental hygienists](#dent
 
 ## Dentists
 
-**54 open in Ohio. Updated Dec 31, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/ohio?utm_source=github&utm_medium=dental-jobs-list).
+**53 open in Ohio. Updated Jan 1, 2027.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/ohio?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Great Expressions Dental Centers | [Dentist](https://carejobs.now/jobs/great-expressions-dental-centers/dentist?utm_source=github&utm_medium=dental-jobs-list) | Akron, OH |  | Dec 31 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Chillicothe, Newark and 4 more, OH |  | Dec 31 |
 | Kids Dental Brands | [Dentist Anesthesiologist](https://carejobs.now/jobs/kids-dental-brands/dentist-anesthesiologist?utm_source=github&utm_medium=dental-jobs-list) | Maumee, Hamilton and 1 more, OH |  | Dec 30 |
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Chillicothe, Newark and 4 more, OH |  | Dec 30 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Mayfield Heights, St. Clairsville and 12 more, OH |  | Dec 30 |
 | Comprehensive Mobile Care | [Part-Time Dentist / Outpatient Clinic Setting](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting?utm_source=github&utm_medium=dental-jobs-list) | Cleveland, OH |  | Dec 29 |
 | Dental365 | [General Dentist](https://carejobs.now/jobs/dental365/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Kettering, Woodville and 1 more, OH | $150,000-$500,000/yr | Dec 28 |
 | DOCS Health | [General Dentist](https://carejobs.now/jobs/docs-health/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Wright-Patterson AFB, OH |  | Dec 28 |
-| Great Expressions Dental Centers | [Dentist](https://carejobs.now/jobs/great-expressions-dental-centers/dentist?utm_source=github&utm_medium=dental-jobs-list) | Akron, OH |  | Dec 24 |
 | Cross Country Healthcare | [Locum Tenens Dentist - General Dentistry - St. Clairsville, OH](https://carejobs.now/jobs/cross-country-healthcare/locum-tenens-dentist-general-dentistry-st-clairsville-oh?utm_source=github&utm_medium=dental-jobs-list) | St. Clairsville, OH |  | Dec 22 |
 | Great Expressions Dental Centers | [Lead Dentist](https://carejobs.now/jobs/great-expressions-dental-centers/lead-dentist?utm_source=github&utm_medium=dental-jobs-list) | North Canton, OH | $200000-$350000/yr | Dec 17 |
 | HealthDrive | [Dentist](https://carejobs.now/jobs/healthdrive/dentist?utm_source=github&utm_medium=dental-jobs-list) | New Philadelphia, OH |  | Dec 17 |
@@ -144,9 +144,9 @@ Jump to: [Dental assistants](#dental-assistants) (68), [Dental hygienists](#dent
 | Cleveland Clinic | [Oral and Maxillofacial Surgeon](https://carejobs.now/jobs/cleveland-clinic/oral-and-maxillofacial-surgeon?utm_source=github&utm_medium=dental-jobs-list) | Cleveland, OH | $400,000 - $613,750/year | Nov 21 |
 | DOCS Health | [General Dentist- Part Time](https://carejobs.now/jobs/docs-health/general-dentist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Lebanon, OH |  | Nov 17 |
 | Elite Dental Partners | [Dentist: $20,000 Sign-On Bonus](https://carejobs.now/jobs/elite-dental-partners/dentist-20-000-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | West Chester Township, OH | $180,000-$360,000 per year | Nov 13 |
-| Nationwide Children's Hospital | [Dentist - Department of Dentistry](https://carejobs.now/jobs/nationwide-childrens-hospital/dentist-department-of-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Ohio |  | Nov 12 |
 | Lone Peak Dental Group | [PRN General Dentist-Ohio](https://carejobs.now/jobs/lone-peak-dental-group/prn-general-dentist-ohio?utm_source=github&utm_medium=dental-jobs-list) | Ohio |  | Nov 5 |
 | Kids Dental Brands | [Orthodontist](https://carejobs.now/jobs/kids-dental-brands/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Girard, OH |  | Oct 30 |
 | DOCS Health | [Orthodontist - Part Time](https://carejobs.now/jobs/docs-health/orthodontist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Wright-Patterson AFB, OH |  | Oct 20 |
 | Dental Excellence Group | [Dentist](https://carejobs.now/jobs/dental-excellence-group/dentist?utm_source=github&utm_medium=dental-jobs-list) | Napoleon, OH |  | Oct 20 |
+| Third Street Community Clinic | [General Dentist (Mansfield, OH)](https://carejobs.now/jobs/third-street-community-clinic/general-dentist-mansfield-oh?utm_source=github&utm_medium=dental-jobs-list) | Mansfield, OH |  | Sep 30 |
 

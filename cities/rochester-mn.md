@@ -1,19 +1,20 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Rochester, MN (2027)"
-description: "11 open dental assistant, dental hygienist and dentist jobs in Rochester, Minnesota, with the pay each posting states. Updated every day."
+description: "12 open dental assistant, dental hygienist and dentist jobs in Rochester, Minnesota, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Rochester, MN (2027)
 
-**11 open dental assistant, dental hygienist and dentist jobs in Rochester, MN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Minnesota: [dental assistants](https://carejobs.now/occupations/dental-assistant/minnesota?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/minnesota?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/minnesota?utm_source=github&utm_medium=dental-jobs-list).
+**12 open dental assistant, dental hygienist and dentist jobs in Rochester, MN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Minnesota: [dental assistants](https://carejobs.now/occupations/dental-assistant/minnesota?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/minnesota?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/minnesota?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Minnesota](../states/minnesota.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$43/hr | Dec 30 |
+| Apple Tree Dental | [Licensed Dental Assistant](https://carejobs.now/jobs/apple-tree-dental/licensed-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $25.50-$35/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$43/hr | Dec 31 |
 | Park Dental | [Licensed Dental Assistant - Zumbro View Dental](https://carejobs.now/jobs/park-dental/licensed-dental-assistant-zumbro-view-dental?utm_source=github&utm_medium=dental-jobs-list) | $30.50 - $34.65 per hour | Dec 9 |
 | Apple Tree Dental | [Licensed Dental Hygienist](https://carejobs.now/jobs/apple-tree-dental/licensed-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | $42-$66/hr | Dec 4 |
 | SGA Dental Partners | [Dental Hygienist - PT or FT - Gentling Dental Care](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-pt-or-ft-gentling-dental-care?utm_source=github&utm_medium=dental-jobs-list) | $55 / hr | Oct 19 |

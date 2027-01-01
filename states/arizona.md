@@ -1,29 +1,31 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Arizona (2027)"
-description: "111 open dental assistant, dental hygienist and dentist jobs in Arizona, at American Dental Companies, El Rio Health, Aspen Dental and others, with the pay each posting states. Updated every day."
+description: "112 open dental assistant, dental hygienist and dentist jobs in Arizona, at American Dental Companies, El Rio Health, Aspen Dental and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Arizona (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Tucson](../cities/tucson-az.md) (21), [Phoenix](../cities/phoenix-az.md) (18), [Mesa](../cities/mesa-az.md) (8), [Chandler](../cities/chandler-az.md) (7), [Peoria](../cities/peoria-az.md) (6), [Flagstaff](../cities/flagstaff-az.md) (5), [Glendale](../cities/glendale-az.md) (5)
+By city: [Tucson](../cities/tucson-az.md) (22), [Phoenix](../cities/phoenix-az.md) (18), [Mesa](../cities/mesa-az.md) (8), [Chandler](../cities/chandler-az.md) (7), [Flagstaff](../cities/flagstaff-az.md) (5), [Glendale](../cities/glendale-az.md) (5), [Peoria](../cities/peoria-az.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (55), [Dental hygienists](#dental-hygienists) (21), [Dentists](#dentists) (35)
+Jump to: [Dental assistants](#dental-assistants) (56), [Dental hygienists](#dental-hygienists) (21), [Dentists](#dentists) (35)
 
 ## Dental assistants
 
-**55 open in Arizona. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.13 and $23.88, with $21.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/arizona?utm_source=github&utm_medium=dental-jobs-list).
+**56 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.13 and $23.88, with $21.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/arizona?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Apache Junction, Tucson and 4 more, AZ | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, AZ | $18-$38/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Bullhead City, Prescott Valley and 1 more, AZ | $13-$25/hr | Dec 30 |
+| DOCS Health | [AAFES - Dental Assistant](https://carejobs.now/jobs/docs-health/aafes-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ |  | Jan 1 |
+| Native Health | [Dental Assistant](https://carejobs.now/jobs/native-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Phoenix and Mesa, AZ |  | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Apache Junction, Tucson and 4 more, AZ | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, AZ | $18-$38/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Bullhead City, Prescott Valley and 1 more, AZ | $13-$25/hr | Dec 31 |
 | SGA Dental Partners | [Dental Assistant - Artistry in Dentistry](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-artistry-in-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Gilbert, AZ | $23 - 25 / hr | Dec 23 |
 | American Dental Companies | [Dental Assistant - Surprise, AZ](https://carejobs.now/jobs/american-dental-companies/dental-assistant-surprise-az?utm_source=github&utm_medium=dental-jobs-list) | Surprise, AZ | $20-$23/hr | Dec 22 |
 | Risas Dental and Braces | [Bilingual Dental Assistant - Alhambra Kids](https://carejobs.now/jobs/risas-dental-and-braces/bilingual-dental-assistant-alhambra-kids?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, AZ | $16-$18/hr | Dec 22 |
@@ -54,21 +56,20 @@ Jump to: [Dental assistants](#dental-assistants) (55), [Dental hygienists](#dent
 | Specialty Dental Brands | [Pediatric Dental Assistant at Affiliated Pediatric Dentistry & Orthodontics](https://carejobs.now/jobs/specialty-dental-brands/pediatric-dental-assistant-at-affiliated-pediatric-dentistry-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Scottsdale, AZ | $20 - $25/hour | Nov 30 |
 | MB2 Dental | [Surgical Dental Assistant](https://carejobs.now/jobs/mb2-dental/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Tucson and Phoenix, AZ |  | Nov 26 |
 | SGA Dental Partners | [Dental Assistant - Peak Family Dental Care - Cottonwood](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-peak-family-dental-care-cottonwood?utm_source=github&utm_medium=dental-jobs-list) | Cottonwood, AZ | $20 - 23 / hr | Nov 25 |
-| Native Health | [Dental Assistant](https://carejobs.now/jobs/native-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Mesa and Phoenix, AZ |  | Nov 24 |
 | Benevis | [Part-time Bilingual Dental Assistant](https://carejobs.now/jobs/benevis/part-time-bilingual-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ | $17-$20/hr | Nov 17 |
 | Tohono O'odham Nation Healthcare | [Dental Assistant (Expanded Function) Advance - San Simon, AZ](https://carejobs.now/jobs/tohono-oodham-nation-healthcare/dental-assistant-expanded-function-advance-san-simon-az?utm_source=github&utm_medium=dental-jobs-list) | San Simon, AZ |  | Nov 6 |
 | Tohono O'odham Nation Healthcare | [Dental Assistant (Expanded Function) Advance - Sells, AZ](https://carejobs.now/jobs/tohono-oodham-nation-healthcare/dental-assistant-expanded-function-advance-sells-az?utm_source=github&utm_medium=dental-jobs-list) | Sells, AZ |  | Nov 5 |
 | El Rio Health | [Dental Assistant - Grant - Adult Dental](https://carejobs.now/jobs/el-rio-health/dental-assistant-grant-adult-dental?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ |  | Oct 31 |
 | DOCS Health | [Dental Assistants! Serve Those Who Serve: Join Our Mission in Military Health Readiness.](https://carejobs.now/jobs/docs-health/dental-assistants-serve-those-who-serve-join-our-mission-in-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | Mesa, Phoenix and 5 more, AZ |  | Apr 28 |
-| AZ Cosmetic & Family Dentistry | [Full-Time Dental Assistant](https://carejobs.now/jobs/az-cosmetic-and-family-dentistry/full-time-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Peoria, AZ | $15-$21/hr | Feb 14, 2025 |
 
 ## Dental hygienists
 
-**21 open in Arizona. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $52.00 and $53.75, with $52.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/arizona?utm_source=github&utm_medium=dental-jobs-list).
+**21 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $52.00 and $53.75, with $52.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/arizona?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Chandler, Phoenix and 1 more, AZ |  | Dec 30 |
+| Native Health | [Dental Hygienist](https://carejobs.now/jobs/native-health/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Mesa, AZ |  | Dec 31 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Chandler, Phoenix and 1 more, AZ |  | Dec 31 |
 | Aligned Dental Partners | [FT Registered Dental Hygienist (RDH) - Tucson, AZ](https://carejobs.now/jobs/aligned-dental-partners/ft-registered-dental-hygienist-rdh-tucson-az?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ |  | Dec 22 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Casa Grande, Tucson and 4 more, AZ |  | Dec 17 |
 | MB2 Dental | [Registered Dental Hygienist](https://carejobs.now/jobs/mb2-dental/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Scottsdale, Cave Creek and 5 more, AZ |  | Dec 17 |
@@ -77,7 +78,6 @@ Jump to: [Dental assistants](#dental-assistants) (55), [Dental hygienists](#dent
 | NaphCare | [Dental Hygienist](https://carejobs.now/jobs/naphcare/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Winslow and Safford, AZ |  | Dec 3 |
 | DOCS Health | [Dental Hygienist](https://carejobs.now/jobs/docs-health/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Luke AFB, AZ |  | Dec 1 |
 | DOCS Health | [Dental Hygienist- Full Time](https://carejobs.now/jobs/docs-health/dental-hygienist-full-time?utm_source=github&utm_medium=dental-jobs-list) | Glendale, AZ |  | Nov 27 |
-| Native Health | [Dental Hygienist](https://carejobs.now/jobs/native-health/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Mesa, AZ |  | Nov 23 |
 | American Dental Companies | [Dental Hygienist - Sun City West, AZ](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-sun-city-west-az?utm_source=github&utm_medium=dental-jobs-list) | Sun City West, AZ | $50-$55/hr | Nov 10 |
 | Aria Care Partners | [Traveling Registered Dental Hygienist – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-registered-dental-hygienist-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Tucson and Flagstaff, AZ |  | Oct 20 |
 | CommonSpirit Health | [Dental Hygienist Registered Critical Care](https://carejobs.now/jobs/commonspirit-health/dental-hygienist-registered-critical-care?utm_source=github&utm_medium=dental-jobs-list) | Chandler, AZ | $34-$50.58/hr | Oct 7 |
@@ -92,12 +92,13 @@ Jump to: [Dental assistants](#dental-assistants) (55), [Dental hygienists](#dent
 
 ## Dentists
 
-**35 open in Arizona. Updated Dec 31, 2026.** The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/arizona?utm_source=github&utm_medium=dental-jobs-list).
+**35 open in Arizona. Updated Jan 1, 2027.** The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/arizona?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Native Health | [Dentist - Temporary Full-time](https://carejobs.now/jobs/native-health/dentist-temporary-full-time?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, AZ |  | Dec 31 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Bullhead City and Apache Junction, AZ |  | Dec 31 |
 | Specialty Dental Brands | [Surgical Assistant at Arizona Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/surgical-assistant-at-arizona-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ | $19 - $23/hour | Dec 30 |
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Bullhead City, Fort Mohave and 1 more, AZ |  | Dec 30 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Kingman, AZ |  | Dec 30 |
 | Comprehensive Mobile Care | [Part-Time Dentist / Outpatient Clinic Setting](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting?utm_source=github&utm_medium=dental-jobs-list) | Statewide, AZ |  | Dec 29 |
 | AZ Cosmetic & Family Dentistry | [Associate Dentist](https://carejobs.now/jobs/az-cosmetic-and-family-dentistry/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Peoria, AZ | $250,000 - $400,000/year | Dec 29 |
@@ -115,13 +116,12 @@ Jump to: [Dental assistants](#dental-assistants) (55), [Dental hygienists](#dent
 | Tohono O'odham Nation Healthcare | [Dentist - Sells, AZ](https://carejobs.now/jobs/tohono-oodham-nation-healthcare/dentist-sells-az?utm_source=github&utm_medium=dental-jobs-list) | Sells, AZ |  | Dec 4 |
 | Dental Care Alliance | [Dentist](https://carejobs.now/jobs/dental-care-alliance/dentist?utm_source=github&utm_medium=dental-jobs-list) | Chandler, AZ |  | Dec 3 |
 | American Dental Companies | [Associate Dentist - Mesa, AZ](https://carejobs.now/jobs/american-dental-companies/associate-dentist-mesa-az?utm_source=github&utm_medium=dental-jobs-list) | Mesa, AZ |  | Dec 1 |
-| Native Health | [Dentist - Temporary Full-time](https://carejobs.now/jobs/native-health/dentist-temporary-full-time?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, AZ |  | Nov 25 |
 | American Dental Companies | [Associate Dentist - Maricopa, AZ](https://carejobs.now/jobs/american-dental-companies/associate-dentist-maricopa-az?utm_source=github&utm_medium=dental-jobs-list) | Maricopa, AZ |  | Nov 24 |
 | Smile Brands | [General Dentist](https://carejobs.now/jobs/smile-brands/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Chandler, Green Valley and 1 more, AZ |  | Nov 21 |
 | American Dental Companies | [Associate Dentist - Phoenix, AZ](https://carejobs.now/jobs/american-dental-companies/associate-dentist-phoenix-az?utm_source=github&utm_medium=dental-jobs-list) | Phoenix, AZ |  | Nov 13 |
 | DOCS Health | [Dentist - Full Time](https://carejobs.now/jobs/docs-health/dentist-full-time?utm_source=github&utm_medium=dental-jobs-list) | Glendale, AZ |  | Nov 5 |
 | Kids Dental Brands | [Orthodontist](https://carejobs.now/jobs/kids-dental-brands/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ |  | Oct 30 |
-| SGA Dental Partners | [Dentist - Peak Family Dental Care - Cottonwood / Flagstaff / Sedona](https://carejobs.now/jobs/sga-dental-partners/dentist-peak-family-dental-care-cottonwood-flagstaff-sedona?utm_source=github&utm_medium=dental-jobs-list) | Cottonwood, AZ |  | Oct 26 |
+| SGA Dental Partners | [Dentist - Peak Family Dental Care - Cottonwood / Flagstaff / Sedona](https://carejobs.now/jobs/sga-dental-partners/dentist-peak-family-dental-care-cottonwood-flagstaff-sedona?utm_source=github&utm_medium=dental-jobs-list) | Cottonwood, AZ | $850/day | Oct 27 |
 | Park Dental | [Dentist - Ironwood Dental](https://carejobs.now/jobs/park-dental/dentist-ironwood-dental?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ | $155,000 - $200,000/year | Oct 19 |
 | El Rio Health | [Dentist (Elk Ridge) - WInslow - General Dentistry](https://carejobs.now/jobs/el-rio-health/dentist-elk-ridge-winslow-general-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Winslow, AZ |  | Aug 31 |
 | El Rio Health | [Dentist - Stone - Adult Dental](https://carejobs.now/jobs/el-rio-health/dentist-stone-adult-dental?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ |  | Jul 9 |

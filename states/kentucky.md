@@ -7,7 +7,7 @@ description: "65 open dental assistant, dental hygienist and dentist jobs in Ken
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,13 +17,13 @@ Jump to: [Dental assistants](#dental-assistants) (20), [Dental hygienists](#dent
 
 ## Dental assistants
 
-**20 open in Kentucky. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.88 and $28.00, with $26.75 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/kentucky?utm_source=github&utm_medium=dental-jobs-list).
+**20 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.88 and $28.00, with $26.75 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/kentucky?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Georgetown, Hopkinsville and 11 more, KY | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Hopkinsville and Louisville, KY | $18-$38/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Owensboro, Madisonville and 3 more, KY | $13-$25/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Georgetown, Hopkinsville and 11 more, KY | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Hopkinsville and Louisville, KY | $18-$38/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Owensboro, Madisonville and 3 more, KY | $13-$25/hr | Dec 31 |
 | Mid America Health | [Dental Assistant Full-Time](https://carejobs.now/jobs/mid-america-health/dental-assistant-full-time?utm_source=github&utm_medium=dental-jobs-list) | Sandy Hook and West Liberty, KY | $20/hr | Dec 29 |
 | Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Jefferson, KY | $22-$30/hr | Dec 28 |
 | HighFive Healthcare | [Dental Assistant](https://carejobs.now/jobs/highfive-healthcare/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Paducah, KY |  | Dec 28 |
@@ -42,11 +42,11 @@ Jump to: [Dental assistants](#dental-assistants) (20), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**21 open in Kentucky. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $38.00 and $45.63, with $42.75 in the middle. The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/kentucky?utm_source=github&utm_medium=dental-jobs-list).
+**21 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.00 and $45.63, with $42.75 in the middle. The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/kentucky?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Florence, Georgetown and 2 more, KY |  | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Florence, Georgetown and 2 more, KY |  | Dec 31 |
 | Kentuckiana Smile Partners | [Registered Dental Hygienist (RDH) - Louisville, KY](https://carejobs.now/jobs/kentuckiana-smile-partners/registered-dental-hygienist-rdh-louisville-ky?utm_source=github&utm_medium=dental-jobs-list) | Louisville, KY | $45-$50/hr | Dec 18 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Bowling Green, KY |  | Dec 17 |
 | MB2 Dental | [Registered Dental Hygienist](https://carejobs.now/jobs/mb2-dental/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Frankfort, KY |  | Dec 17 |
@@ -62,11 +62,11 @@ Jump to: [Dental assistants](#dental-assistants) (20), [Dental hygienists](#dent
 
 ## Dentists
 
-**24 open in Kentucky. Updated Dec 31, 2026.** The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/kentucky?utm_source=github&utm_medium=dental-jobs-list).
+**24 open in Kentucky. Updated Jan 1, 2027.** The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/kentucky?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Louisville, Lexington and 2 more, KY |  | Dec 30 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Louisville, Lexington and 2 more, KY |  | Dec 31 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Elizabethtown, Murray and 1 more, KY |  | Dec 30 |
 | Comprehensive Mobile Care | [Part-Time Dentist / Outpatient Clinic Setting / $900 Per Day](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting-900-per-day?utm_source=github&utm_medium=dental-jobs-list) | Evansville, KY |  | Dec 29 |
 | Comprehensive Mobile Care | [Part-Time Dentist / Outpatient Clinic Setting](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting?utm_source=github&utm_medium=dental-jobs-list) | Corbin, KY |  | Dec 29 |

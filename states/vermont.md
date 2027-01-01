@@ -7,7 +7,7 @@ description: "31 open dental assistant, dental hygienist and dentist jobs in Ver
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,13 +17,13 @@ Jump to: [Dental assistants](#dental-assistants) (11), [Dental hygienists](#dent
 
 ## Dental assistants
 
-**11 open in Vermont. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.75 and $28.53, with $28.45 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/vermont?utm_source=github&utm_medium=dental-jobs-list).
+**11 open in Vermont. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.75 and $28.53, with $28.45 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/vermont?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Williston, VT | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Williston, Rutland and 1 more, VT | $13-$25/hr | Dec 30 |
-| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Manchester Center, VT |  | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Williston, VT | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Williston and Berlin, VT | $13-$25/hr | Dec 31 |
+| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Manchester Center, VT |  | Dec 31 |
 | UVM Health | [Dental Assistant - w/x-ray endorsement](https://carejobs.now/jobs/uvm-health/dental-assistant-w-x-ray-endorsement?utm_source=github&utm_medium=dental-jobs-list) | South Burlington, VT | $23.27 - $33.94/hour | Dec 16 |
 | DOCS Health | [Dental Assistant](https://carejobs.now/jobs/docs-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Colchester, VT |  | Dec 15 |
 | Community Health Centers of Burlington | [Sterilization Dental Assistant](https://carejobs.now/jobs/community-health-centers-of-burlington/sterilization-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Burlington, VT | $24.94-$31.96/hr | Dec 9 |
@@ -35,11 +35,11 @@ Jump to: [Dental assistants](#dental-assistants) (11), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**9 open in Vermont. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $50.18 and $55.93, with $51.86 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/vermont?utm_source=github&utm_medium=dental-jobs-list).
+**9 open in Vermont. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $50.18 and $55.93, with $51.86 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/vermont?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Williston, Brattleboro and 2 more, VT |  | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Williston, Brattleboro and 2 more, VT |  | Dec 31 |
 | Guardian Dentistry Partners | [Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/hygienist?utm_source=github&utm_medium=dental-jobs-list) | Richmond and Castleton, VT |  | Dec 29 |
 | Guardian Dentistry Partners | [Dental Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Manchester Center, VT |  | Dec 22 |
 | North Star Health | [Dental Hygienist](https://carejobs.now/jobs/north-star-health/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Brattleboro, VT | $45-$52/hr | Nov 26 |
@@ -51,7 +51,7 @@ Jump to: [Dental assistants](#dental-assistants) (11), [Dental hygienists](#dent
 
 ## Dentists
 
-**11 open in Vermont. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/vermont?utm_source=github&utm_medium=dental-jobs-list).
+**11 open in Vermont. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/vermont?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

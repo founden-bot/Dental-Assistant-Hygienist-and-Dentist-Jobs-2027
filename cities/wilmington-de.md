@@ -1,13 +1,13 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Wilmington, DE (2027)"
-description: "13 open dental assistant, dental hygienist and dentist jobs in Wilmington, Delaware, with the pay each posting states. Updated every day."
+description: "12 open dental assistant, dental hygienist and dentist jobs in Wilmington, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Wilmington, DE (2027)
 
-**13 open dental assistant, dental hygienist and dentist jobs in Wilmington, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Delaware: [dental assistants](https://carejobs.now/occupations/dental-assistant/delaware?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/delaware?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/delaware?utm_source=github&utm_medium=dental-jobs-list).
+**12 open dental assistant, dental hygienist and dentist jobs in Wilmington, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Delaware: [dental assistants](https://carejobs.now/occupations/dental-assistant/delaware?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/delaware?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/delaware?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Delaware](../states/delaware.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -17,7 +17,6 @@ description: "13 open dental assistant, dental hygienist and dentist jobs in Wil
 | Freedom Dental Health | [Experienced Dental Assistant](https://carejobs.now/jobs/freedom-dental-health/experienced-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 15 |
 | Chord Specialty Dental Partners | [Pediatric Dental Assistant (X-ray Certified) / Children's Dental Health](https://carejobs.now/jobs/chord-specialty-dental-partners/pediatric-dental-assistant-x-ray-certified-children-s-dental-health?utm_source=github&utm_medium=dental-jobs-list) | $20-$23.05/hr | Dec 9 |
 | Premier Dentist Partners | [Associate Dentist](https://carejobs.now/jobs/premier-dentist-partners/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 1 |
-| ChristianaCare | [Dental Assistant II, Hospital Dentistry Clinic](https://carejobs.now/jobs/christianacare/dental-assistant-ii-hospital-dentistry-clinic?utm_source=github&utm_medium=dental-jobs-list) | $21.45 - $32.17/hour | Nov 10 |
 | Freedom Dental Health | [General Dentist](https://carejobs.now/jobs/freedom-dental-health/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | $150,000-$500,001/yr | Nov 9 |
 | Freedom Dental Health | [Registered Dental Hygienist](https://carejobs.now/jobs/freedom-dental-health/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Oct 29 |
 | Freedom Dental Health | [Registered Dental Hygienist New Castle County](https://carejobs.now/jobs/freedom-dental-health/registered-dental-hygienist-new-castle-county?utm_source=github&utm_medium=dental-jobs-list) | $115000/yr | Sep 16 |

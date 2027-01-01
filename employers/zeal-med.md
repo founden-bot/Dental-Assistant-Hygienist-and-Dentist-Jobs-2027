@@ -5,15 +5,14 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Zeal M
 
 # Zeal Med: dental assistant, dental hygienist and dentist jobs (2027)
 
-**45 open dental assistant, dental hygienist and dentist jobs at Zeal Med on this list. Updated Dec 31, 2026.** [Zeal Med on CareJobs.Now](https://carejobs.now/employers/zeal-med?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**45 open dental assistant, dental hygienist and dentist jobs at Zeal Med on this list. Updated Jan 1, 2027.** [Zeal Med on CareJobs.Now](https://carejobs.now/employers/zeal-med?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Dentist - Gen/Ped - Acworth, GA](https://carejobs.now/jobs/zeal-med/dentist-gen-ped-acworth-ga?utm_source=github&utm_medium=dental-jobs-list) | Acworth, GA |  | Dec 17 |
 | [Dentist - Oral and Maxillofacial Surgery - Louisville, KY](https://carejobs.now/jobs/zeal-med/dentist-oral-and-maxillofacial-surgery-louisville-ky?utm_source=github&utm_medium=dental-jobs-list) | Louisville, KY |  | Dec 17 |
 | [Dentist - Oral and Maxillofacial Surgery - Paducah, KY](https://carejobs.now/jobs/zeal-med/dentist-oral-and-maxillofacial-surgery-paducah-ky?utm_source=github&utm_medium=dental-jobs-list) | Paducah, KY |  | Dec 17 |
 | [Dentist - General - East Lyme, CT](https://carejobs.now/jobs/zeal-med/dentist-general-east-lyme-ct?utm_source=github&utm_medium=dental-jobs-list) | East Lyme, CT |  | Dec 15 |
@@ -26,7 +25,6 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Zeal M
 | [Dentist - Pediatric - Nashville, TN](https://carejobs.now/jobs/zeal-med/dentist-pediatric-nashville-tn?utm_source=github&utm_medium=dental-jobs-list) | Nashville, TN |  | Dec 14 |
 | [Dentist - General - Boston, MA](https://carejobs.now/jobs/zeal-med/dentist-general-boston-ma?utm_source=github&utm_medium=dental-jobs-list) | Boston, MA |  | Dec 9 |
 | [Dentist - Orthodontist - Athens, OH](https://carejobs.now/jobs/zeal-med/dentist-orthodontist-athens-oh?utm_source=github&utm_medium=dental-jobs-list) | Athens, OH |  | Dec 9 |
-| [Dentist - Gen/Ped - Lebanon, TN](https://carejobs.now/jobs/zeal-med/dentist-gen-ped-lebanon-tn?utm_source=github&utm_medium=dental-jobs-list) | Lebanon, TN |  | Dec 7 |
 | [Dentist - Orthodontist - Bryan, OH](https://carejobs.now/jobs/zeal-med/dentist-orthodontist-bryan-oh?utm_source=github&utm_medium=dental-jobs-list) | Bryan, OH |  | Dec 7 |
 | [Dentist - Oral and Maxillofacial Surgery - Dayton, OH](https://carejobs.now/jobs/zeal-med/dentist-oral-and-maxillofacial-surgery-dayton-oh?utm_source=github&utm_medium=dental-jobs-list) | Dayton, OH |  | Dec 2 |
 | [Dentist - Gen/Ped - Columbia, SC](https://carejobs.now/jobs/zeal-med/dentist-gen-ped-columbia-sc?utm_source=github&utm_medium=dental-jobs-list) | Columbia, SC |  | Dec 1 |
@@ -43,6 +41,8 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Zeal M
 | [Dentist - Gen/Ped - Martinsville, VA](https://carejobs.now/jobs/zeal-med/dentist-gen-ped-martinsville-va?utm_source=github&utm_medium=dental-jobs-list) | Martinsville, VA |  | Nov 2 |
 | [Dentist - General - Shreveport, LA](https://carejobs.now/jobs/zeal-med/dentist-general-shreveport-la?utm_source=github&utm_medium=dental-jobs-list) | Shreveport, LA |  | Nov 2 |
 | [Dentist - General - Albany, GA](https://carejobs.now/jobs/zeal-med/dentist-general-albany-ga?utm_source=github&utm_medium=dental-jobs-list) | Albany, GA |  | Oct 28 |
+| [Dentist - Oral and Maxillofacial Surgery - Atlanta, GA](https://carejobs.now/jobs/zeal-med/dentist-oral-and-maxillofacial-surgery-atlanta-ga?utm_source=github&utm_medium=dental-jobs-list) | Atlanta, GA |  | Oct 28 |
+| [Dentist - Endodontics - Knoxville, TN](https://carejobs.now/jobs/zeal-med/dentist-endodontics-knoxville-tn?utm_source=github&utm_medium=dental-jobs-list) | Knoxville, TN |  | Oct 22 |
 | [Dentist - General - Medford, WI](https://carejobs.now/jobs/zeal-med/dentist-general-medford-wi?utm_source=github&utm_medium=dental-jobs-list) | Medford, WI |  | Oct 13 |
 | [Dentist - General - Oklahoma City, OK](https://carejobs.now/jobs/zeal-med/dentist-general-oklahoma-city-ok?utm_source=github&utm_medium=dental-jobs-list) | Oklahoma City, OK |  | Oct 8 |
 | [Dentist - Gen/Ped - Spartanburg, SC](https://carejobs.now/jobs/zeal-med/dentist-gen-ped-spartanburg-sc?utm_source=github&utm_medium=dental-jobs-list) | Spartanburg, SC |  | Oct 6 |

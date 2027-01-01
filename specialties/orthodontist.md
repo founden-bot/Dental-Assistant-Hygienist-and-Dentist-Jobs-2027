@@ -1,13 +1,13 @@
 ---
 title: "Orthodontist Jobs (2027)"
-description: "37 open jobs whose title says orthodontist, with the place and the pay each posting states. Updated every day."
+description: "38 open jobs whose title says orthodontist, with the place and the pay each posting states. Updated every day."
 ---
 
 # Orthodontist Jobs (2027)
 
-**37 open jobs on this list whose title names this work, in 31 states. Updated Dec 31, 2026.**
+**38 open jobs on this list whose title names this work, in 32 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Orthodontist jobs, all of them with filters](https://carejobs.now/occupations/orthodontist?utm_source=github&utm_medium=dental-jobs-list) · [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -32,11 +32,12 @@ description: "37 open jobs whose title says orthodontist, with the place and the
 | Southern Orthodontic Partners | [Part-Time Associate Orthodontist - St Peters, MO](https://carejobs.now/jobs/southern-orthodontic-partners/part-time-associate-orthodontist-st-peters-mo?utm_source=github&utm_medium=dental-jobs-list) | St. Peters, MO |  | Oct 27 |
 | HealthPartners | [Casual Orthodontist](https://carejobs.now/jobs/healthpartners/casual-orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Arden Hills, MN |  | Oct 21 |
 | DOCS Health | [Orthodontist - Part Time](https://carejobs.now/jobs/docs-health/orthodontist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Wright-Patterson AFB, OH |  | Oct 20 |
+| Familia Dental & Vivid Smiles | [Orthodontist – Hobbs, NM](https://carejobs.now/jobs/familia-dental-and-vivid-smiles/orthodontist-hobbs-nm?utm_source=github&utm_medium=dental-jobs-list) | Hobbs, NM | $400000-$500000/yr | Oct 20 |
 | Peak Dental Services | [Associate Orthodontist](https://carejobs.now/jobs/peak-dental-services/associate-orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Colorado Springs, CO | $150,000.00 - $250,000.00 /Yr | Oct 19 |
 | PepperPointe Partnerships | [Orthodontist - Legacy Orthodontics](https://carejobs.now/jobs/pepperpointe-partnerships/orthodontist-legacy-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Blacksburg, VA |  | Oct 19 |
+| Southern Orthodontic Partners | [Associate Orthodontist](https://carejobs.now/jobs/southern-orthodontic-partners/associate-orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Maple Grove, MN |  | Oct 19 |
 | Southern Orthodontic Partners | [Associate Orthodontist - Germantown & Arlington, TN](https://carejobs.now/jobs/southern-orthodontic-partners/associate-orthodontist-germantown-arlington-tn?utm_source=github&utm_medium=dental-jobs-list) | Germantown, TN |  | Oct 19 |
 | Southern Orthodontic Partners | [Associate Orthodontist - Lucrative Sign-On Bonus - Glen Carbon & O'Fallon, IL](https://carejobs.now/jobs/southern-orthodontic-partners/associate-orthodontist-lucrative-sign-on-bonus-glen-carbon-o-fallon-il?utm_source=github&utm_medium=dental-jobs-list) | O'Fallon, IL |  | Oct 19 |
-| Southern Orthodontic Partners | [Associate Orthodontist](https://carejobs.now/jobs/southern-orthodontic-partners/associate-orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Maple Grove, MN |  | Oct 16 |
 | Southern Orthodontic Partners | [Associate Orthodontist - Olathe / Overland Park, KS](https://carejobs.now/jobs/southern-orthodontic-partners/associate-orthodontist-olathe-overland-park-ks?utm_source=github&utm_medium=dental-jobs-list) | Olathe, KS | $350000-$450000/yr | Oct 16 |
 | Southern Orthodontic Partners | [Orthodontist - Troy, MO - $50,000 Sign On Bonus](https://carejobs.now/jobs/southern-orthodontic-partners/orthodontist-troy-mo-50-000-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Troy, MO |  | Oct 16 |
 | Image Specialty Partners | [Orthodontist - McCook/North Platte, NE](https://carejobs.now/jobs/image-specialty-partners/orthodontist-mccook-north-platte-ne?utm_source=github&utm_medium=dental-jobs-list) | McCook/North Platte, NE |  | Oct 15 |

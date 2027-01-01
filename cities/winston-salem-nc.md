@@ -5,15 +5,15 @@ description: "8 open dental assistant, dental hygienist and dentist jobs in Wins
 
 # Dental Assistant, Hygienist and Dentist Jobs in Winston-Salem, NC (2027)
 
-**8 open dental assistant, dental hygienist and dentist jobs in Winston-Salem, NC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in North Carolina: [dental assistants](https://carejobs.now/occupations/dental-assistant/north-carolina?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/north-carolina?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/north-carolina?utm_source=github&utm_medium=dental-jobs-list).
+**8 open dental assistant, dental hygienist and dentist jobs in Winston-Salem, NC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in North Carolina: [dental assistants](https://carejobs.now/occupations/dental-assistant/north-carolina?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/north-carolina?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/north-carolina?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in North Carolina](../states/north-carolina.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $13-$25/hr | Dec 29 |
+| Kids Dental Brands | [Dental Assistant](https://carejobs.now/jobs/kids-dental-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $13-$26/hr | Dec 31 |
 | Southeast Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/southeast-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 23 |
 | Southeast Dental Partners | [Dental Assistant](https://carejobs.now/jobs/southeast-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 22 |
 | Inspira Dental Care | [Endodontic Dental Assistant](https://carejobs.now/jobs/inspira-dental-care/endodontic-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 17 |

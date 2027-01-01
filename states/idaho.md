@@ -1,29 +1,29 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Idaho (2027)"
-description: "41 open dental assistant, dental hygienist and dentist jobs in Idaho, at Accelerate Dental, Heritage Health, Lone Peak Dental Group and others, with the pay each posting states. Updated every day."
+description: "41 open dental assistant, dental hygienist and dentist jobs in Idaho, at Lone Peak Dental Group, Accelerate Dental, Heritage Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Idaho (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Coeur d'Alene](../cities/coeur-d-alene-id.md) (8), [Twin Falls](../cities/twin-falls-id.md) (6), [Boise](../cities/boise-id.md) (5)
+By city: [Boise](../cities/boise-id.md) (7), [Coeur d'Alene](../cities/coeur-d-alene-id.md) (7), [Twin Falls](../cities/twin-falls-id.md) (6)
 
 Jump to: [Dental assistants](#dental-assistants) (19), [Dental hygienists](#dental-hygienists) (8), [Dentists](#dentists) (14)
 
 ## Dental assistants
 
-**19 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $27.87 and $29.00, with $29.00 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/idaho?utm_source=github&utm_medium=dental-jobs-list).
+**19 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $27.87 and $29.00, with $29.00 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/idaho?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Boise and Nampa, ID |  | Jan 1 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Boise, Meridian and 1 more, ID | $15-$43/hr | Dec 31 |
 | Family Health Services | [Dental Assistant](https://carejobs.now/jobs/family-health-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Twin Falls and Shoshone, ID |  | Dec 30 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Boise, Meridian and 1 more, ID | $15-$43/hr | Dec 30 |
-| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Nampa, ID |  | Dec 29 |
 | Aspen Dental | [Dental Assistant - Oral Surgery](https://carejobs.now/jobs/aspen-dental/dental-assistant-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | Nampa, ID | $16-$39/hr | Dec 23 |
 | Willamette Dental Group | [Dental Assistant](https://carejobs.now/jobs/willamette-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Boise and Coeur d'Alene, ID | $22-$41/hr | Dec 18 |
 | Specialty Dental Brands | [Orthodontic Assistant at Treasure Valley Orthodontics](https://carejobs.now/jobs/specialty-dental-brands/orthodontic-assistant-at-treasure-valley-orthodontics?utm_source=github&utm_medium=dental-jobs-list) | Meridian, ID |  | Dec 18 |
@@ -42,26 +42,26 @@ Jump to: [Dental assistants](#dental-assistants) (19), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**8 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $47.50 and $58.80, with $58.80 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/idaho?utm_source=github&utm_medium=dental-jobs-list).
+**8 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.25 and $59.10, with $53.15 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/idaho?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Lone Peak Dental Group | [Dental Hygienist Part Time](https://carejobs.now/jobs/lone-peak-dental-group/dental-hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Boise, ID |  | Jan 1 |
 | Willamette Dental Group | [Dental Hygienist](https://carejobs.now/jobs/willamette-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Nampa and Coeur d'Alene, ID | $45-$75/hr | Dec 30 |
 | Heritage Health | [Dental Hygienist / Part-Time Opportunity!](https://carejobs.now/jobs/heritage-health/dental-hygienist-part-time-opportunity?utm_source=github&utm_medium=dental-jobs-list) | Coeur d'Alene, ID | $48.53-$69.07/hr | Dec 19 |
 | MB2 Dental | [Dental Hygienist](https://carejobs.now/jobs/mb2-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Eagle, ID |  | Dec 17 |
 | American Dental Companies | [Dental Hygienist - Part Time - Lewiston, ID](https://carejobs.now/jobs/american-dental-companies/dental-hygienist-part-time-lewiston-id?utm_source=github&utm_medium=dental-jobs-list) | Lewiston, ID | $45-$50/hr | Dec 17 |
 | Accelerate Dental | [Registered Dental Hygienist](https://carejobs.now/jobs/accelerate-dental/registered-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Pocatello, ID | $35-$50/hr | Dec 4 |
-| Heritage Health | [Dental Hygienist /Flexible PRN Opportunity/ Coeur d'Alene, ID](https://carejobs.now/jobs/heritage-health/dental-hygienist-flexible-prn-opportunity-coeur-d-alene-id?utm_source=github&utm_medium=dental-jobs-list) | Coeur d'Alene, ID | $48.53-$69.07/hr | Oct 22 |
 | Family Health Services | [Dental Hygienist - Bellevue/Fairfield clinic](https://carejobs.now/jobs/family-health-services/dental-hygienist-bellevue-fairfield-clinic?utm_source=github&utm_medium=dental-jobs-list) | Bellevue, ID |  | Oct 20 |
 | Desert Sage Health Centers | [Registered Dental Hygienist - Part Time/ Full Time](https://carejobs.now/jobs/desert-sage-health-centers/registered-dental-hygienist-part-time-full-time?utm_source=github&utm_medium=dental-jobs-list) | Mountain Home, ID |  | Aug 14 |
 
 ## Dentists
 
-**14 open in Idaho. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/idaho?utm_source=github&utm_medium=dental-jobs-list).
+**14 open in Idaho. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/idaho?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Lewiston, ID |  | Dec 30 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Lewiston, ID |  | Dec 31 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | Twin Falls, ID |  | Dec 17 |
 | Lone Peak Dental Group | [Dentist](https://carejobs.now/jobs/lone-peak-dental-group/dentist?utm_source=github&utm_medium=dental-jobs-list) | Kuna, ID |  | Dec 16 |
 | Lone Peak Dental Group | [Orthodontist](https://carejobs.now/jobs/lone-peak-dental-group/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Meridian, ID |  | Dec 14 |

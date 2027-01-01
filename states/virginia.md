@@ -1,35 +1,35 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Virginia (2027)"
-description: "126 open dental assistant, dental hygienist and dentist jobs in Virginia, at Benevis, Dental Care Alliance, Aspen Dental and others, with the pay each posting states. Updated every day."
+description: "128 open dental assistant, dental hygienist and dentist jobs in Virginia, at Benevis, Dental Care Alliance, Aspen Dental and others, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Virginia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Richmond](../cities/richmond-va.md) (11), [Roanoke](../cities/roanoke-va.md) (8), [Charlottesville](../cities/charlottesville-va.md) (6), [Midlothian](../cities/midlothian-va.md) (6), [Blacksburg](../cities/blacksburg-va.md) (5), [Fredericksburg](../cities/fredericksburg-va.md) (5), [Virginia Beach](../cities/virginia-beach-va.md) (5)
+By city: [Richmond](../cities/richmond-va.md) (11), [Roanoke](../cities/roanoke-va.md) (8), [Charlottesville](../cities/charlottesville-va.md) (6), [Midlothian](../cities/midlothian-va.md) (6), [Blacksburg](../cities/blacksburg-va.md) (5), [Fredericksburg](../cities/fredericksburg-va.md) (5), [Virginia Beach](../cities/virginia-beach-va.md) (5), [Woodbridge](../cities/woodbridge-va.md) (5)
 
-Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dental-hygienists) (45), [Dentists](#dentists) (38)
+Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dental-hygienists) (45), [Dentists](#dentists) (40)
 
 ## Dental assistants
 
-**43 open in Virginia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.50 and $25.00, with $21.50 in the middle. The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/virginia?utm_source=github&utm_medium=dental-jobs-list).
+**43 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.50 and $25.00, with $21.50 in the middle. The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/virginia?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Henrico, VA | $19-$32/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Norfolk, Lynchburg and 3 more, VA | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Hampton and Suffolk, VA | $18-$38/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Christiansburg, VA | $13-$25/hr | Dec 30 |
-| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Fredericksburg, Alexandria and 1 more, VA |  | Dec 30 |
+| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Woodbridge and Midlothian, VA |  | Jan 1 |
+| Dental365 | [Dental Assistant](https://carejobs.now/jobs/dental365/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Henrico, VA | $19-$32/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Norfolk, Lynchburg and 3 more, VA | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Hampton and Suffolk, VA | $18-$38/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Christiansburg, VA | $13-$25/hr | Dec 31 |
+| Guardian Dentistry Partners | [Dental Assistant](https://carejobs.now/jobs/guardian-dentistry-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Fredericksburg, Alexandria and 1 more, VA |  | Dec 31 |
+| The Smilist | [Dental Assistant](https://carejobs.now/jobs/the-smilist/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Arlington, VA | $20-$33/hr | Dec 31 |
 | Virginia Family Dentistry | [Dental Assistant -Tri-Cities](https://carejobs.now/jobs/virginia-family-dentistry/dental-assistant-tri-cities?utm_source=github&utm_medium=dental-jobs-list) | Prince George, VA | $18-$25/hr | Dec 29 |
-| Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Midlothian, VA |  | Dec 29 |
 | Shared Practices Group | [Surgical Dental Assistant](https://carejobs.now/jobs/shared-practices-group/surgical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Richmond, VA | $22-$30/hr | Dec 28 |
-| The Smilist | [Dental Assistant](https://carejobs.now/jobs/the-smilist/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Arlington, VA | $20-$33/hr | Dec 28 |
 | Southeast Dental Partners | [Dental Assistant](https://carejobs.now/jobs/southeast-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Charlottesville, VA |  | Dec 22 |
 | Cascades One Dental | [Dental Assistant - General](https://carejobs.now/jobs/cascades-one-dental/dental-assistant-general?utm_source=github&utm_medium=dental-jobs-list) | Centreville and Sterling, VA | $20-$25/hr | Dec 18 |
 | Aligned Dental Partners | [Dental Assistant PT or FT - Ashburn, VA](https://carejobs.now/jobs/aligned-dental-partners/dental-assistant-pt-or-ft-ashburn-va?utm_source=github&utm_medium=dental-jobs-list) | Ashburn, VA |  | Dec 18 |
@@ -57,11 +57,11 @@ Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**45 open in Virginia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $54.00 and $62.50, with $54.00 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/virginia?utm_source=github&utm_medium=dental-jobs-list).
+**45 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $54.00 and $62.50, with $54.00 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/virginia?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Suffolk, Roanoke and 5 more, VA |  | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Suffolk, Roanoke and 5 more, VA |  | Dec 31 |
 | Southeast Dental Partners | [Dental Hygienist](https://carejobs.now/jobs/southeast-dental-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Waynesboro, Charlottesville and 1 more, VA |  | Dec 23 |
 | Guardian Dentistry Partners | [Dental Hygienist](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Arlington, Falls Church and 1 more, VA |  | Dec 22 |
 | Aligned Dental Partners | [Full or Part-Time Registered Dental Hygienist (RDH) - Ashburn, VA](https://carejobs.now/jobs/aligned-dental-partners/full-or-part-time-registered-dental-hygienist-rdh-ashburn-va?utm_source=github&utm_medium=dental-jobs-list) | Ashburn, VA | $65-$75/hr | Dec 18 |
@@ -78,11 +78,11 @@ Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dent
 | Dental Care Alliance | [Dental Hygienist - PRN](https://carejobs.now/jobs/dental-care-alliance/dental-hygienist-prn?utm_source=github&utm_medium=dental-jobs-list) | Fairfax and Woodbridge, VA |  | Nov 21 |
 | Benevis | [Dental Hygienist (RDH)](https://carejobs.now/jobs/benevis/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Hampton, VA | $45-$85/hr | Nov 17 |
 | Tend | [Hygienist](https://carejobs.now/jobs/tend/hygienist?utm_source=github&utm_medium=dental-jobs-list) | Arlington, VA | $72-$92/hr | Nov 16 |
-| Guardian Dentistry Partners | [Dental Hygienist - $5,000 Sign On](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-5-000-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Alexandria, VA | $33-$65/hr | Nov 6 |
 | River Run Dental | [Dental Hygienist](https://carejobs.now/jobs/river-run-dental/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Chesapeake and Colonial Heights, VA | $50-$65/hr | Nov 6 |
 | PepperPointe Partnerships | [Dental Hygienist PeaksView Dental](https://carejobs.now/jobs/pepperpointe-partnerships/dental-hygienist-peaksview-dental?utm_source=github&utm_medium=dental-jobs-list) | Bedford, VA | $46.00/hr | Oct 30 |
 | PepperPointe Partnerships | [Dental Hygienist - Slaughter & Slaughter Family Dentistry](https://carejobs.now/jobs/pepperpointe-partnerships/dental-hygienist-slaughter-slaughter-family-dentistry?utm_source=github&utm_medium=dental-jobs-list) | Clifton Forge, VA | $38-$41 hr | Oct 30 |
 | SGA Dental Partners | [Dental Hygienist - Bright Smiles Dental](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-bright-smiles-dental?utm_source=github&utm_medium=dental-jobs-list) | Chesterfield, VA | $60 / hr | Oct 29 |
+| Guardian Dentistry Partners | [Dental Hygienist - $5,000 Sign On](https://carejobs.now/jobs/guardian-dentistry-partners/dental-hygienist-5-000-sign-on?utm_source=github&utm_medium=dental-jobs-list) | Alexandria, VA | $33-$65/hr | Oct 23 |
 | Real Life Dental Care | [Dental Hygienist - $25,000 New Hire Incentive Bonus!](https://carejobs.now/jobs/real-life-dental-care/dental-hygienist-25-000-new-hire-incentive-bonus?utm_source=github&utm_medium=dental-jobs-list) | Roanoke, VA | $37-$47/hr | Oct 23 |
 | Real Life Dental Care | [Dental Hygienist - $25,000 Retention Bonus](https://carejobs.now/jobs/real-life-dental-care/dental-hygienist-25-000-retention-bonus?utm_source=github&utm_medium=dental-jobs-list) | Blacksburg, VA | $40-$55/hr | Oct 21 |
 | Star Dental Partners | [Dental Hygienist 10K Sign On Bonus](https://carejobs.now/jobs/star-dental-partners/dental-hygienist-10k-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Chantilly, VA |  | Oct 19 |
@@ -98,16 +98,17 @@ Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dent
 
 ## Dentists
 
-**38 open in Virginia. Updated Dec 31, 2026.** The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/virginia?utm_source=github&utm_medium=dental-jobs-list).
+**40 open in Virginia. Updated Jan 1, 2027.** The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/virginia?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | North Chesterfield, VA |  | Dec 30 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | North Chesterfield, VA |  | Dec 31 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Glen Allen, Staunton and 4 more, VA |  | Dec 30 |
 | Comprehensive Mobile Care | [Part-Time Dentist / Outpatient Clinic Setting](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dentist-outpatient-clinic-setting?utm_source=github&utm_medium=dental-jobs-list) | Richmond, VA |  | Dec 29 |
 | Guardian Dentistry Partners | [Dentist](https://carejobs.now/jobs/guardian-dentistry-partners/dentist?utm_source=github&utm_medium=dental-jobs-list) | Sterling, VA |  | Dec 28 |
 | ProSmile | [General Dentist](https://carejobs.now/jobs/prosmile/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Hot Springs, VA |  | Dec 28 |
 | Cross Country Healthcare | [Locum Tenens Dentist - General Dentistry - Martinsville, VA](https://carejobs.now/jobs/cross-country-healthcare/locum-tenens-dentist-general-dentistry-martinsville-va?utm_source=github&utm_medium=dental-jobs-list) | Martinsville, VA |  | Dec 22 |
+| Cell Staff | [Dentist - General & Specialized - Victoria, VA](https://carejobs.now/jobs/cell-staff/dentist-general-specialized-victoria-va?utm_source=github&utm_medium=dental-jobs-list) | Victoria, VA |  | Dec 22 |
 | Smile Programs | [Dentist](https://carejobs.now/jobs/smile-programs/dentist?utm_source=github&utm_medium=dental-jobs-list) | Roanoke, VA |  | Dec 17 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | Woodbridge, VA |  | Dec 17 |
 | HealthDrive | [Mobile Dentist](https://carejobs.now/jobs/healthdrive/mobile-dentist?utm_source=github&utm_medium=dental-jobs-list) | Blacksburg and Roanoke, VA |  | Dec 16 |
@@ -121,12 +122,13 @@ Jump to: [Dental assistants](#dental-assistants) (43), [Dental hygienists](#dent
 | River Run Dental | [Associate Dentist](https://carejobs.now/jobs/river-run-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Colonial Heights and Charlottesville, VA |  | Dec 9 |
 | Kids Dental Brands | [General Dentist](https://carejobs.now/jobs/kids-dental-brands/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Danville, VA |  | Dec 7 |
 | Dental Care Alliance | [General Dentist - FT](https://carejobs.now/jobs/dental-care-alliance/general-dentist-ft?utm_source=github&utm_medium=dental-jobs-list) | Fredericksburg, VA |  | Dec 4 |
-| Independence Dental Services | [General Dentist](https://carejobs.now/jobs/independence-dental-services/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Petersburg, Colonial Heights and 1 more, VA | $200,000-$600,000/yr | Dec 2 |
+| Independence Dental Services | [General Dentist](https://carejobs.now/jobs/independence-dental-services/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Petersburg and Chester, VA | $200,000-$600,000/yr | Dec 2 |
 | Specialty1 Partners | [Oral Surgeon Opening](https://carejobs.now/jobs/specialty1-partners/oral-surgeon-opening?utm_source=github&utm_medium=dental-jobs-list) | Blacksburg, VA |  | Nov 30 |
 | Dental Care Alliance | [General Dentist](https://carejobs.now/jobs/dental-care-alliance/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Fairfax, Fishersville and 1 more, VA |  | Nov 25 |
 | Smile Brands | [General Dentist](https://carejobs.now/jobs/smile-brands/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Stafford, VA |  | Nov 21 |
 | Benevis | [Dentist (Oral Surgery)](https://carejobs.now/jobs/benevis/dentist-oral-surgery?utm_source=github&utm_medium=dental-jobs-list) | Falls Church, Richmond and 2 more, VA |  | Nov 19 |
 | Benevis | [Dentist (Part-Time)](https://carejobs.now/jobs/benevis/dentist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Roanoke, VA |  | Nov 18 |
+| Elite365 Healthcare Workforce Solutions | [Virginia General Dentist - Virginia, VA](https://carejobs.now/jobs/elite365/virginia-general-dentist-virginia-va?utm_source=github&utm_medium=dental-jobs-list) | Virginia, VA |  | Nov 13 |
 | Dental Care Alliance | [General Dentist - FT 4 days](https://carejobs.now/jobs/dental-care-alliance/general-dentist-ft-4-days?utm_source=github&utm_medium=dental-jobs-list) | Chesapeake, VA |  | Nov 11 |
 | Zeal Med | [Dentist - Gen/Ped - Martinsville, VA](https://carejobs.now/jobs/zeal-med/dentist-gen-ped-martinsville-va?utm_source=github&utm_medium=dental-jobs-list) | Martinsville, VA |  | Nov 2 |
 | Kids Dental Brands | [Orthodontist](https://carejobs.now/jobs/kids-dental-brands/orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Danville, VA |  | Oct 30 |

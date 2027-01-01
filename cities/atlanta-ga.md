@@ -1,13 +1,13 @@
 ---
 title: "Dental Assistant, Hygienist and Dentist Jobs in Atlanta, GA (2027)"
-description: "17 open dental assistant, dental hygienist and dentist jobs in Atlanta, Georgia, with the pay each posting states. Updated every day."
+description: "18 open dental assistant, dental hygienist and dentist jobs in Atlanta, Georgia, with the pay each posting states. Updated every day."
 ---
 
 # Dental Assistant, Hygienist and Dentist Jobs in Atlanta, GA (2027)
 
-**17 open dental assistant, dental hygienist and dentist jobs in Atlanta, GA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Georgia: [dental assistants](https://carejobs.now/occupations/dental-assistant/georgia?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/georgia?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/georgia?utm_source=github&utm_medium=dental-jobs-list).
+**18 open dental assistant, dental hygienist and dentist jobs in Atlanta, GA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Georgia: [dental assistants](https://carejobs.now/occupations/dental-assistant/georgia?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/georgia?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/georgia?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Georgia](../states/georgia.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
@@ -26,6 +26,7 @@ description: "17 open dental assistant, dental hygienist and dentist jobs in Atl
 | Wave Dental Professionals | [Experienced Dental Assistant](https://carejobs.now/jobs/wave-dental-professionals/experienced-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $21-$28/hour | Nov 20 |
 | Benevis | [Part-time Bilingual Dental Assistant](https://carejobs.now/jobs/benevis/part-time-bilingual-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $17-$20/hr | Nov 17 |
 | Tend | [Hygienist](https://carejobs.now/jobs/tend/hygienist?utm_source=github&utm_medium=dental-jobs-list) | $72-$92/hr | Nov 16 |
+| Zeal Med | [Dentist - Oral and Maxillofacial Surgery - Atlanta, GA](https://carejobs.now/jobs/zeal-med/dentist-oral-and-maxillofacial-surgery-atlanta-ga?utm_source=github&utm_medium=dental-jobs-list) |  | Oct 28 |
 | Aria Care Partners | [Traveling Registered Dental Hygienist – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-registered-dental-hygienist-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) |  | Oct 20 |
 | Grady Health System | [Dentist - Ponce Health Center- Part- Time](https://carejobs.now/jobs/grady-health-system/dentist-ponce-health-center-part-time?utm_source=github&utm_medium=dental-jobs-list) |  | Oct 16 |
 | Tend | [Associate / Lead Dentist](https://carejobs.now/jobs/tend/associate-lead-dentist?utm_source=github&utm_medium=dental-jobs-list) | $425,000+ per year | Aug 19 |

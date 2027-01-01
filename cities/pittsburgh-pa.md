@@ -5,15 +5,15 @@ description: "7 open dental assistant, dental hygienist and dentist jobs in Pitt
 
 # Dental Assistant, Hygienist and Dentist Jobs in Pittsburgh, PA (2027)
 
-**7 open dental assistant, dental hygienist and dentist jobs in Pittsburgh, PA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Pennsylvania: [dental assistants](https://carejobs.now/occupations/dental-assistant/pennsylvania?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/pennsylvania?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/pennsylvania?utm_source=github&utm_medium=dental-jobs-list).
+**7 open dental assistant, dental hygienist and dentist jobs in Pittsburgh, PA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Pennsylvania: [dental assistants](https://carejobs.now/occupations/dental-assistant/pennsylvania?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/pennsylvania?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/pennsylvania?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Pennsylvania](../states/pennsylvania.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$43/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | $15-$43/hr | Dec 31 |
 | North American Dental Group | [Dental Assistant](https://carejobs.now/jobs/north-american-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 17 |
 | Comprehensive Mobile Care | [Part-Time Dental Assistant - Pittsburgh, PA](https://carejobs.now/jobs/comprehensive-mobile-care/part-time-dental-assistant-pittsburgh-pa?utm_source=github&utm_medium=dental-jobs-list) | $27 per hour | Dec 15 |
 | Allegheny Health Network | [Medicine Institute, General Dentist](https://carejobs.now/jobs/allegheny-health-network/medicine-institute-general-dentist?utm_source=github&utm_medium=dental-jobs-list) |  | Oct 29 |

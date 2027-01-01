@@ -5,16 +5,16 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Afford
 
 # Affordable Dentures & Implants: dental assistant, dental hygienist and dentist jobs (2027)
 
-**15 open dental assistant, dental hygienist and dentist jobs at Affordable Dentures & Implants on this list. Updated Dec 31, 2026.** [Affordable Dentures & Implants on CareJobs.Now](https://carejobs.now/employers/affordable-dentures-and-implants?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**15 open dental assistant, dental hygienist and dentist jobs at Affordable Dentures & Implants on this list. Updated Jan 1, 2027.** [Affordable Dentures & Implants on CareJobs.Now](https://carejobs.now/employers/affordable-dentures-and-implants?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Registered Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Modesto, CA |  | Dec 18 |
-| [Dental Hygienist (Part-Time)](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Glendale, Brown Deer and 16 more, WI | $60.00/Hourly | Dec 14 |
+| [Dental Hygienist (Part-Time)](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-hygienist-part-time?utm_source=github&utm_medium=dental-jobs-list) | Milwaukee, Glendale and 16 more, WI | $60.00/Hourly | Dec 14 |
 | [Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Cullman, Mobile and 2 more, AL |  | Dec 8 |
 | [Expanded Functions Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/expanded-functions-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Springfield, MO |  | Dec 8 |
 | [Oral Surgery Dental Assistant (Experienced)](https://carejobs.now/jobs/affordable-dentures-and-implants/oral-surgery-dental-assistant-experienced?utm_source=github&utm_medium=dental-jobs-list) | Chicago and Elmwood Park, IL |  | Dec 1 |

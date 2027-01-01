@@ -7,7 +7,7 @@ description: "43 open dental assistant, dental hygienist and dentist jobs in Iow
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,14 +17,14 @@ Jump to: [Dental assistants](#dental-assistants) (13), [Dental hygienists](#dent
 
 ## Dental assistants
 
-**13 open in Iowa. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.32 and $26.87, with $23.40 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/iowa?utm_source=github&utm_medium=dental-jobs-list).
+**13 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.32 and $26.87, with $23.40 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/dental-assistant/iowa?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Aria Care Partners | [Travel Dental Assistant](https://carejobs.now/jobs/aria-care-partners/travel-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA |  | Oct 19 |
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, West Des Moines and 3 more, IA | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Cedar Rapids, IA | $18-$38/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Coralville, IA | $13-$25/hr | Dec 30 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, West Des Moines and 3 more, IA | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Endodontist](https://carejobs.now/jobs/aspen-dental/dental-assistant-endodontist?utm_source=github&utm_medium=dental-jobs-list) | Cedar Rapids, IA | $18-$38/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Coralville, IA | $13-$25/hr | Dec 31 |
 | Smile Brands | [Dental Assistant](https://carejobs.now/jobs/smile-brands/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Atlantic, IA |  | Dec 16 |
 | Smile Brands | [Dental Assistant (with RDA)](https://carejobs.now/jobs/smile-brands/dental-assistant-with-rda?utm_source=github&utm_medium=dental-jobs-list) | Coralville and Cedar Rapids, IA |  | Dec 16 |
 | Mortenson Dental Partners | [Dental Assistant](https://carejobs.now/jobs/mortenson-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Sioux City, IA |  | Dec 11 |
@@ -37,12 +37,12 @@ Jump to: [Dental assistants](#dental-assistants) (13), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**15 open in Iowa. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/iowa?utm_source=github&utm_medium=dental-jobs-list).
+**15 open in Iowa. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dental-hygienist/iowa?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Iowa Primary Care Association | [Dental Hygienist Sign On Bonus](https://carejobs.now/jobs/iowa-primary-care-association/dental-hygienist-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, Council Bluffs and 1 more, IA | $57,440-$95,400/yr | Dec 30 |
-| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Marshalltown, West Des Moines and 3 more, IA |  | Dec 30 |
+| Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Marshalltown, West Des Moines and 3 more, IA |  | Dec 31 |
+| Iowa Primary Care Association | [Dental Hygienist Sign On Bonus](https://carejobs.now/jobs/iowa-primary-care-association/dental-hygienist-sign-on-bonus?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, Council Bluffs and 1 more, IA | $63,600-$95,400/yr | Dec 30 |
 | Broadlawns Medical Center | [Dental Hygienist - Dental Clinic - Full Time - 0.8FTE](https://carejobs.now/jobs/broadlawns-medical-center/dental-hygienist-dental-clinic-full-time-0-8fte?utm_source=github&utm_medium=dental-jobs-list) | Iowa |  | Dec 22 |
 | Aligned Dental Partners | [Full or Part Time Registered Dental Hygienist - Oskaloosa, IA](https://carejobs.now/jobs/aligned-dental-partners/full-or-part-time-registered-dental-hygienist-oskaloosa-ia?utm_source=github&utm_medium=dental-jobs-list) | Oskaloosa, IA |  | Dec 18 |
 | Smile Brands | [Dental Hygienist](https://carejobs.now/jobs/smile-brands/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Atlantic and Dubuque, IA |  | Dec 16 |
@@ -59,19 +59,19 @@ Jump to: [Dental assistants](#dental-assistants) (13), [Dental hygienists](#dent
 
 ## Dentists
 
-**15 open in Iowa. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/iowa?utm_source=github&utm_medium=dental-jobs-list).
+**15 open in Iowa. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/dentist/iowa?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Ottumwa, IA |  | Dec 31 |
 | Iowa Primary Care Association | [Dentist](https://carejobs.now/jobs/iowa-primary-care-association/dentist?utm_source=github&utm_medium=dental-jobs-list) | Keokuk, Sioux City and 4 more, IA | $150,000-$250,000/yr | Dec 30 |
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Ottumwa, IA |  | Dec 30 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Ames, IA |  | Dec 30 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | Knoxville, IA |  | Dec 17 |
 | Broadlawns Medical Center | [Dentist](https://carejobs.now/jobs/broadlawns-medical-center/dentist?utm_source=github&utm_medium=dental-jobs-list) | Iowa |  | Dec 17 |
 | Shared Practices Group | [Lead Restorative Dentist (Smile Specialist): Full-Arch Implant Practice](https://carejobs.now/jobs/shared-practices-group/lead-restorative-dentist-smile-specialist-full-arch-implant-practice?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA | $200000-$500000/yr | Dec 16 |
 | Smile Brands | [Locum General Dentist](https://carejobs.now/jobs/smile-brands/locum-general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Dubuque, IA |  | Dec 10 |
 | Smile Brands | [General Dentist](https://carejobs.now/jobs/smile-brands/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Waukon, IA |  | Nov 21 |
-| Aria Care Partners | [Traveling Dentist – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dentist-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, Story City and 6 more, IA |  | Nov 19 |
+| Aria Care Partners | [Traveling Dentist – Nursing Home Care](https://carejobs.now/jobs/aria-care-partners/traveling-dentist-nursing-home-care?utm_source=github&utm_medium=dental-jobs-list) | Mason City, Des Moines and 6 more, IA |  | Nov 19 |
 | Primary Health Care | [PRN Dentist - Des Moines Dental Clinics](https://carejobs.now/jobs/primary-health-care/prn-dentist-des-moines-dental-clinics?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA | $76.92 - 96.15 per hour | Oct 28 |
 | NaphCare | [Dentist- PRN](https://carejobs.now/jobs/naphcare/dentist-prn?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA |  | Oct 19 |
 | Aspen Dental | [Associate Dentist - Iowa](https://carejobs.now/jobs/aspen-dental/associate-dentist-iowa?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA | $200000-$230000/yr | Aug 3 |

@@ -7,22 +7,24 @@ description: "132 open dental assistant, dental hygienist and dentist jobs in Mi
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Rochester](../cities/rochester-mn.md) (11), [St. Paul](../cities/st-paul-mn.md) (10), [Minneapolis](../cities/minneapolis-mn.md) (6)
+By city: [Rochester](../cities/rochester-mn.md) (12), [St. Paul](../cities/st-paul-mn.md) (8), [Minneapolis](../cities/minneapolis-mn.md) (6)
 
-Jump to: [Dental assistants](#dental-assistants) (52), [Dental hygienists](#dental-hygienists) (49), [Dentists](#dentists) (31)
+Jump to: [Dental assistants](#dental-assistants) (51), [Dental hygienists](#dental-hygienists) (49), [Dentists](#dentists) (32)
 
 ## Dental assistants
 
-**52 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $32.50 and $32.58, with $32.58 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/minnesota?utm_source=github&utm_medium=dental-jobs-list).
+**51 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.13 and $32.58, with $32.58 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/minnesota?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Rochester, Forest Lake and 5 more, MN | $15-$43/hr | Dec 30 |
-| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Bloomington, Roseville and 1 more, MN | $13-$25/hr | Dec 30 |
+| Apple Tree Dental | [Licensed Dental Assistant](https://carejobs.now/jobs/apple-tree-dental/licensed-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Rochester, Mounds View and 2 more, MN | $25.50-$35/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant](https://carejobs.now/jobs/aspen-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Rochester, Forest Lake and 5 more, MN | $15-$43/hr | Dec 31 |
+| Aspen Dental | [Dental Assistant - Entry Level](https://carejobs.now/jobs/aspen-dental/dental-assistant-entry-level?utm_source=github&utm_medium=dental-jobs-list) | Bloomington, Roseville and 1 more, MN | $13-$25/hr | Dec 31 |
+| Smile Doctors | [Licensed Dental Assistant](https://carejobs.now/jobs/smile-doctors/licensed-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Owatonna, MN | $21.65 Hourly | Dec 31 |
 | Hennepin Healthcare | [Dental Assistant](https://carejobs.now/jobs/hennepin-healthcare/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Minneapolis, MN | $26.82-$33.69/hr | Dec 17 |
 | MB2 Dental | [Dental Assistant](https://carejobs.now/jobs/mb2-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Wadena, MN |  | Dec 17 |
 | Dental Care Alliance | [Dental Assistant](https://carejobs.now/jobs/dental-care-alliance/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | St. Paul, MN |  | Dec 17 |
@@ -34,19 +36,16 @@ Jump to: [Dental assistants](#dental-assistants) (52), [Dental hygienists](#dent
 | Park Dental | [Licensed Dental Assistant - Champlin](https://carejobs.now/jobs/park-dental/licensed-dental-assistant-champlin?utm_source=github&utm_medium=dental-jobs-list) | Champlin, MN | $30.50 - $34.65 per hour | Nov 25 |
 | Smile Brands | [Dental Assistant (with LDA)](https://carejobs.now/jobs/smile-brands/dental-assistant-with-lda?utm_source=github&utm_medium=dental-jobs-list) | Zumbrota, Eagan and 2 more, MN | $25-$40/hr | Nov 18 |
 | Apple Tree Dental | [Unlicensed Clinical Dental Assistant](https://carejobs.now/jobs/apple-tree-dental/unlicensed-clinical-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Hawley, MN | $19-23 per hour | Nov 18 |
-| Dental Associates | [Traveling Licensed Dental Assistant – Pediatric Specialty & Clinical Support](https://carejobs.now/jobs/dental-associates/traveling-licensed-dental-assistant-pediatric-specialty-clinical-support?utm_source=github&utm_medium=dental-jobs-list) | Savage, MN | $35-$38/hr | Nov 17 |
+| Dental Associates | [Traveling Licensed Dental Assistant – Pediatric Specialty & Clinical Support](https://carejobs.now/jobs/dental-associates/traveling-licensed-dental-assistant-pediatric-specialty-clinical-support?utm_source=github&utm_medium=dental-jobs-list) | Savage, MN | $36-$40/hr | Nov 17 |
 | Specialty Dental Brands | [Dental Assistant at Associated Oral & Maxillofacial Surgeons](https://carejobs.now/jobs/specialty-dental-brands/dental-assistant-at-associated-oral-maxillofacial-surgeons?utm_source=github&utm_medium=dental-jobs-list) | Coon Rapids, MN | $32 - $35/hour | Nov 10 |
 | HealthPartners | [Licensed Dental Assistant Float](https://carejobs.now/jobs/healthpartners/licensed-dental-assistant-float?utm_source=github&utm_medium=dental-jobs-list) | Minnesota | $29.04-$36.62/hr | Oct 28 |
 | Affordable Dentures & Implants | [Licensed Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/licensed-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Maplewood, MN |  | Oct 28 |
 | Smile Brands | [Dental Assistant (LDA)](https://carejobs.now/jobs/smile-brands/dental-assistant-lda?utm_source=github&utm_medium=dental-jobs-list) | Minneapolis, MN |  | Oct 21 |
 | SGA Dental Partners | [Dental Assistant - Minnesota Dental Surgery & Implant Center](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-minnesota-dental-surgery-implant-center?utm_source=github&utm_medium=dental-jobs-list) | Bloomington, MN | $30 - 33 / hr | Oct 19 |
 | Community Health Care | [Per Diem Mobile Health Dental Assistant](https://carejobs.now/jobs/community-health-care/per-diem-mobile-health-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Rochester, MN | $32-$38/hr | Oct 2 |
-| Apple Tree Dental | [Licensed Dental Assistant](https://carejobs.now/jobs/apple-tree-dental/licensed-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Mounds View, Fergus Falls and 1 more, MN | $25.50-$34/hr | Sep 23 |
 | SGA Dental Partners | [Dental Assistant - General Application - All Locations](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-general-application-all-locations?utm_source=github&utm_medium=dental-jobs-list) | Apple Valley and Rochester, MN |  | Sep 10 |
 | Apple Tree Dental | [Unlicensed Dental Assistant](https://carejobs.now/jobs/apple-tree-dental/unlicensed-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Mounds View, MN | $20-23.5 per hour | Aug 18 |
 | SGA Dental Partners | [Dental Assistant - Rochester Dental Clinic](https://carejobs.now/jobs/sga-dental-partners/dental-assistant-rochester-dental-clinic?utm_source=github&utm_medium=dental-jobs-list) | Rochester, MN | $30 - 34 / hr | Jul 24 |
-| beBright | [Part-Time Licensed Dental Assistant](https://carejobs.now/jobs/bebright/part-time-licensed-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | St. Paul, MN |  | Jul 1 |
-| Metropolitan Pediatric Dentistry & Orthodontics | [Part-Time Licensed Dental Assistant](https://carejobs.now/jobs/metropolitan-pediatric-dentistry-and-orthodontics/part-time-licensed-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | St. Paul, MN |  | Jul 1 |
 | HealthPartners | [Licensed Dental Assistant Pediatrics](https://carejobs.now/jobs/healthpartners/licensed-dental-assistant-pediatrics?utm_source=github&utm_medium=dental-jobs-list) | St. Paul and Lake Elmo, MN | $29.04-$36.62/hr | Jun 11 |
 | CentraCare | [Licensed Dental Assistant](https://carejobs.now/jobs/centracare/licensed-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Willmar, MN | $27.8-$41.7/hr | May 1 |
 | DOCS Health | [PRN-Dental Assistants! Serve Those Who Serve: Join Our Mission in Military Health Readiness.](https://carejobs.now/jobs/docs-health/prn-dental-assistants-serve-those-who-serve-join-our-mission-in-military-health-readiness?utm_source=github&utm_medium=dental-jobs-list) | St. Paul, MN |  | Apr 17 |
@@ -55,7 +54,7 @@ Jump to: [Dental assistants](#dental-assistants) (52), [Dental hygienists](#dent
 
 ## Dental hygienists
 
-**49 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $58.75 and $60.00, with $60.00 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/minnesota?utm_source=github&utm_medium=dental-jobs-list).
+**49 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $58.75 and $60.00, with $60.00 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-hygienist/minnesota?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -71,7 +70,7 @@ Jump to: [Dental assistants](#dental-assistants) (52), [Dental hygienists](#dent
 | Park Dental | [Licensed Dental Hygienist - Ridges](https://carejobs.now/jobs/park-dental/licensed-dental-hygienist-ridges?utm_source=github&utm_medium=dental-jobs-list) | Burnsville, MN | $60 per hour | Dec 2 |
 | Apple Tree Dental | [PRN Licensed Dental Hygienist](https://carejobs.now/jobs/apple-tree-dental/prn-licensed-dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | St. Paul, Mounds View and 3 more, MN | $42-$66/hr | Dec 1 |
 | Smile Brands | [Dental Hygienist- Travel](https://carejobs.now/jobs/smile-brands/dental-hygienist-travel?utm_source=github&utm_medium=dental-jobs-list) | Farmington and Minneapolis, MN |  | Dec 1 |
-| SGA Dental Partners | [Dental Hygienist - Dakota Dental & Wellness Center](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-dakota-dental-wellness-center?utm_source=github&utm_medium=dental-jobs-list) | Apple Valley, MN | $58 - 62 / hr | Nov 19 |
+| SGA Dental Partners | [Dental Hygienist - Dakota Dental & Wellness Center](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-dakota-dental-wellness-center?utm_source=github&utm_medium=dental-jobs-list) | Apple Valley, MN | $58 - 62 / hr | Nov 25 |
 | Park Dental | [Licensed Dental Hygienist - St. Croix Valley](https://carejobs.now/jobs/park-dental/licensed-dental-hygienist-st-croix-valley?utm_source=github&utm_medium=dental-jobs-list) | Stillwater, MN | $60 per hour | Nov 18 |
 | Aspen Dental | [Dental Hygienist (RDH)$5,000 Welcome Bonus!](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh-5-000-welcome-bonus?utm_source=github&utm_medium=dental-jobs-list) | Owatonna, MN | $ 55-$60 /hr | Nov 13 |
 | SGA Dental Partners | [Dental Hygienist - PT or FT - Gentling Dental Care](https://carejobs.now/jobs/sga-dental-partners/dental-hygienist-pt-or-ft-gentling-dental-care?utm_source=github&utm_medium=dental-jobs-list) | Rochester, MN | $55 / hr | Oct 19 |
@@ -84,12 +83,13 @@ Jump to: [Dental assistants](#dental-assistants) (52), [Dental hygienists](#dent
 
 ## Dentists
 
-**31 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $79.50 and $95.00, with $95.00 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/minnesota?utm_source=github&utm_medium=dental-jobs-list).
+**32 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $79.50 and $95.00, with $95.00 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dentist/minnesota?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Duluth, Brooklyn Center and 1 more, MN |  | Dec 30 |
+| Aspen Dental | [Associate Dentist](https://carejobs.now/jobs/aspen-dental/associate-dentist?utm_source=github&utm_medium=dental-jobs-list) | Duluth, Brooklyn Center and 1 more, MN |  | Dec 31 |
 | Aspen Dental | [Dentist – DDS / DMD](https://carejobs.now/jobs/aspen-dental/dentist-dds-dmd?utm_source=github&utm_medium=dental-jobs-list) | Baxter, MN |  | Dec 30 |
+| Optigy Group | [Dentist Opportunity in Alexandria, MN making over $260,000 - Alexandria, MN](https://carejobs.now/jobs/optigy-group/dentist-opportunity-in-alexandria-mn-making-over-260-000-alexandria-mn?utm_source=github&utm_medium=dental-jobs-list) | Alexandria, MN | $260,000/year | Dec 20 |
 | Smile Brands | [Locum General Dentist](https://carejobs.now/jobs/smile-brands/locum-general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Blaine, Wells and 1 more, MN |  | Dec 10 |
 | Park Dental | [Dentist - Brookpark](https://carejobs.now/jobs/park-dental/dentist-brookpark?utm_source=github&utm_medium=dental-jobs-list) | Brooklyn Center, MN | $155,000 - $200,000/year | Dec 8 |
 | Park Dental | [Dentist - Forest Lake](https://carejobs.now/jobs/park-dental/dentist-forest-lake?utm_source=github&utm_medium=dental-jobs-list) | Forest Lake, MN | $155,000 - $200,000/year | Dec 5 |
@@ -97,7 +97,7 @@ Jump to: [Dental assistants](#dental-assistants) (52), [Dental hygienists](#dent
 | Smile Brands | [General Dentist](https://carejobs.now/jobs/smile-brands/general-dentist?utm_source=github&utm_medium=dental-jobs-list) | Blaine, Faribault and 2 more, MN |  | Nov 21 |
 | Park Dental | [Dentist - Blaine](https://carejobs.now/jobs/park-dental/dentist-blaine?utm_source=github&utm_medium=dental-jobs-list) | Blaine, MN | $155,000 - $200,000/year | Nov 14 |
 | HealthPartners | [Casual Orthodontist](https://carejobs.now/jobs/healthpartners/casual-orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Arden Hills, MN |  | Oct 21 |
-| Southern Orthodontic Partners | [Associate Orthodontist](https://carejobs.now/jobs/southern-orthodontic-partners/associate-orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Maple Grove, MN |  | Oct 16 |
+| Southern Orthodontic Partners | [Associate Orthodontist](https://carejobs.now/jobs/southern-orthodontic-partners/associate-orthodontist?utm_source=github&utm_medium=dental-jobs-list) | Maple Grove, MN |  | Oct 19 |
 | Healthfinders Collaborative | [Dentist (DDS) – Community Health / Collaborative Care Environment](https://carejobs.now/jobs/healthfinders-collaborative/dentist-dds-community-health-collaborative-care-environment?utm_source=github&utm_medium=dental-jobs-list) | Faribault, MN | $150000-$200000/yr | Oct 14 |
 | HealthPartners | [Dentist](https://carejobs.now/jobs/healthpartners/dentist?utm_source=github&utm_medium=dental-jobs-list) | White Bear Lake, MN | $104998.4-$309004.8/yr | Oct 7 |
 | Community Health Care | [Dentist](https://carejobs.now/jobs/community-health-care/dentist?utm_source=github&utm_medium=dental-jobs-list) | Moorhead, MN | $77-$82/hr | Oct 2 |

@@ -5,16 +5,16 @@ description: "5 open dental assistant, dental hygienist and dentist jobs in Newa
 
 # Dental Assistant, Hygienist and Dentist Jobs in Newark, DE (2027)
 
-**5 open dental assistant, dental hygienist and dentist jobs in Newark, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Delaware: [dental assistants](https://carejobs.now/occupations/dental-assistant/delaware?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/delaware?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/delaware?utm_source=github&utm_medium=dental-jobs-list).
+**5 open dental assistant, dental hygienist and dentist jobs in Newark, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Delaware: [dental assistants](https://carejobs.now/occupations/dental-assistant/delaware?utm_source=github&utm_medium=dental-jobs-list), [dental hygienists](https://carejobs.now/occupations/dental-hygienist/delaware?utm_source=github&utm_medium=dental-jobs-list), [dentists](https://carejobs.now/occupations/dentist/delaware?utm_source=github&utm_medium=dental-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Delaware](../states/delaware.md) · [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Amergis Healthcare Staffing | [Dental Hygienist](https://carejobs.now/jobs/amergis/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 30 |
+| Amergis Healthcare Staffing | [Dental Hygienist](https://carejobs.now/jobs/amergis/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) |  | Jan 1 |
 | Specialty1 Partners | [Dental Assistant](https://carejobs.now/jobs/specialty1-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 29 |
 | DOCS Health | [Dental Assistant](https://carejobs.now/jobs/docs-health/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Dec 15 |
-| Freedom Dental Health | [Orthodontic Assistant](https://carejobs.now/jobs/freedom-dental-health/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Nov 6 |
+| Freedom Dental Health | [Orthodontic Assistant](https://carejobs.now/jobs/freedom-dental-health/orthodontic-assistant?utm_source=github&utm_medium=dental-jobs-list) |  | Oct 29 |
 | Comprehensive Mobile Care | [Dentist-DE-Wilmington](https://carejobs.now/jobs/comprehensive-mobile-care/dentist-de-wilmington?utm_source=github&utm_medium=dental-jobs-list) |  | Feb 3, 2026 |

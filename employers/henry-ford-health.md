@@ -5,9 +5,9 @@ description: "Open dental assistant, dental hygienist and dentist jobs at Henry 
 
 # Henry Ford Health: dental assistant, dental hygienist and dentist jobs (2027)
 
-**5 open dental assistant, dental hygienist and dentist jobs at Henry Ford Health on this list. Updated Dec 31, 2026.** [Henry Ford Health on CareJobs.Now](https://carejobs.now/employers/henry-ford-health?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
+**5 open dental assistant, dental hygienist and dentist jobs at Henry Ford Health on this list. Updated Jan 1, 2027.** [Henry Ford Health on CareJobs.Now](https://carejobs.now/employers/henry-ford-health?utm_source=github&utm_medium=dental-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All dental assistant, dental hygienist and dentist jobs](../README.md)
 
