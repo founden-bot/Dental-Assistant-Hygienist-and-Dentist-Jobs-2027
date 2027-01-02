@@ -75,7 +75,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Dental Assistant](https://carejobs.now/jobs/amergis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lodi, CA |  | Jan 1 |
 | Elite Dental Partners | [Dental Assistant](https://carejobs.now/jobs/elite-dental-partners/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Dupo, Johnsburg and 1 more, IL | $19-$26/hr | Dec 31 |
 | Rock Dental Brands | [Registered Dental Assistant - Leap Kids Dental](https://carejobs.now/jobs/rock-dental-brands/registered-dental-assistant-leap-kids-dental?utm_source=github&utm_medium=dental-jobs-list) | Fort Smith and Pine Bluff, AR |  | Dec 30 |
 | Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Montgomery, AL |  | Dec 29 |
@@ -87,9 +86,11 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Aria Care Partners | [Travel Dental Assistant](https://carejobs.now/jobs/aria-care-partners/travel-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Des Moines, IA |  | Oct 19 |
 | Advantage Dental+ | [Dental Assistant - 4 days/week!](https://carejobs.now/jobs/advantage-dental/dental-assistant-4-days-week?utm_source=github&utm_medium=dental-jobs-list) | Medford, OR |  | Oct 12 |
 | Rivertown Dental | [Dental Assistant](https://carejobs.now/jobs/rivertown-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Arcadia, WI | $20/hour | Oct 8 |
+| Adventist Health | [Registered Dental Assistant (Outpatient), Full Time, Day Shift](https://carejobs.now/jobs/adventist-health/registered-dental-assistant-outpatient-full-time-day-shift?utm_source=github&utm_medium=dental-jobs-list) | Clearlake, CA | $26.28-$39.39/hr | Oct 7 |
 | Prairie Band, LLC & Subsidiaries | [Dental Assistant](https://carejobs.now/jobs/prairie-band-llc-and-subsidiaries/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Warm Springs, OR |  | Sep 29 |
 | NHOMS | [Dental Assistant](https://carejobs.now/jobs/nhoms/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Exeter, NH | $22.00-$30.00 per hour | Sep 15 |
 | Family Health Center of Worcester | [Dental Assistant](https://carejobs.now/jobs/family-health-center-of-worcester/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Worcester, MA | $20.19-$23.55/hr | May 21, 2025 |
+| Amergis Healthcare Staffing | [Dental Assistant](https://carejobs.now/jobs/amergis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lodi, CA |  | Jan 1 |
 | DOCS Health | [AAFES - Dental Assistant](https://carejobs.now/jobs/docs-health/aafes-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Tucson, AZ |  | Jan 1 |
 | Lone Peak Dental Group | [Dental Assistant](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Midfield, AL |  | Jan 1 |
 | Lone Peak Dental Group | [Dental Assistant Registered/Certified](https://carejobs.now/jobs/lone-peak-dental-group/dental-assistant-registered-certified?utm_source=github&utm_medium=dental-jobs-list) | Omaha, NE |  | Jan 1 |
@@ -274,4 +275,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Affordable Dentures & Implants | [Registered Dental Assistant](https://carejobs.now/jobs/affordable-dentures-and-implants/registered-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Modesto, CA |  | Dec 18 |
 | Aligned Dental Partners | [Dental Assistant (RDA) FT Bilingual Preferred - Everett, WA](https://carejobs.now/jobs/aligned-dental-partners/dental-assistant-rda-ft-bilingual-preferred-everett-wa?utm_source=github&utm_medium=dental-jobs-list) | Everett, WA |  | Dec 18 |
 | Aligned Dental Partners | [Dental Assistant - Chesaning, MI](https://carejobs.now/jobs/aligned-dental-partners/dental-assistant-chesaning-mi?utm_source=github&utm_medium=dental-jobs-list) | Chesaning, MI |  | Dec 18 |
-| Aligned Dental Partners | [Dental Assistant - El Dorado Hills, CA](https://carejobs.now/jobs/aligned-dental-partners/dental-assistant-el-dorado-hills-ca?utm_source=github&utm_medium=dental-jobs-list) | El Dorado Hills, CA |  | Dec 18 |

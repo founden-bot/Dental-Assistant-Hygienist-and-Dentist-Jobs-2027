@@ -17,10 +17,11 @@ Jump to: [Dental assistants](#dental-assistants) (184), [Dental hygienists](#den
 
 ## Dental assistants
 
-**184 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $24.19 and $30.38, with $27.23 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/california?utm_source=github&utm_medium=dental-jobs-list).
+**184 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $24.19 and $30.38, with $27.23 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/dental-assistant/california?utm_source=github&utm_medium=dental-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Adventist Health | [Registered Dental Assistant (Outpatient), Full Time, Day Shift](https://carejobs.now/jobs/adventist-health/registered-dental-assistant-outpatient-full-time-day-shift?utm_source=github&utm_medium=dental-jobs-list) | Clearlake, CA | $26.28-$39.39/hr | Oct 7 |
 | Amergis Healthcare Staffing | [Dental Assistant](https://carejobs.now/jobs/amergis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lodi, CA |  | Jan 1 |
 | DOCS Health | [AAFES - Dental Assistant](https://carejobs.now/jobs/docs-health/aafes-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Travis AFB, CA |  | Jan 1 |
 | Hero Practice Services | [Dental Assistant](https://carejobs.now/jobs/hero-practice-services/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Van Nuys, CA | $15-$28/hr | Dec 31 |

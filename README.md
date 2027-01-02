@@ -2,7 +2,7 @@
 
 Open jobs for dental assistants (RDA, CDA), dental hygienists (RDH) and dentists (DDS, DMD) at US dental practices, community health centers, hospitals and DSOs, by state, with the pay each posting states.
 
-**3,037 open dental assistant, dental hygienist and dentist jobs in 48 states and Washington, DC. Updated Jan 1, 2027.** This list holds 1,950 of them, 913 with the pay in the posting: open your state for its jobs.
+**3,037 open dental assistant, dental hygienist and dentist jobs in 48 states and Washington, DC. Updated Jan 1, 2027.** This list holds 1,951 of them, 914 with the pay in the posting: open your state for its jobs.
 
 [CareJobs.Now](https://carejobs.now/?utm_source=github&utm_medium=dental-jobs-list) reads the job sites of hospitals, clinics, care companies and staffing agencies every night, and this list follows twice a day. A job leaves it when its employer takes it down.
 
@@ -176,7 +176,7 @@ A few from every state: one of each employer, each kind of job in turn, first th
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Dental Assistant](https://carejobs.now/jobs/amergis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Lodi, CA |  | Jan 1 |
+| Adventist Health | [Registered Dental Assistant (Outpatient), Full Time, Day Shift](https://carejobs.now/jobs/adventist-health/registered-dental-assistant-outpatient-full-time-day-shift?utm_source=github&utm_medium=dental-jobs-list) | Clearlake, CA | $26.28-$39.39/hr | Oct 7 |
 | Mosaic Dental Collective | [Associate Oral Surgeon - Sacramento Surgical Arts](https://carejobs.now/jobs/mosaic-dental-collective/associate-oral-surgeon-sacramento-surgical-arts?utm_source=github&utm_medium=dental-jobs-list) | Sacramento, CA |  | Dec 15 |
 | Aspen Dental | [Dental Hygienist (RDH)](https://carejobs.now/jobs/aspen-dental/dental-hygienist-rdh?utm_source=github&utm_medium=dental-jobs-list) | Visalia, CA |  | Dec 31 |
 | DOCS Health | [AAFES - Dental Assistant](https://carejobs.now/jobs/docs-health/aafes-dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Travis AFB, CA |  | Jan 1 |
@@ -530,7 +530,7 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Advantage Dental+ | [Dental Assistant](https://carejobs.now/jobs/advantage-dental/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Reedsport and Prineville, OR |  | Dec 29 |
 | Willamette Dental Group | [Dental Hygienist](https://carejobs.now/jobs/willamette-dental-group/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Portland, Bend and 2 more, OR | $45-$75/hr | Dec 30 |
 | MB2 Dental | [Dentist](https://carejobs.now/jobs/mb2-dental/dentist?utm_source=github&utm_medium=dental-jobs-list) | Grants Pass and Tualatin, OR |  | Dec 17 |
-| Amergis Healthcare Staffing | [Dental Assistant](https://carejobs.now/jobs/amergis/dental-assistant?utm_source=github&utm_medium=dental-jobs-list) | Salem, OR |  | Jan 1 |
+| Smile Brands | [Dental Hygienist](https://carejobs.now/jobs/smile-brands/dental-hygienist?utm_source=github&utm_medium=dental-jobs-list) | Gresham, OR |  | Dec 16 |
 
 ### Pennsylvania
 
